@@ -1,0 +1,125 @@
+{
+  "methodology": {
+    "local_energy_calculation": {
+      "method": "Component-based power estimation",
+      "justification": "Uses established power consumption models for CPU, memory, and system components",
+      "constants_used": {
+        "cpu_watts_per_percent": 0.1,
+        "memory_watts_per_percent": 0.05,
+        "base_system_watts": 50,
+        "display_watts": 30
+      },
+      "accuracy": "Estimated \u00b115% based on hardware variations",
+      "limitations": [
+        "Does not account for GPU usage variations",
+        "Base power consumption varies by hardware",
+        "Display power is estimated, not measured"
+      ]
+    },
+    "remote_energy_calculation": {
+      "method": "Industry benchmark estimation",
+      "justification": "Based on published data center efficiency reports and search engine energy studies",
+      "data_sources": {
+        "google": {
+          "energy_per_query_wh": 0.2,
+          "data_center_pue": 1.12,
+          "source": "Google Environmental Report 2023"
+        },
+        "bing": {
+          "energy_per_query_wh": 0.25,
+          "data_center_pue": 1.15,
+          "source": "Microsoft Sustainability Report 2023"
+        },
+        "duckduckgo": {
+          "energy_per_query_wh": 0.15,
+          "data_center_pue": 1.2,
+          "source": "Estimated based on DuckDuckGo architecture"
+        },
+        "yahoo": {
+          "energy_per_query_wh": 0.3,
+          "data_center_pue": 1.25,
+          "source": "Estimated based on Verizon Media infrastructure"
+        }
+      },
+      "ai_impact_factor": 2.5,
+      "ai_justification": "AI queries require additional computation for language models and result generation",
+      "limitations": [
+        "Estimates based on average data center efficiency",
+        "Actual server load varies by time and location",
+        "CDN and edge computing not fully accounted for"
+      ]
+    },
+    "carbon_footprint": {
+      "method": "Grid carbon intensity multiplication",
+      "carbon_intensity_source": "Global average grid carbon intensity (400g CO2/kWh)",
+      "justification": "Provides standardized comparison across different energy sources",
+      "limitations": [
+        "Does not account for renewable energy usage by data centers",
+        "Grid carbon intensity varies by location and time",
+        "Lifecycle emissions not included"
+      ]
+    },
+    "validation_approach": {
+      "local_validation": "Cross-reference with system power monitoring tools",
+      "remote_validation": "Compare with published research on search engine energy consumption",
+      "statistical_validation": "Use multiple trials to establish confidence intervals"
+    }
+  },
+  "browser_analysis": {
+    "chrome": {
+      "total_local_energy": 0.9424608283572727,
+      "total_remote_energy": 2.011,
+      "total_co2": 1.181384331342909,
+      "test_count": 7,
+      "avg_local_energy": 0.1346372611938961,
+      "avg_remote_energy": 0.2872857142857143,
+      "avg_co2": 0.16876919019184417
+    },
+    "firefox": {
+      "total_local_energy": 0.5675133266448975,
+      "total_remote_energy": 1.451,
+      "total_co2": 0.807405330657959,
+      "test_count": 6,
+      "avg_local_energy": 0.09458555444081625,
+      "avg_remote_energy": 0.24183333333333334,
+      "avg_co2": 0.13456755510965984
+    },
+    "safari": {
+      "total_local_energy": 0.6613333333333333,
+      "total_remote_energy": 1.6215,
+      "total_co2": 0.9131333333333332,
+      "test_count": 6,
+      "avg_local_energy": 0.11022222222222222,
+      "avg_remote_energy": 0.27025,
+      "avg_co2": 0.15218888888888887
+    },
+    "edge": {
+      "total_local_energy": 0.5782222222222222,
+      "total_remote_energy": 1.6215,
+      "total_co2": 0.8798888888888888,
+      "test_count": 6,
+      "avg_local_energy": 0.09637037037037037,
+      "avg_remote_energy": 0.27025,
+      "avg_co2": 0.14664814814814814
+    },
+    "opera": {
+      "total_local_energy": 0.738,
+      "total_remote_energy": 1.6215,
+      "total_co2": 0.9438000000000001,
+      "test_count": 6,
+      "avg_local_energy": 0.123,
+      "avg_remote_energy": 0.27025,
+      "avg_co2": 0.15730000000000002
+    },
+    "brave": {
+      "total_local_energy": 0.21622222222222223,
+      "total_remote_energy": 0.5115000000000001,
+      "total_co2": 0.29108888888888884,
+      "test_count": 2,
+      "avg_local_energy": 0.10811111111111112,
+      "avg_remote_energy": 0.25575000000000003,
+      "avg_co2": 0.14554444444444442
+    }
+  },
+  "timestamp": "2026-04-19T12:34:38.218301"
+}

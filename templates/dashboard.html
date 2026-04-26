@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFE-Web Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            margin-top: 0.5rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid #667eea;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .chart-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        
+        .chart-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        
+        .table-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+        
+        .table-header {
+            background: #f8f9fa;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .table-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            padding: 1rem 1.5rem;
+            text-align: left;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #666;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .status-completed {
+            background: #d4edda;
+            color: #155724;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .status-failed {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .ai-badge {
+            background: #e3f2fd;
+            color: #1565c0;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .refresh-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        
+        .refresh-btn:hover {
+            background: #5a6fd8;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🛡️ SAFE-Web Dashboard</h1>
+        <p>Real-time Browser Safety, Privacy & Sustainability Testing</p>
+    </div>
+    
+    <div class="container">
+        <button class="refresh-btn" onclick="refreshData()">🔄 Refresh Data</button>
+        
+        <!-- Statistics Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" id="total-tests">-</div>
+                <div class="stat-label">Total Tests</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="success-rate">-</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="browsers-tested">-</div>
+                <div class="stat-label">Browsers Tested</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="ai-tests">-</div>
+                <div class="stat-label">AI Tests</div>
+            </div>
+        </div>
+        
+        <!-- Charts -->
+        <div class="charts-grid">
+            <div class="chart-card">
+                <div class="chart-title">Browser Distribution</div>
+                <canvas id="browserChart" width="400" height="200"></canvas>
+            </div>
+            <div class="chart-card">
+                <div class="chart-title">Energy Consumption by Browser</div>
+                <canvas id="energyChart" width="400" height="200"></canvas>
+            </div>
+        </div>
+        
+        <!-- Recent Tests Table -->
+        <div class="table-card">
+            <div class="table-header">
+                <div class="table-title">Recent Test Results</div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Browser</th>
+                        <th>Search Engine</th>
+                        <th>AI Mode</th>
+                        <th>Status</th>
+                        <th>Duration</th>
+                        <th>Timestamp</th>
+                    </tr>
+                </thead>
+                <tbody id="tests-table">
+                    <tr>
+                        <td colspan="6" class="loading">Loading test results...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <script>
+        let browserChart, energyChart;
+        
+        // Initialize charts
+        function initCharts() {
+            const browserCtx = document.getElementById('browserChart').getContext('2d');
+            browserChart = new Chart(browserCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        data: [],
+                        backgroundColor: ['#667eea', '#764ba2', '#f093fb', '#f5576c', '#4facfe', '#00f2fe', '#43e97b']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+            
+            const energyCtx = document.getElementById('energyChart').getContext('2d');
+            energyChart = new Chart(energyCtx, {
+                type: 'bar',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Energy (Wh)',
+                        data: [],
+                        backgroundColor: '#667eea'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        }
+        
+        // Fetch and update dashboard data
+        async function refreshData() {
+            try {
+                // Fetch statistics
+                const statsResponse = await fetch('/api/stats');
+                const stats = await statsResponse.json();
+                
+                // Update stat cards
+                document.getElementById('total-tests').textContent = stats.total_tests || 0;
+                document.getElementById('success-rate').textContent = (stats.success_rate || 0) + '%';
+                document.getElementById('browsers-tested').textContent = Object.keys(stats.browser_distribution || {}).length;
+                document.getElementById('ai-tests').textContent = stats.ai_distribution?.[true] || 0;
+                
+                // Update browser chart
+                const browserLabels = Object.keys(stats.browser_distribution || {});
+                const browserData = Object.values(stats.browser_distribution || {});
+                browserChart.data.labels = browserLabels;
+                browserChart.data.datasets[0].data = browserData;
+                browserChart.update();
+                
+                // Fetch energy data
+                const energyResponse = await fetch('/api/energy');
+                const energyData = await energyResponse.json();
+                
+                // Update energy chart
+                energyChart.data.labels = energyData.map(d => d.browser);
+                energyChart.data.datasets[0].data = energyData.map(d => d.energy);
+                energyChart.update();
+                
+                // Update tests table
+                updateTestsTable(stats.recent_tests || []);
+                
+            } catch (error) {
+                console.error('Error fetching data:', error);
+            }
+        }
+        
+        // Update tests table
+        function updateTestsTable(tests) {
+            const tbody = document.getElementById('tests-table');
+            
+            if (tests.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="6" class="loading">No test results found</td></tr>';
+                return;
+            }
+            
+            tbody.innerHTML = tests.map(test => `
+                <tr>
+                    <td>${test.browser_name}</td>
+                    <td>${test.search_engine}</td>
+                    <td>${test.ai_enabled ? '<span class="ai-badge">AI</span>' : 'Standard'}</td>
+                    <td><span class="status-${test.status}">${test.status}</span></td>
+                    <td>${test.duration_seconds ? test.duration_seconds.toFixed(2) + 's' : '-'}</td>
+                    <td>${new Date(test.timestamp).toLocaleString()}</td>
+                </tr>
+            `).join('');
+        }
+        
+        // Initialize dashboard
+        document.addEventListener('DOMContentLoaded', function() {
+            initCharts();
+            refreshData();
+            
+            // Auto-refresh every 30 seconds
+            setInterval(refreshData, 30000);
+        });
+    </script>
+</body>
+</html>

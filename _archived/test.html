@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAFE Web - Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 p-8">
+    <h1 class="text-4xl font-bold mb-4">API Test</h1>
+    <button onclick="testAPI()" class="bg-purple-600 text-white px-6 py-3 rounded-lg font-bold">Test API</button>
+    <div id="result" class="mt-8 bg-white p-6 rounded-lg"></div>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById('result');
+            result.innerHTML = 'Loading...';
+            
+            try {
+                const res = await fetch('http://localhost:3000/api/browsers');
+                const data = await res.json();
+                result.innerHTML = `
+                    <h2 class="text-2xl font-bold mb-4">Success! Got ${data.length} browsers:</h2>
+                    <pre class="bg-gray-100 p-4 rounded">${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (err) {
+                result.innerHTML = `<p class="text-red-600">Error: ${err.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

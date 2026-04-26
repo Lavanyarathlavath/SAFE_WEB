@@ -1,0 +1,96 @@
+{
+  "local_energy_calculation": {
+    "description": "Local energy consumption (UserTestOrchestrator implementation)",
+    "formula": "E_local = ((CPU_power + Memory_power + Base_power) \u00d7 Duration_s) / 3600",
+    "implementation": "UserTestOrchestrator._calculate_energy()",
+    "parameters": {
+      "CPU_power": "(cpu_mean_% / 100) \u00d7 15W",
+      "Memory_power": "(memory_mb / 16384) \u00d7 5W",
+      "Base_power": "10W (UserTest) or 5W (SystemMonitor)",
+      "Duration_s": "Test duration in seconds"
+    },
+    "sources": [
+      "Custom implementation based on laptop power consumption estimates",
+      "Calibrated for typical laptop hardware (15W max CPU, 5W max memory)"
+    ]
+  },
+  "remote_energy_calculation": {
+    "description": "Remote server energy for search queries",
+    "formula": "E_remote = 0.224Wh + (AI_enabled \u00d7 0.336Wh)",
+    "implementation": "Hardcoded values in app.py",
+    "parameters": {
+      "Base_search": "0.224 Wh (Google datacenter estimate)",
+      "AI_multiplier": "0.336 Wh (GPT-3 processing estimate)",
+      "AI_enabled": "1 if AI detected, 0 otherwise"
+    },
+    "sources": [
+      "Google datacenter efficiency reports",
+      "OpenAI GPT-3 energy consumption estimates",
+      "Strubell et al. (2019) - Energy and Policy Considerations for Deep Learning"
+    ]
+  },
+  "privacy_scoring_actual": {
+    "description": "Privacy score based on real-time page analysis",
+    "formula": "Privacy = 10 - \u03a3(detected_penalties)",
+    "implementation": "PrivacySecurityMonitor.collect_metrics() + app.py scoring",
+    "penalties": {
+      "third_party_cookies > 5": "-2 points",
+      "tracker_count > 10": "-3 points",
+      "tracker_count > 5": "-1 point",
+      "no_https": "-2 points"
+    },
+    "detection_methods": [
+      "Cookie analysis (first-party vs third-party)",
+      "Script tag counting for trackers",
+      "HTTPS protocol detection",
+      "Local/session storage analysis"
+    ]
+  },
+  "security_scoring_actual": {
+    "description": "Security score based on web security analysis",
+    "formula": "Security = 10 - \u03a3(security_penalties)",
+    "implementation": "PrivacySecurityMonitor.collect_metrics() + app.py scoring",
+    "penalties": {
+      "mixed_content > 0": "-3 points",
+      "no_https": "-4 points",
+      "secure_cookie_ratio < 0.5": "-2 points"
+    },
+    "detection_methods": [
+      "HTTPS enforcement checking",
+      "Mixed content detection",
+      "Cookie security flag analysis"
+    ]
+  },
+  "ai_detection_implementation": {
+    "description": "Multi-method AI detection system",
+    "implementation": "app.py run_live_test() - 4 detection methods",
+    "methods": {
+      "method_1": "DOM analysis for search engine specific AI elements",
+      "method_2": "Text content analysis for AI keywords",
+      "method_3": "Animation analysis for streaming/typing effects",
+      "method_4": "Network analysis for AI API endpoints"
+    },
+    "confidence": "Binary: 1.0 if any method detects AI, 0.0 otherwise",
+    "search_engine_specific": {
+      "google": "AI Overview, SGE elements",
+      "bing": "Copilot interface detection",
+      "duckduckgo": "DuckAssist chat detection",
+      "yahoo": "AI-powered results detection"
+    }
+  },
+  "winner_determination": {
+    "description": "Research-based scoring for browser comparison",
+    "formula": "Score = \u03a3(metric_weight \u00d7 normalized_metric)",
+    "implementation": "static/index.html displayComparisonResults()",
+    "weights": {
+      "Energy": "30% (sustainability focus)",
+      "CPU": "20% (performance efficiency)",
+      "Memory": "15% (resource usage)",
+      "Network": "10% (data efficiency)",
+      "Duration": "10% (user experience)",
+      "Privacy": "10% (user safety)",
+      "Security": "5% (protection)"
+    },
+    "normalization": "Lower values win for performance metrics, higher for privacy/security"
+  }
+}

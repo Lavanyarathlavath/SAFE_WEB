@@ -1,0 +1,264 @@
+2026-04-19 23:43:15,031 [INFO] Database initialized successfully
+2026-04-19 23:43:16,097 [INFO] Created test run 1040
+2026-04-19 23:43:16,101 [INFO] System monitoring started
+2026-04-19 23:43:16,102 [INFO] Launching Google Chrome
+2026-04-19 23:43:16,104 [INFO] ====== WebDriver manager ======
+2026-04-19 23:43:16,193 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:43:16,293 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:43:16,385 [INFO] Driver [/Users/lavanya/.wdm/drivers/chromedriver/mac64/147.0.7727.57/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-19 23:43:17,274 [INFO] Successfully launched Google Chrome
+2026-04-19 23:43:19,274 [INFO] Navigating to https://www.google.com
+2026-04-19 23:43:32,804 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on Google
+2026-04-19 23:43:42,807 [INFO] Detecting AI features for google
+2026-04-19 23:44:14,920 [ERROR] Error detecting Google AI: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=147.0.7727.56)
+Stacktrace:
+0   chromedriver                        0x000000010494babc cxxbridge1$str$ptr + 3192864
+1   chromedriver                        0x0000000104943a8c cxxbridge1$str$ptr + 3160048
+2   chromedriver                        0x000000010440f7c0 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75348
+3   chromedriver                        0x00000001043e821c chromedriver + 164380
+4   chromedriver                        0x000000010447ff64 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 536056
+5   chromedriver                        0x0000000104496f58 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 630252
+6   chromedriver                        0x000000010444ce50 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326884
+7   chromedriver                        0x0000000104909248 cxxbridge1$str$ptr + 2920364
+8   chromedriver                        0x000000010490ca28 cxxbridge1$str$ptr + 2934668
+9   chromedriver                        0x00000001048ef1fc cxxbridge1$str$ptr + 2813792
+10  chromedriver                        0x000000010490d2a8 cxxbridge1$str$ptr + 2936844
+11  chromedriver                        0x00000001048e0024 cxxbridge1$str$ptr + 2751880
+12  chromedriver                        0x0000000104932988 cxxbridge1$str$ptr + 3090156
+13  chromedriver                        0x0000000104932b04 cxxbridge1$str$ptr + 3090536
+14  chromedriver                        0x00000001049436e4 cxxbridge1$str$ptr + 3159112
+15  libsystem_pthread.dylib             0x000000018fa8fc0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000018fa8ab80 thread_start + 8
+
+2026-04-19 23:44:15,502 [INFO] System monitoring stopped. Collected 59 data points
+2026-04-19 23:44:15,544 [INFO] Updated test run 1040
+2026-04-19 23:44:15,545 [INFO] Saved system metrics for test run 1040
+2026-04-19 23:44:15,546 [INFO] Saved browser metrics for test run 1040
+2026-04-19 23:44:15,546 [INFO] Saved energy calculation for test run 1040
+2026-04-19 23:44:15,547 [INFO] Saved AI detection for test run 1040
+2026-04-19 23:44:15,626 [INFO] Closed chrome browser
+2026-04-19 23:44:19,703 [INFO] Created test run 1041
+2026-04-19 23:44:19,704 [INFO] System monitoring started
+2026-04-19 23:44:19,704 [INFO] Launching Google Chrome
+2026-04-19 23:44:19,705 [INFO] ====== WebDriver manager ======
+2026-04-19 23:44:19,828 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:44:19,918 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:44:20,003 [INFO] Driver [/Users/lavanya/.wdm/drivers/chromedriver/mac64/147.0.7727.57/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-19 23:44:20,641 [INFO] Successfully launched Google Chrome
+2026-04-19 23:44:22,763 [INFO] Navigating to https://www.bing.com
+2026-04-19 23:44:35,859 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on Bing
+2026-04-19 23:44:45,863 [INFO] Detecting AI features for bing
+2026-04-19 23:44:47,865 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a/element
+2026-04-19 23:44:47,867 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a/element
+2026-04-19 23:44:47,867 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a/element
+2026-04-19 23:44:47,868 [ERROR] Error detecting Bing Copilot: HTTPConnectionPool(host='localhost', port=53386): Max retries exceeded with url: /session/52bc36a176d99a2005f317f7eea7cd6a/element (Caused by NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-04-19 23:44:48,839 [INFO] System monitoring stopped. Collected 29 data points
+2026-04-19 23:44:48,874 [INFO] Updated test run 1041
+2026-04-19 23:44:48,874 [INFO] Saved system metrics for test run 1041
+2026-04-19 23:44:48,875 [INFO] Saved energy calculation for test run 1041
+2026-04-19 23:44:48,876 [INFO] Saved AI detection for test run 1041
+2026-04-19 23:44:48,877 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a
+2026-04-19 23:44:48,877 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a
+2026-04-19 23:44:48,877 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53386): Failed to establish a new connection: [Errno 61] Connection refused")': /session/52bc36a176d99a2005f317f7eea7cd6a
+2026-04-19 23:44:48,878 [INFO] Closed chrome browser
+2026-04-19 23:44:52,952 [INFO] Created test run 1042
+2026-04-19 23:44:52,955 [INFO] System monitoring started
+2026-04-19 23:44:52,956 [INFO] Launching Google Chrome
+2026-04-19 23:44:52,956 [INFO] ====== WebDriver manager ======
+2026-04-19 23:44:53,079 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:44:53,180 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:44:53,276 [INFO] Driver [/Users/lavanya/.wdm/drivers/chromedriver/mac64/147.0.7727.57/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-19 23:44:53,831 [INFO] Successfully launched Google Chrome
+2026-04-19 23:44:56,197 [INFO] Navigating to https://duckduckgo.com
+2026-04-19 23:45:12,547 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on DuckDuckGo
+2026-04-19 23:45:22,554 [INFO] Detecting AI features for duckduckgo
+2026-04-19 23:45:54,627 [ERROR] Error detecting DuckDuckGo AI: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=147.0.7727.56)
+Stacktrace:
+0   chromedriver                        0x00000001005f7abc cxxbridge1$str$ptr + 3192864
+1   chromedriver                        0x00000001005efa8c cxxbridge1$str$ptr + 3160048
+2   chromedriver                        0x00000001000bb7c0 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75348
+3   chromedriver                        0x000000010009421c chromedriver + 164380
+4   chromedriver                        0x000000010012bf64 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 536056
+5   chromedriver                        0x0000000100142f58 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 630252
+6   chromedriver                        0x00000001000f8e50 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326884
+7   chromedriver                        0x00000001005b5248 cxxbridge1$str$ptr + 2920364
+8   chromedriver                        0x00000001005b8a28 cxxbridge1$str$ptr + 2934668
+9   chromedriver                        0x000000010059b1fc cxxbridge1$str$ptr + 2813792
+10  chromedriver                        0x00000001005b92a8 cxxbridge1$str$ptr + 2936844
+11  chromedriver                        0x000000010058c024 cxxbridge1$str$ptr + 2751880
+12  chromedriver                        0x00000001005de988 cxxbridge1$str$ptr + 3090156
+13  chromedriver                        0x00000001005deb04 cxxbridge1$str$ptr + 3090536
+14  chromedriver                        0x00000001005ef6e4 cxxbridge1$str$ptr + 3159112
+15  libsystem_pthread.dylib             0x000000018fa8fc0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000018fa8ab80 thread_start + 8
+
+2026-04-19 23:45:55,350 [INFO] System monitoring stopped. Collected 62 data points
+2026-04-19 23:45:55,388 [INFO] Updated test run 1042
+2026-04-19 23:45:55,389 [INFO] Saved system metrics for test run 1042
+2026-04-19 23:45:55,390 [INFO] Saved browser metrics for test run 1042
+2026-04-19 23:45:55,390 [INFO] Saved energy calculation for test run 1042
+2026-04-19 23:45:55,391 [INFO] Saved AI detection for test run 1042
+2026-04-19 23:45:55,477 [INFO] Closed chrome browser
+2026-04-19 23:45:59,545 [INFO] Created test run 1043
+2026-04-19 23:45:59,549 [INFO] System monitoring started
+2026-04-19 23:45:59,549 [INFO] Launching Google Chrome
+2026-04-19 23:45:59,549 [INFO] ====== WebDriver manager ======
+2026-04-19 23:45:59,692 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:45:59,777 [INFO] Get LATEST chromedriver version for google-chrome
+2026-04-19 23:45:59,863 [INFO] Driver [/Users/lavanya/.wdm/drivers/chromedriver/mac64/147.0.7727.57/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-19 23:46:00,467 [INFO] Successfully launched Google Chrome
+2026-04-19 23:46:02,931 [INFO] Navigating to https://search.yahoo.com
+2026-04-19 23:46:05,930 [ERROR] Error during search: Message: element click intercepted: Element <input type="text" placeholder="Search the web" class="sbq" id="yschsp" name="p" value="" autocomplete="off" autofocus="" role="combobox" aria-autocomplete="both" aria-expanded="false"> is not clickable at point (629, 316). Other element would receive the click: <video class="d-b w-100p h-a" muted="" playsinline="" autoplay="" loop="" src="https://s.yimg.com/pv/static/vids/scout-promo.mp4"></video>
+  (Session info: chrome=147.0.7727.56); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+0   chromedriver                        0x0000000105327abc cxxbridge1$str$ptr + 3192864
+1   chromedriver                        0x000000010531fa8c cxxbridge1$str$ptr + 3160048
+2   chromedriver                        0x0000000104deb7c0 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75348
+3   chromedriver                        0x0000000104e3914c _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 393184
+4   chromedriver                        0x0000000104e37674 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 386312
+5   chromedriver                        0x0000000104e353dc _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 377456
+6   chromedriver                        0x0000000104e3477c _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 374288
+7   chromedriver                        0x0000000104e2a8dc _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 333680
+8   chromedriver                        0x0000000104e2a358 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 332268
+9   chromedriver                        0x0000000104e73448 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631516
+10  chromedriver                        0x0000000104e28e50 _RNvCs10ygTOo3JCa_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326884
+11  chromedriver                        0x00000001052e5248 cxxbridge1$str$ptr + 2920364
+12  chromedriver                        0x00000001052e8a28 cxxbridge1$str$ptr + 2934668
+13  chromedriver                        0x00000001052cb1fc cxxbridge1$str$ptr + 2813792
+14  chromedriver                        0x00000001052e92a8 cxxbridge1$str$ptr + 2936844
+15  chromedriver                        0x00000001052bc024 cxxbridge1$str$ptr + 2751880
+16  chromedriver                        0x000000010530e988 cxxbridge1$str$ptr + 3090156
+17  chromedriver                        0x000000010530eb04 cxxbridge1$str$ptr + 3090536
+18  chromedriver                        0x000000010531f6e4 cxxbridge1$str$ptr + 3159112
+19  libsystem_pthread.dylib             0x000000018fa8fc0c _pthread_start + 136
+20  libsystem_pthread.dylib             0x000000018fa8ab80 thread_start + 8
+
+2026-04-19 23:46:05,931 [INFO] Updated test run 1043
+2026-04-19 23:46:05,931 [ERROR] chrome_yahoo failed: Search failed on yahoo
+2026-04-19 23:46:06,582 [INFO] System monitoring stopped. Collected 7 data points
+2026-04-19 23:46:06,658 [INFO] Closed chrome browser
+2026-04-19 23:46:10,731 [INFO] Created test run 1044
+2026-04-19 23:46:10,734 [INFO] System monitoring started
+2026-04-19 23:46:10,735 [INFO] Launching Mozilla Firefox
+2026-04-19 23:46:11,688 [INFO] Successfully launched Mozilla Firefox
+2026-04-19 23:46:14,527 [INFO] Navigating to https://www.google.com
+2026-04-19 23:46:14,530 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb/url
+2026-04-19 23:46:14,531 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb/url
+2026-04-19 23:46:14,532 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb/url
+2026-04-19 23:46:14,533 [ERROR] Error navigating to https://www.google.com: HTTPConnectionPool(host='localhost', port=53583): Max retries exceeded with url: /session/a7945b5d-9419-4625-9806-18eb0a5cfadb/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-04-19 23:46:14,536 [INFO] Updated test run 1044
+2026-04-19 23:46:14,536 [ERROR] firefox_google failed: Search failed on google
+2026-04-19 23:46:14,761 [INFO] System monitoring stopped. Collected 4 data points
+2026-04-19 23:46:14,762 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb
+2026-04-19 23:46:14,762 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb
+2026-04-19 23:46:14,762 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53583): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a7945b5d-9419-4625-9806-18eb0a5cfadb
+2026-04-19 23:46:14,763 [INFO] Closed firefox browser
+2026-04-19 23:46:18,840 [INFO] Created test run 1045
+2026-04-19 23:46:18,843 [INFO] System monitoring started
+2026-04-19 23:46:18,843 [INFO] Launching Mozilla Firefox
+2026-04-19 23:46:19,877 [INFO] Successfully launched Mozilla Firefox
+2026-04-19 23:46:22,132 [INFO] Navigating to https://www.bing.com
+2026-04-19 23:46:34,699 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on Bing
+2026-04-19 23:46:44,703 [INFO] Detecting AI features for bing
+2026-04-19 23:46:46,707 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086/element
+2026-04-19 23:46:46,707 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086/element
+2026-04-19 23:46:46,708 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086/element
+2026-04-19 23:46:46,709 [ERROR] Error detecting Bing Copilot: HTTPConnectionPool(host='localhost', port=53616): Max retries exceeded with url: /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086/element (Caused by NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-04-19 23:46:47,032 [INFO] System monitoring stopped. Collected 28 data points
+2026-04-19 23:46:47,072 [INFO] Updated test run 1045
+2026-04-19 23:46:47,073 [INFO] Saved system metrics for test run 1045
+2026-04-19 23:46:47,074 [INFO] Saved browser metrics for test run 1045
+2026-04-19 23:46:47,074 [INFO] Saved energy calculation for test run 1045
+2026-04-19 23:46:47,075 [INFO] Saved AI detection for test run 1045
+2026-04-19 23:46:47,076 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086
+2026-04-19 23:46:47,076 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086
+2026-04-19 23:46:47,077 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53616): Failed to establish a new connection: [Errno 61] Connection refused")': /session/a3c0a311-63b8-4157-b968-4e1bfd0ef086
+2026-04-19 23:46:47,077 [INFO] Closed firefox browser
+2026-04-19 23:46:51,147 [INFO] Created test run 1046
+2026-04-19 23:46:51,149 [INFO] System monitoring started
+2026-04-19 23:46:51,149 [INFO] Launching Mozilla Firefox
+2026-04-19 23:46:52,188 [INFO] Successfully launched Mozilla Firefox
+2026-04-19 23:46:54,930 [INFO] Navigating to https://duckduckgo.com
+2026-04-19 23:46:56,704 [ERROR] Error handling CAPTCHA: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:782:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+GeckoDriver.prototype.getCurrentUrl@chrome://remote/content/marionette/driver.sys.mjs:1238:15
+dispatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2026-04-19 23:46:56,707 [ERROR] Error during search: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:782:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:169:4
+GeckoDriver.prototype.findElement@chrome://remote/content/marionette/driver.sys.mjs:1955:15
+dispatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2026-04-19 23:46:56,709 [INFO] Updated test run 1046
+2026-04-19 23:46:56,710 [ERROR] firefox_duckduckgo failed: Search failed on duckduckgo
+2026-04-19 23:46:57,181 [INFO] System monitoring stopped. Collected 6 data points
+2026-04-19 23:46:57,522 [INFO] Closed firefox browser
+2026-04-19 23:47:01,595 [INFO] Created test run 1047
+2026-04-19 23:47:01,599 [INFO] System monitoring started
+2026-04-19 23:47:01,599 [INFO] Launching Mozilla Firefox
+2026-04-19 23:47:02,697 [INFO] Successfully launched Mozilla Firefox
+2026-04-19 23:47:04,990 [INFO] Navigating to https://search.yahoo.com
+2026-04-19 23:48:02,398 [ERROR] Error navigating to https://search.yahoo.com: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-04-19 23:48:02,399 [INFO] Updated test run 1047
+2026-04-19 23:48:02,400 [ERROR] firefox_yahoo failed: Search failed on yahoo
+2026-04-19 23:48:02,984 [INFO] System monitoring stopped. Collected 61 data points
+2026-04-19 23:48:02,986 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53811): Failed to establish a new connection: [Errno 61] Connection refused")': /session/36106b1c-6851-45f5-8f47-a0ed2e78395b
+2026-04-19 23:48:02,986 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53811): Failed to establish a new connection: [Errno 61] Connection refused")': /session/36106b1c-6851-45f5-8f47-a0ed2e78395b
+2026-04-19 23:48:02,987 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53811): Failed to establish a new connection: [Errno 61] Connection refused")': /session/36106b1c-6851-45f5-8f47-a0ed2e78395b
+2026-04-19 23:48:02,988 [INFO] Closed firefox browser
+2026-04-19 23:48:07,072 [INFO] Created test run 1048
+2026-04-19 23:48:07,076 [INFO] System monitoring started
+2026-04-19 23:48:07,076 [INFO] Launching Safari
+2026-04-19 23:48:07,794 [INFO] Successfully launched Safari
+2026-04-19 23:48:09,766 [INFO] Navigating to https://www.google.com
+2026-04-19 23:48:16,177 [ERROR] Error during search: Message: A command failed due to an internal error: The remote session was terminated.
+
+2026-04-19 23:48:16,178 [INFO] Updated test run 1048
+2026-04-19 23:48:16,178 [ERROR] safari_google failed: Search failed on google
+2026-04-19 23:48:17,144 [INFO] System monitoring stopped. Collected 10 data points
+2026-04-19 23:48:17,152 [INFO] Closed safari browser
+2026-04-19 23:48:21,228 [INFO] Created test run 1049
+2026-04-19 23:48:21,231 [INFO] System monitoring started
+2026-04-19 23:48:21,231 [INFO] Launching Safari
+2026-04-19 23:48:21,899 [INFO] Successfully launched Safari
+2026-04-19 23:48:23,935 [INFO] Navigating to https://www.bing.com
+2026-04-19 23:48:40,379 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on Bing
+2026-04-19 23:48:50,386 [INFO] Detecting AI features for bing
+2026-04-19 23:48:52,389 [ERROR] Error detecting Bing Copilot: Message: ; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+2026-04-19 23:48:52,454 [INFO] System monitoring stopped. Collected 31 data points
+2026-04-19 23:48:52,479 [INFO] Updated test run 1049
+2026-04-19 23:48:52,479 [INFO] Saved system metrics for test run 1049
+2026-04-19 23:48:52,480 [INFO] Saved browser metrics for test run 1049
+2026-04-19 23:48:52,480 [INFO] Saved energy calculation for test run 1049
+2026-04-19 23:48:52,480 [INFO] Saved AI detection for test run 1049
+2026-04-19 23:48:52,484 [INFO] Closed safari browser
+2026-04-19 23:48:56,550 [INFO] Created test run 1050
+2026-04-19 23:48:56,552 [INFO] System monitoring started
+2026-04-19 23:48:56,552 [INFO] Launching Safari
+2026-04-19 23:48:57,156 [INFO] Successfully launched Safari
+2026-04-19 23:48:59,095 [INFO] Navigating to https://duckduckgo.com
+2026-04-19 23:49:14,535 [INFO] Search completed: 'What are the health benefits of Mediterranean diet?' on DuckDuckGo
+2026-04-19 23:49:24,539 [INFO] Detecting AI features for duckduckgo

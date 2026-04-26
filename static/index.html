@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFE Web - Browser Comparison</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+    <style>
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+            background-position: right 0.75rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+        select:hover {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%239333ea' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+        }
+        select:focus {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%239333ea' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <div class="text-2xl font-bold text-purple-600">SAFE Web</div>
+                <div class="flex space-x-6">
+                    <button onclick="showPage('home')" class="nav-btn px-4 py-2 font-medium text-gray-900">Home</button>
+                    <button onclick="showPage('compare')" class="nav-btn px-4 py-2 font-medium text-gray-600 hover:text-gray-900">Compare</button>
+                    <button onclick="showPage('test')" class="nav-btn px-4 py-2 font-medium text-gray-600 hover:text-gray-900">🧪 Test Your Browser</button>
+                    <button onclick="showPage('research')" class="nav-btn px-4 py-2 font-medium text-gray-600 hover:text-gray-900">Research</button>
+                    <button onclick="showPage('survey')" class="nav-btn px-4 py-2 font-medium text-gray-600 hover:text-gray-900">Survey</button>
+                    <button onclick="showPage('data')" class="nav-btn px-4 py-2 font-medium text-gray-600 hover:text-gray-900">Data</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page">
+        <section class="py-20 bg-gradient-to-b from-purple-50 to-white">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h1 class="text-7xl font-bold mb-6 text-gray-900">The best browser.<br>For you.</h1>
+                <p class="text-3xl text-gray-600 mb-12">Research-backed comparison of 7 browsers</p>
+                <div class="flex gap-4 justify-center">
+                    <button onclick="showPage('compare')" class="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-full text-xl font-semibold shadow-lg">
+                        Compare Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="bg-gradient-to-br from-purple-600 to-indigo-700 rounded-3xl p-16 text-center text-white shadow-2xl">
+                    <div class="text-sm uppercase tracking-widest font-bold mb-4">Key Finding</div>
+                    <h2 class="text-8xl font-bold mb-4" id="aiMultiplier">Loading...</h2>
+                    <p class="text-2xl">AI searches use more energy</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-3 gap-8">
+                    <div class="bg-white rounded-3xl p-12 text-center shadow-lg">
+                        <div class="text-6xl font-bold text-purple-600 mb-3" id="totalTests">—</div>
+                        <div class="text-xl text-gray-600">Tests</div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-12 text-center shadow-lg">
+                        <div class="text-6xl font-bold text-purple-600 mb-3" id="totalBrowsers">—</div>
+                        <div class="text-xl text-gray-600">Browsers</div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-12 text-center shadow-lg">
+                        <div class="text-6xl font-bold text-purple-600 mb-3" id="totalEngines">—</div>
+                        <div class="text-xl text-gray-600">Engines</div>
+                    </div>
+                </div>
+
+                <!-- Test Setup Info -->
+                <div class="mt-16 bg-white rounded-3xl p-12 shadow-xl">
+                    <h3 class="text-3xl font-bold mb-8 text-center">Test Setup</h3>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                                <span class="text-gray-600 font-medium">Target Tests</span>
+                                <span class="text-2xl font-bold text-purple-600">1,400</span>
+                            </div>
+                            <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                                <span class="text-gray-600 font-medium">Actual Tests</span>
+                                <span class="text-2xl font-bold text-green-600" id="actualTests">—</span>
+                            </div>
+                            <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                                <span class="text-gray-600 font-medium">AI Detection Rate</span>
+                                <span class="text-2xl font-bold text-blue-600" id="aiDetectionRate">—</span>
+                            </div>
+                            <div class="flex justify-between items-center py-3">
+                                <span class="text-gray-600 font-medium">Avg Energy</span>
+                                <span class="text-2xl font-bold text-orange-600" id="avgEnergy">—</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-gray-50 rounded-2xl p-6">
+                                <h4 class="font-bold text-gray-700 mb-3">Metrics Collected</h4>
+                                <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                                    <div>✓ Energy (Wh)</div>
+                                    <div>✓ CPU (%)</div>
+                                    <div>✓ Memory (MB)</div>
+                                    <div>✓ Network (MB)</div>
+                                    <div>✓ Disk I/O (MB)</div>
+                                    <div>✓ Duration (s)</div>
+                                </div>
+                            </div>
+                            <div class="bg-gray-50 rounded-2xl p-6">
+                                <h4 class="font-bold text-gray-700 mb-3">Test Matrix</h4>
+                                <div class="text-sm text-gray-600">
+                                    <div><span id="matrixBrowsers">7</span> browsers × <span id="matrixEngines">4</span> engines × 2 modes × 25 trials</div>
+                                    <div class="mt-2 text-xs">Platform: macOS with Selenium automation</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-5xl font-bold mb-12 text-center">Top Performers</h2>
+                <div class="grid grid-cols-3 gap-8" id="topBrowsers"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- COMPARE PAGE -->
+    <div id="compare" class="page hidden">
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <h1 class="text-6xl font-bold mb-6">Compare Browsers</h1>
+                <p class="text-2xl text-gray-600 mb-8">Select browsers and filters for detailed comparison</p>
+                
+                <!-- Disclaimer Banner -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8 rounded-lg">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-blue-500 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div class="ml-3 text-sm text-blue-900">
+                            <p class="font-semibold mb-2">Research-Based Weighted Scoring Methodology</p>
+                            
+                            <div class="space-y-2 mb-3">
+                                <p><strong>Winner Formula:</strong> Score = (Energy × 40%) + (Performance × 30%) + (Privacy × 20%) + (Security × 10%)</p>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-3 text-xs">
+                                <div class="bg-white p-2 rounded">
+                                    <p class="font-semibold">⚡ Energy (40%)</p>
+                                    <p>• Value: Average Wh from ~25 database tests</p>
+                                    <p>• Lower is better (more efficient)</p>
+                                    <p>• Normalized: Lower energy = higher score</p>
+                                </div>
+                                <div class="bg-white p-2 rounded">
+                                    <p class="font-semibold">🚀 Performance (30%)</p>
+                                    <p>• Value: Average of CPU, memory, duration, network, disk</p>
+                                    <p>• Lower is better (faster/lighter)</p>
+                                    <p>• Normalized: Lower usage = higher score</p>
+                                </div>
+                                <div class="bg-white p-2 rounded">
+                                    <p class="font-semibold">🔒 Privacy (20%)</p>
+                                    <p>• Value: Research score (Englehardt 2016)</p>
+                                    <p>• Higher is better (more private)</p>
+                                    <p>• Scale: 0-10 (hardcoded from survey)</p>
+                                </div>
+                                <div class="bg-white p-2 rounded">
+                                    <p class="font-semibold">🛡️ Security (10%)</p>
+                                    <p>• Value: Research score (OWASP 2021)</p>
+                                    <p>• Higher is better (more secure)</p>
+                                    <p>• Scale: 0-10 (hardcoded from survey)</p>
+                                </div>
+                            </div>
+                            
+                            <p class="mt-3 text-xs italic">All displayed values are averages from matching database tests (browser + engine + AI mode). Performance shown as normalized 0-100 score.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selection Grid -->
+                <div class="grid grid-cols-2 gap-8 mb-12">
+                    <!-- First Selection -->
+                    <div class="bg-white rounded-3xl p-8 shadow-xl">
+
+
+                        <h3 class="text-2xl font-bold mb-6">First Selection</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Browser</label>
+                                <div class="grid grid-cols-3 gap-2" id="browserSelect1"></div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Search Engine</label>
+                                <select id="engine1" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                    <option value="google">Google</option>
+                                    <option value="bing">Bing</option>
+                                    <option value="duckduckgo">DuckDuckGo</option>
+                                    <option value="yahoo">Yahoo</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">AI Mode</label>
+                                <select id="ai1" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                    <option value="true">AI Enabled</option>
+                                    <option value="false">Non-AI</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Selection -->
+                    <div class="bg-white rounded-3xl p-8 shadow-xl">
+                        <h3 class="text-2xl font-bold mb-6">Second Selection</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Browser</label>
+                                <div class="grid grid-cols-3 gap-2" id="browserSelect2"></div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Search Engine</label>
+                                <select id="engine2" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                    <option value="google">Google</option>
+                                    <option value="bing">Bing</option>
+                                    <option value="duckduckgo">DuckDuckGo</option>
+                                    <option value="yahoo">Yahoo</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">AI Mode</label>
+                                <select id="ai2" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                    <option value="true">AI Enabled</option>
+                                    <option value="false">Non-AI</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Results -->
+                <div id="comparisonResults" class="hidden mt-16">
+                    <h3 class="text-4xl font-bold mb-8">Comparison Results</h3>
+                    
+                    <!-- Winner Cards -->
+                    <div class="grid grid-cols-2 gap-8 mb-12" id="comparisonCards"></div>
+                    
+                    <!-- Charts Grid -->
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <h4 class="text-xl font-bold mb-4">Performance Radar</h4>
+                            <canvas id="comparisonChart"></canvas>
+                        </div>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <h4 class="text-xl font-bold mb-4">Energy Comparison</h4>
+                            <canvas id="energyBarChart"></canvas>
+                        </div>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <h4 class="text-xl font-bold mb-4">Resource Usage</h4>
+                            <canvas id="resourceChart"></canvas>
+                        </div>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <h4 class="text-xl font-bold mb-4">Efficiency Score</h4>
+                            <canvas id="efficiencyChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- RESEARCH PAGE -->
+    <div id="research" class="page hidden">
+        <section class="py-20">
+            <div class="max-w-6xl mx-auto px-6">
+                <h1 class="text-6xl font-bold mb-6">Research Findings</h1>
+                <p class="text-2xl text-gray-600 mb-8">Browser safety across three dimensions</p>
+                
+                <!-- Research Note -->
+                <div class="bg-purple-50 border-l-4 border-purple-500 p-4 mb-12 rounded-lg">
+                    <p class="text-sm text-purple-900">
+                        <strong>Privacy & Security Scores:</strong> Based on Englehardt & Narayanan (2016) empirical study and OWASP Top 10 (2021). 
+                        <strong>Sustainability:</strong> Measured energy consumption from 1,258 tests. See Survey page for full methodology.
+                    </p>
+                </div>
+
+                <div class="space-y-12">
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">Privacy Scores</h2>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <div class="grid grid-cols-7 gap-6" id="privacyScores"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">Security Scores</h2>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <div class="grid grid-cols-7 gap-6" id="securityScores"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">Sustainability Scores</h2>
+                        <div class="bg-white rounded-3xl p-8 shadow-lg">
+                            <div class="grid grid-cols-7 gap-6" id="sustainabilityScores"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SURVEY PAGE -->
+    <div id="survey" class="page hidden">
+        <section class="py-20 bg-gradient-to-b from-white to-gray-50">
+            <div class="max-w-5xl mx-auto px-6">
+                <h1 class="text-6xl font-bold mb-6">Academic Survey</h1>
+                <p class="text-2xl text-gray-600 mb-12">Comprehensive literature review with 45 academic sources</p>
+
+                <!-- Summary Card -->
+                <div class="bg-gradient-to-br from-purple-600 to-indigo-700 rounded-3xl p-12 text-white mb-12 shadow-2xl">
+                    <div class="grid grid-cols-3 gap-8 text-center">
+                        <div>
+                            <div class="text-5xl font-bold mb-2">45</div>
+                            <div class="text-lg opacity-90">Total Citations</div>
+                        </div>
+                        <div>
+                            <div class="text-5xl font-bold mb-2">22</div>
+                            <div class="text-lg opacity-90">Peer-Reviewed</div>
+                        </div>
+                        <div>
+                            <div class="text-5xl font-bold mb-2">48.9%</div>
+                            <div class="text-lg opacity-90">Academic Quality</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Expandable Cards -->
+                <div class="space-y-6">
+                    <!-- Survey Report -->
+                    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                        <button onclick="toggleCard('survey-report')" class="w-full p-8 text-left hover:bg-gray-50 transition flex justify-between items-center">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">📄 Complete Survey Report</h2>
+                                <p class="text-lg text-gray-600">5,500-word comprehensive analysis</p>
+                            </div>
+                            <span class="text-4xl text-purple-600">+</span>
+                        </button>
+                        <div id="survey-report" class="hidden px-8 pb-8 animate-fade-in">
+                            <div class="bg-gray-50 rounded-2xl p-6 space-y-4">
+                                <h3 class="text-2xl font-bold">Key Findings</h3>
+                                <div class="space-y-3 text-gray-700">
+                                    <p><strong>Privacy Leaders:</strong> Brave (10/10), Tor (10/10), Safari (8/10), Firefox (8/10)</p>
+                                    <p><strong>Security Leaders:</strong> Safari (9/10), Edge (9/10), Brave (9/10)</p>
+                                    <p><strong>Sustainability Leaders:</strong> Safari (9/10), Brave (9/10), Firefox (8/10)</p>
+                                    <p><strong>Energy Impact:</strong> AI searches consume 1.65x more energy than regular searches</p>
+                                    <p><strong>Most Efficient:</strong> Chrome (102.30 Wh average)</p>
+                                    <p><strong>Least Efficient:</strong> Firefox (506.07 Wh average, 4.9x more than Chrome)</p>
+                                </div>
+                                <div class="border-t-2 border-gray-300 pt-4 mt-4">
+                                    <h4 class="font-bold text-lg mb-2">Latest Research (2025-2026)</h4>
+                                    <div class="text-sm space-y-2">
+                                        <p><strong>Google Gemini (Official 2025):</strong> 0.24 Wh per AI prompt</p>
+                                        <p><strong>Standard Search:</strong> 0.00004-0.0003 kWh (Google, Vanderbauwhede 2024)</p>
+                                        <p><strong>AI Search Multiplier:</strong> 60-70× for full AI chat, 10-30× for AI Overviews</p>
+                                        <p><strong>Our Values:</strong> 0.0002 Wh standard, +0.0005 Wh AI (conservative estimates)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Key Sources -->
+                    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                        <button onclick="toggleCard('key-sources')" class="w-full p-8 text-left hover:bg-gray-50 transition flex justify-between items-center">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">🔬 Key Academic Sources</h2>
+                                <p class="text-lg text-gray-600">45 citations from top conferences</p>
+                            </div>
+                            <span class="text-4xl text-purple-600">+</span>
+                        </button>
+                        <div id="key-sources" class="hidden px-8 pb-8 animate-fade-in">
+                            <div class="bg-gray-50 rounded-2xl p-6 space-y-4">
+                                <div class="border-l-4 border-orange-500 pl-6 py-3 bg-orange-50">
+                                    <div class="font-bold text-lg">Energy Research (2024-2025)</div>
+                                    <ul class="text-sm text-gray-700 mt-2 space-y-1">
+                                        <li>• Google (2025): Gemini 0.24 Wh per prompt (official disclosure)</li>
+                                        <li>• Vanderbauwhede (2024): AI search 60-70× standard search</li>
+                                        <li>• Koomey et al. (2011): Data center efficiency models</li>
+                                        <li>• Barroso & Hölzle (2007): Energy-proportional computing</li>
+                                        <li>• Strubell et al. (2019): Deep learning energy costs</li>
+                                    </ul>
+                                </div>
+                                <div class="border-l-4 border-purple-600 pl-6 py-3">
+                                    <div class="font-bold text-lg">IEEE S&P 2026 (8 papers)</div>
+                                    <ul class="text-sm text-gray-700 mt-2 space-y-1">
+                                        <li>• State of Browser Process-Isolation</li>
+                                        <li>• WebCloak: LLM-Driven Web Agents</li>
+                                        <li>• Site Isolation in Agentic Browsers</li>
+                                        <li>• Web Tracker Detection Review</li>
+                                        <li>• KeyChaser: API Keys in Extensions</li>
+                                    </ul>
+                                </div>
+                                <div class="border-l-4 border-blue-600 pl-6 py-3">
+                                    <div class="font-bold text-lg">Privacy & Tracking</div>
+                                    <ul class="text-sm text-gray-700 mt-2 space-y-1">
+                                        <li>• Englehardt & Narayanan (2016): 1M site tracking study</li>
+                                        <li>• Iqbal et al. (2021): Fingerprinting detection (IEEE S&P)</li>
+                                        <li>• Felt et al. (2017): HTTPS adoption (USENIX Security)</li>
+                                    </ul>
+                                </div>
+                                <div class="border-l-4 border-green-600 pl-6 py-3">
+                                    <div class="font-bold text-lg">USENIX Security (3 papers)</div>
+                                    <ul class="text-sm text-gray-700 mt-2 space-y-1">
+                                        <li>• Browser Extension Privacy Risks</li>
+                                        <li>• Browser Fingerprint Inconsistencies</li>
+                                        <li>• Extension Fingerprinting via User Actions</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Browser Specifications -->
+                    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                        <button onclick="toggleCard('browser-specs')" class="w-full p-8 text-left hover:bg-gray-50 transition flex justify-between items-center">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">📚 Browser Specifications</h2>
+                                <p class="text-lg text-gray-600">Technical analysis of all 7 browsers</p>
+                            </div>
+                            <span class="text-4xl text-purple-600">+</span>
+                        </button>
+                        <div id="browser-specs" class="hidden px-8 pb-8 animate-fade-in">
+                            <div class="bg-gray-50 rounded-2xl p-6">
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Chrome</div>
+                                        <div class="text-sm text-gray-600">Privacy: 5/10 | Security: 8/10 | Sustainability: 6/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Firefox</div>
+                                        <div class="text-sm text-gray-600">Privacy: 8/10 | Security: 8/10 | Sustainability: 8/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Safari</div>
+                                        <div class="text-sm text-gray-600">Privacy: 8/10 | Security: 9/10 | Sustainability: 9/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Edge</div>
+                                        <div class="text-sm text-gray-600">Privacy: 6/10 | Security: 9/10 | Sustainability: 8/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Opera</div>
+                                        <div class="text-sm text-gray-600">Privacy: 5/10 | Security: 7/10 | Sustainability: 7/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl">
+                                        <div class="font-bold text-lg mb-2">Brave</div>
+                                        <div class="text-sm text-gray-600">Privacy: 10/10 | Security: 9/10 | Sustainability: 9/10</div>
+                                    </div>
+                                    <div class="bg-white p-4 rounded-xl col-span-2">
+                                        <div class="font-bold text-lg mb-2">Tor</div>
+                                        <div class="text-sm text-gray-600">Privacy: 10/10 | Security: 6/10 | Sustainability: 5/10</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Methodology -->
+                    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                        <button onclick="toggleCard('methodology')" class="w-full p-8 text-left hover:bg-gray-50 transition flex justify-between items-center">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">🔍 Research Methodology</h2>
+                                <p class="text-lg text-gray-600">How we conducted the study</p>
+                            </div>
+                            <span class="text-4xl text-purple-600">+</span>
+                        </button>
+                        <div id="methodology" class="hidden px-8 pb-8 animate-fade-in">
+                            <div class="bg-gray-50 rounded-2xl p-6 space-y-4 text-gray-700">
+                                <p><strong>Test Setup:</strong> <span id="surveyBrowsers">7</span> browsers × <span id="surveyEngines">4</span> search engines × 2 modes (AI/Non-AI) × 25 trials = 1,400 target tests</p>
+                                <p><strong>Actual Tests:</strong> <span id="surveyActualTests">—</span> high-quality tests with complete metrics</p>
+                                <p><strong>Metrics Collected:</strong> Energy (Wh), CPU (%), Memory (MB), Network (MB), Disk I/O (MB), Duration (s)</p>
+                                
+                                <div class="border-l-4 border-blue-500 bg-blue-50 pl-4 py-3 my-4">
+                                    <p class="font-semibold text-blue-900 mb-2">Energy Calculation Methodology:</p>
+                                    <p class="text-sm"><strong>Local Energy (±10%):</strong> MEASURED from CPU/memory via psutil. Based on Koomey et al. (2011) and Barroso & Hölzle (2007).</p>
+                                    <p class="text-sm mt-2"><strong>Remote Energy (±50-70%):</strong> ESTIMATED from literature. Standard: 0.0002 Wh, AI: +0.0005 Wh. Sources: Google (2025), Vanderbauwhede (2024).</p>
+                                </div>
+                                
+                                <div class="border-l-4 border-purple-500 bg-purple-50 pl-4 py-3 my-4">
+                                    <p class="font-semibold text-purple-900 mb-2">Winner Determination (Compare Page):</p>
+                                    <p class="text-sm"><strong>Weights:</strong> Energy 40%, Performance 30%, Privacy 20%, Security 10%</p>
+                                    <p class="text-sm mt-1"><strong>Sources:</strong> IPCC (climate urgency), Nielsen 2020 (UX), Acquisti 2015 (privacy), Whitten & Tygar 1999 (security)</p>
+                                    <p class="text-sm mt-2"><strong>Normalization:</strong> Min-max normalization (standard MCDA technique) converts all metrics to 0-1 scale. Lower is better for energy/performance, higher is better for privacy/security.</p>
+                                    <p class="text-sm mt-1"><strong>Formula:</strong> Score = (Energy × 0.40) + (Performance × 0.30) + (Privacy × 0.20) + (Security × 0.10)</p>
+                                </div>
+                                
+                                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 text-sm">
+                                    <p class="font-semibold text-yellow-900 mb-2">⚠️ Important Disclaimers:</p>
+                                    <ul class="list-disc ml-5 space-y-1 text-yellow-800">
+                                        <li>Remote energy values are ORDER OF MAGNITUDE estimates (cannot validate without datacenter access)</li>
+                                        <li>Use for RELATIVE comparisons (Browser A vs B), not absolute values</li>
+                                        <li>Total energy uncertainty: ±15-20%</li>
+                                        <li>Privacy scores based on Englehardt & Narayanan (2016) empirical study</li>
+                                    </ul>
+                                </div>
+                                
+                                <p><strong>AI Detection:</strong> Google AI Overviews, Bing Copilot with <span id="surveyAIRate">—</span>% success rate</p>
+                                <p><strong>Platform:</strong> macOS with automated Selenium testing</p>
+                                <p class="text-sm text-gray-600 mt-4 italic">Full methodology: RESEARCH_VALIDATED_METHODOLOGY.md</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function toggleCard(cardId) {
+            // Close all other cards
+            document.querySelectorAll('[id^="survey-"], [id^="key-"], [id^="browser-"], [id^="methodology"]').forEach(card => {
+                if (card.id !== cardId) {
+                    card.classList.add('hidden');
+                    // Reset + sign
+                    const btn = card.previousElementSibling;
+                    if (btn) btn.querySelector('span').textContent = '+';
+                }
+            });
+            
+            // Toggle current card
+            const card = document.getElementById(cardId);
+            const button = card.previousElementSibling;
+            const icon = button.querySelector('span');
+            
+            if (card.classList.contains('hidden')) {
+                card.classList.remove('hidden');
+                icon.textContent = '−';
+            } else {
+                card.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+    </script>
+
+    <!-- DATA PAGE -->
+    <div id="data" class="page hidden">
+        <section class="py-20 bg-gradient-to-br from-gray-50 to-purple-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <h1 class="text-6xl font-bold mb-4 bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">Data Explorer</h1>
+                <p class="text-2xl text-gray-600 mb-12">Interactive analysis of <span id="subtitleCount" class="font-bold text-purple-600">—</span> high-quality test results</p>
+
+                <!-- Stats Cards -->
+                <div class="grid grid-cols-4 gap-6 mb-12">
+                    <div class="bg-white rounded-3xl p-8 shadow-lg border-l-4 border-purple-600">
+                        <div class="text-sm text-gray-600 mb-2">Total Tests</div>
+                        <div class="text-4xl font-bold text-purple-600" id="statsTotal">347</div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-lg border-l-4 border-green-600">
+                        <div class="text-sm text-gray-600 mb-2">AI Enabled</div>
+                        <div class="text-4xl font-bold text-green-600" id="statsAI">—</div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-lg border-l-4 border-blue-600">
+                        <div class="text-sm text-gray-600 mb-2">Avg Energy</div>
+                        <div class="text-4xl font-bold text-blue-600" id="statsEnergy">—</div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-lg border-l-4 border-orange-600">
+                        <div class="text-sm text-gray-600 mb-2">Browsers</div>
+                        <div class="text-4xl font-bold text-orange-600">7</div>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="bg-white rounded-3xl p-8 mb-8 shadow-xl">
+                    <h3 class="text-2xl font-bold mb-6">Filter & Search</h3>
+                    <div class="grid grid-cols-4 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Browser</label>
+                            <select id="filterBrowser" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">All Browsers</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Search Engine</label>
+                            <select id="filterEngine" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">All Engines</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">AI Mode</label>
+                            <select id="filterAI" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">All</option>
+                                <option value="true">AI Enabled</option>
+                                <option value="false">Regular</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Energy Range</label>
+                            <select id="filterEnergy" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                <option value="">All</option>
+                                <option value="low">Low (< 200 Wh)</option>
+                                <option value="medium">Medium (200-500 Wh)</option>
+                                <option value="high">High (> 500 Wh)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex gap-4">
+                        <button onclick="applyFilters()" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white rounded-xl font-bold shadow-lg transition">
+                            Apply Filters
+                        </button>
+                        <button onclick="resetFilters()" class="px-8 py-3 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-xl font-bold transition">
+                            Reset
+                        </button>
+                        <button onclick="exportData()" class="ml-auto px-8 py-3 bg-green-600 hover:bg-green-700 text-white rounded-xl font-bold shadow-lg transition">
+                            📥 Export CSV
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Results Count & Pagination -->
+                <div class="mb-6 flex justify-between items-center">
+                    <p class="text-lg text-gray-600">Showing <span id="resultCount" class="font-bold text-purple-600">0</span> results</p>
+                    <div class="flex gap-2">
+                        <button onclick="changePage(-1)" id="prevBtn" class="px-4 py-2 bg-white border-2 border-gray-300 rounded-lg font-semibold hover:border-purple-600 disabled:opacity-50">
+                            ← Previous
+                        </button>
+                        <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-lg font-bold" id="pageInfo">Page 1</span>
+                        <button onclick="changePage(1)" id="nextBtn" class="px-4 py-2 bg-white border-2 border-gray-300 rounded-lg font-semibold hover:border-purple-600 disabled:opacity-50">
+                            Next →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Data Table -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-2xl">
+                    <div class="p-6 bg-gradient-to-r from-purple-600 to-indigo-600">
+                        <h3 class="text-2xl font-bold text-white">Test Results</h3>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead>
+                                <tr class="bg-gray-100 border-b-2 border-gray-200">
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Test ID</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Browser</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Engine</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">AI Mode</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Duration (s)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Energy (Wh)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">CPU Avg (%)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">CPU Max (%)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Memory (MB)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Memory (%)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Network (MB)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Disk I/O (MB)</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Timestamp</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dataTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- TEST PAGE -->
+    <div id="test" class="page hidden">
+        <section class="py-20 bg-gradient-to-br from-gray-50 to-purple-50">
+            <div class="max-w-6xl mx-auto px-6">
+                <h1 class="text-6xl font-bold mb-4 bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">🧪 Test</h1>
+                <p class="text-2xl text-gray-600 mb-12">Compare two browser configurations from our research data</p>
+
+                <!-- Test Configuration -->
+                <div class="bg-white rounded-3xl p-8 mb-8 shadow-xl">
+                    <div class="grid grid-cols-2 gap-8">
+                        <!-- Configuration 1 -->
+                        <div class="border-r-2 border-gray-200 pr-8">
+                            <h3 class="text-2xl font-bold mb-6 text-purple-600">Configuration 1</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Browser</label>
+                                    <select id="testBrowser1" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                        <option value="">Select Browser</option>
+                                        <option value="chrome">Chrome</option>
+                                        <option value="firefox">Firefox</option>
+                                        <option value="safari">Safari</option>
+                                        <option value="edge">Edge</option>
+                                        <option value="opera">Opera</option>
+                                        <option value="brave">Brave</option>
+                                        <option value="tor">Tor</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Search Engine</label>
+                                    <select id="testEngine1" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                                        <option value="">Select Search Engine</option>
+                                        <option value="google">Google</option>
+                                        <option value="bing">Bing</option>
+                                        <option value="duckduckgo">DuckDuckGo</option>
+                                        <option value="yahoo">Yahoo</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Configuration 2 -->
+                        <div class="pl-8">
+                            <h3 class="text-2xl font-bold mb-6 text-indigo-600">Configuration 2</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Browser</label>
+                                    <select id="testBrowser2" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-indigo-600 focus:border-indigo-600 focus:outline-none transition">
+                                        <option value="">Select Browser</option>
+                                        <option value="chrome">Chrome</option>
+                                        <option value="firefox">Firefox</option>
+                                        <option value="safari">Safari</option>
+                                        <option value="edge">Edge</option>
+                                        <option value="opera">Opera</option>
+                                        <option value="brave">Brave</option>
+                                        <option value="tor">Tor</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Search Engine</label>
+                                    <select id="testEngine2" class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-indigo-600 focus:border-indigo-600 focus:outline-none transition">
+                                        <option value="">Select Search Engine</option>
+                                        <option value="google">Google</option>
+                                        <option value="bing">Bing</option>
+                                        <option value="duckduckgo">DuckDuckGo</option>
+                                        <option value="yahoo">Yahoo</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6">
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Search Query (Optional)</label>
+                        <input type="text" id="testQuery" placeholder="Filter by specific query or leave blank for all tests..." class="w-full px-4 py-3 rounded-xl border-2 border-gray-300 text-lg font-medium hover:border-purple-600 focus:border-purple-600 focus:outline-none transition">
+                    </div>
+
+                    <button onclick="showConsentModal()" class="w-full mt-6 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-xl text-xl font-bold hover:shadow-2xl transition transform hover:scale-105">
+                        🚀 Run Comparison
+                    </button>
+                </div>
+
+                <!-- Consent Modal -->
+                <div id="consentModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+                    <div class="bg-white rounded-2xl max-w-2xl w-full p-8 shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">⚠️ Data Collection Consent</h3>
+                        <div class="mb-6 text-gray-700 space-y-3">
+                            <p class="text-lg">This tool will collect the following data from your browser during the test:</p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>System Metrics:</strong> CPU usage, memory usage, network activity, disk I/O</li>
+                                <li><strong>Browser Metrics:</strong> Page load time, energy consumption estimates</li>
+                                <li><strong>Privacy Metrics:</strong> Cookie counts, tracker detection, HTTPS status</li>
+                                <li><strong>AI Detection:</strong> Presence of AI-powered search features</li>
+                            </ul>
+                            <p class="text-lg mt-4">This data will be used to:</p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li>Compare the performance of your selected browser and search engine configurations</li>
+                                <li>Calculate energy consumption and determine the winner</li>
+                                <li>Provide you with detailed metrics and recommendations</li>
+                            </ul>
+                            <p class="text-sm mt-4 text-gray-600 italic">
+                                <strong>Note:</strong> All data is processed locally on your machine. No personal information or browsing history is collected or transmitted to external servers.
+                            </p>
+                        </div>
+                        <div class="flex gap-4">
+                            <button onclick="acceptConsent()" class="flex-1 bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-bold transition">
+                                ✓ Accept & Run Test
+                            </button>
+                            <button onclick="declineConsent()" class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-800 px-6 py-3 rounded-xl font-bold transition">
+                                ✗ Cancel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Results -->
+                <div id="testResults" class="hidden bg-white rounded-3xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold mb-6">Comparison Results</h3>
+                    
+                    <!-- Winner Banner -->
+                    <div id="winnerBanner" class="mb-8 p-6 rounded-2xl text-center"></div>
+
+                    <!-- Metrics Comparison Grid -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="bg-purple-50 rounded-xl p-6 border-2 border-purple-200">
+                            <h4 class="text-lg font-bold mb-4 text-purple-600" id="config1Name">Configuration 1</h4>
+                            <div class="space-y-3">
+                                <div class="flex justify-between"><span class="text-gray-600">Energy:</span><span class="font-bold" id="result1Energy">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">CPU Avg:</span><span class="font-bold" id="result1CPU">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Memory:</span><span class="font-bold" id="result1Memory">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Network:</span><span class="font-bold" id="result1Network">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Duration:</span><span class="font-bold" id="result1Duration">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Tests:</span><span class="font-bold" id="result1Tests">—</span></div>
+                            </div>
+                        </div>
+                        <div class="bg-indigo-50 rounded-xl p-6 border-2 border-indigo-200">
+                            <h4 class="text-lg font-bold mb-4 text-indigo-600" id="config2Name">Configuration 2</h4>
+                            <div class="space-y-3">
+                                <div class="flex justify-between"><span class="text-gray-600">Energy:</span><span class="font-bold" id="result2Energy">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">CPU Avg:</span><span class="font-bold" id="result2CPU">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Memory:</span><span class="font-bold" id="result2Memory">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Network:</span><span class="font-bold" id="result2Network">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Duration:</span><span class="font-bold" id="result2Duration">—</span></div>
+                                <div class="flex justify-between"><span class="text-gray-600">Tests:</span><span class="font-bold" id="result2Tests">—</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Privacy & Security Scores -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl p-6">
+                            <h4 class="text-lg font-bold mb-4">🔒 Privacy & Security</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <div class="text-sm text-gray-600 mb-1">Privacy</div>
+                                    <div class="text-3xl font-bold text-purple-600" id="privacy1Score">—</div>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-600 mb-1">Security</div>
+                                    <div class="text-3xl font-bold text-blue-600" id="security1Score">—</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-xl p-6">
+                            <h4 class="text-lg font-bold mb-4">🔒 Privacy & Security</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <div class="text-sm text-gray-600 mb-1">Privacy</div>
+                                    <div class="text-3xl font-bold text-purple-600" id="privacy2Score">—</div>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-600 mb-1">Security</div>
+                                    <div class="text-3xl font-bold text-blue-600" id="security2Score">—</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Comparison Chart -->
+                    <div class="mb-8">
+                        <h4 class="text-xl font-bold mb-4">Visual Comparison</h4>
+                        <canvas id="testComparisonChart" height="100"></canvas>
+                    </div>
+
+                    <!-- Detailed Metrics Table -->
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead>
+                                <tr class="bg-gray-100 border-b-2 border-gray-200">
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Metric</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Config 1</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Config 2</th>
+                                    <th class="px-4 py-3 text-left text-xs font-bold uppercase">Winner</th>
+                                </tr>
+                            </thead>
+                            <tbody id="comparisonTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const API = 'http://localhost:4500/api';
+        let browsers = [];
+        let rawData = [];
+        let filteredData = [];
+        let currentPage = 1;
+        const itemsPerPage = 20;
+        let selected1 = null;
+        let selected2 = null;
+        let chart = null;
+        let energyChart = null;
+        let resourceChart = null;
+        let efficiencyChart = null;
+        let autoRefreshInterval = null;
+        let lastDataCount = 0;
+
+        // Load on start
+        window.onload = () => {
+            console.log('Loading data...');
+            loadData();
+            
+            // Add event listeners to dropdowns
+            ['engine1', 'engine2', 'ai1', 'ai2'].forEach(id => {
+                document.getElementById(id).addEventListener('change', () => {
+                    if (selected1 && selected2) compare();
+                });
+            });
+        };
+
+        async function loadData() {
+            try {
+                console.log('Fetching data from API...');
+                
+                const [browsersRes, statsRes, compRes, dataRes] = await Promise.all([
+                    fetch(`${API}/browsers`).catch(e => { console.error('browsers fetch failed:', e); throw e; }),
+                    fetch(`${API}/stats`).catch(e => { console.error('stats fetch failed:', e); throw e; }),
+                    fetch(`${API}/comparison`).catch(e => { console.error('comparison fetch failed:', e); throw e; }),
+                    fetch(`${API}/raw-data`).catch(e => { console.error('raw-data fetch failed:', e); throw e; })
+                ]);
+
+                console.log('Responses received, parsing JSON...');
+                
+                browsers = await browsersRes.json();
+                const stats = await statsRes.json();
+                const comp = await compRes.json();
+                rawData = await dataRes.json();
+
+                console.log('Data loaded successfully:', { 
+                    browsers: browsers.length, 
+                    stats, 
+                    comp, 
+                    dataCount: rawData.length 
+                });
+
+                // Render home
+                document.getElementById('aiMultiplier').textContent = comp.multiplier + 'x';
+                document.getElementById('totalTests').textContent = stats.total_tests;
+                document.getElementById('totalBrowsers').textContent = stats.browsers;
+                document.getElementById('totalEngines').textContent = stats.search_engines;
+                
+                // Test setup info
+                document.getElementById('actualTests').textContent = stats.total_tests;
+                const aiTests = rawData.filter(d => d.ai).length;
+                const aiRate = ((aiTests / rawData.length) * 100).toFixed(1);
+                document.getElementById('aiDetectionRate').textContent = aiRate + '%';
+                const avgEnergy = (rawData.reduce((s, d) => s + d.energy, 0) / rawData.length).toFixed(2);
+                document.getElementById('avgEnergy').textContent = avgEnergy + ' Wh';
+                document.getElementById('matrixBrowsers').textContent = stats.browsers;
+                document.getElementById('matrixEngines').textContent = stats.search_engines;
+                
+                // Survey page
+                document.getElementById('surveyActualTests').textContent = stats.total_tests;
+                document.getElementById('surveyAIRate').textContent = aiRate;
+                document.getElementById('surveyBrowsers').textContent = stats.browsers;
+                document.getElementById('surveyEngines').textContent = stats.search_engines;
+
+                const top = document.getElementById('topBrowsers');
+                browsers.slice(0, 3).forEach((b, i) => {
+                    top.innerHTML += `
+                        <div class="bg-white rounded-3xl p-10 text-center shadow-lg">
+                            <div class="text-7xl mb-4">${['🥇','🥈','🥉'][i]}</div>
+                            <div class="text-3xl font-bold mb-2">${b.name}</div>
+                            <div class="text-xl text-gray-600">${b.energy} Wh</div>
+                        </div>
+                    `;
+                });
+
+                // Render compare
+                const sel1 = document.getElementById('browserSelect1');
+                const sel2 = document.getElementById('browserSelect2');
+                browsers.forEach(b => {
+                    sel1.innerHTML += `<div onclick="select(${JSON.stringify(b).replace(/"/g, '&quot;')}, 1, this)" class="bg-white rounded-2xl p-6 cursor-pointer border-2 border-gray-300 hover:border-purple-600 hover:shadow-lg transition-all duration-200"><div class="text-xl font-bold">${b.name}</div></div>`;
+                    sel2.innerHTML += `<div onclick="select(${JSON.stringify(b).replace(/"/g, '&quot;')}, 2, this)" class="bg-white rounded-2xl p-6 cursor-pointer border-2 border-gray-300 hover:border-purple-600 hover:shadow-lg transition-all duration-200"><div class="text-xl font-bold">${b.name}</div></div>`;
+                });
+
+                // Render research
+                ['privacy', 'security', 'sustainability'].forEach(metric => {
+                    const div = document.getElementById(metric + 'Scores');
+                    browsers.forEach(b => {
+                        div.innerHTML += `<div class="text-center"><div class="text-4xl font-bold text-purple-600 mb-2">${b[metric]}/10</div><div class="text-sm text-gray-600">${b.name}</div></div>`;
+                    });
+                });
+
+                // Render data with simple table
+                const fb = document.getElementById('filterBrowser');
+                const fe = document.getElementById('filterEngine');
+                [...new Set(rawData.map(d => d.browser))].forEach(b => fb.innerHTML += `<option value="${b}">${b.charAt(0).toUpperCase() + b.slice(1)}</option>`);
+                [...new Set(rawData.map(d => d.engine))].forEach(e => fe.innerHTML += `<option value="${e}">${e.charAt(0).toUpperCase() + e.slice(1)}</option>`);
+                
+                filteredData = rawData;
+                renderTable();
+                updateDataStats();
+                
+                // Update subtitle
+                document.getElementById('subtitleCount').textContent = rawData.length;
+                
+                lastDataCount = rawData.length;
+                startAutoRefresh();
+
+            } catch (err) {
+                console.error('Error:', err);
+                alert('Failed to load data: ' + err.message);
+            }
+        }
+
+        function startAutoRefresh() {
+            if (autoRefreshInterval) clearInterval(autoRefreshInterval);
+            
+            autoRefreshInterval = setInterval(async () => {
+                try {
+                    // Fetch all data
+                    const [browsersRes, statsRes, compRes, dataRes] = await Promise.all([
+                        fetch(`${API}/browsers`),
+                        fetch(`${API}/stats`),
+                        fetch(`${API}/comparison`),
+                        fetch(`${API}/raw-data`)
+                    ]);
+
+                    const newBrowsers = await browsersRes.json();
+                    const newStats = await statsRes.json();
+                    const newComp = await compRes.json();
+                    const newData = await dataRes.json();
+                    
+                    // Check if data changed
+                    if (newData.length !== lastDataCount) {
+                        console.log(`✓ Data updated: ${lastDataCount} → ${newData.length} tests`);
+                        
+                        // Update global data
+                        browsers = newBrowsers;
+                        rawData = newData;
+                        lastDataCount = newData.length;
+                        
+                        // Update HOME page
+                        document.getElementById('aiMultiplier').textContent = newComp.multiplier + 'x';
+                        document.getElementById('totalTests').textContent = newStats.total_tests;
+                        document.getElementById('totalBrowsers').textContent = newStats.browsers;
+                        document.getElementById('totalEngines').textContent = newStats.search_engines;
+                        
+                        // Update test setup info
+                        document.getElementById('actualTests').textContent = newStats.total_tests;
+                        const aiTests = newData.filter(d => d.ai).length;
+                        const aiRate = ((aiTests / newData.length) * 100).toFixed(1);
+                        document.getElementById('aiDetectionRate').textContent = aiRate + '%';
+                        const avgEnergy = (newData.reduce((s, d) => s + d.energy, 0) / newData.length).toFixed(2);
+                        document.getElementById('avgEnergy').textContent = avgEnergy + ' Wh';
+                        document.getElementById('matrixBrowsers').textContent = newStats.browsers;
+                        document.getElementById('matrixEngines').textContent = newStats.search_engines;
+                        
+                        // Update survey page
+                        document.getElementById('surveyActualTests').textContent = newStats.total_tests;
+                        document.getElementById('surveyAIRate').textContent = aiRate;
+                        document.getElementById('surveyBrowsers').textContent = newStats.browsers;
+                        document.getElementById('surveyEngines').textContent = newStats.search_engines;
+                        
+                        // Update top browsers
+                        const topDiv = document.getElementById('topBrowsers');
+                        topDiv.innerHTML = '';
+                        newBrowsers.slice(0, 3).forEach((b, i) => {
+                            topDiv.innerHTML += `
+                                <div class="bg-white rounded-3xl p-10 text-center shadow-lg">
+                                    <div class="text-7xl mb-4">${['🥇','🥈','🥉'][i]}</div>
+                                    <div class="text-3xl font-bold mb-2">${b.name}</div>
+                                    <div class="text-xl text-gray-600">${b.energy} Wh</div>
+                                </div>
+                            `;
+                        });
+                        
+                        // Update RESEARCH page
+                        ['privacy', 'security', 'sustainability'].forEach(metric => {
+                            const div = document.getElementById(metric + 'Scores');
+                            div.innerHTML = '';
+                            newBrowsers.forEach(b => {
+                                div.innerHTML += `<div class="text-center"><div class="text-4xl font-bold text-purple-600 mb-2">${b[metric]}/10</div><div class="text-sm text-gray-600">${b.name}</div></div>`;
+                            });
+                        });
+                        
+                        // Update DATA page
+                        document.getElementById('statsTotal').textContent = newData.length;
+                        document.getElementById('subtitleCount').textContent = newData.length;
+                        applyFilters();
+                        updateDataStats();
+                        
+                        console.log('✓ All pages updated');
+                    }
+                } catch (err) {
+                    console.error('Auto-refresh failed:', err);
+                }
+            }, 10000);
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('dataTableBody');
+            const start = (currentPage - 1) * itemsPerPage;
+            const end = start + itemsPerPage;
+            const pageData = filteredData.slice(start, end);
+            const totalPages = Math.ceil(filteredData.length / itemsPerPage);
+            
+            document.getElementById('resultCount').textContent = filteredData.length;
+            document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
+            document.getElementById('prevBtn').disabled = currentPage === 1;
+            document.getElementById('nextBtn').disabled = currentPage === totalPages;
+            
+            tbody.innerHTML = pageData.map((d, i) => `
+                <tr class="${i % 2 === 0 ? 'bg-white' : 'bg-gray-50'} hover:bg-purple-50">
+                    <td class="px-4 py-3 text-sm font-mono">#${d.id}</td>
+                    <td class="px-4 py-3"><span class="px-2 py-1 rounded-full text-xs font-semibold bg-purple-100 text-purple-800">${d.browser.charAt(0).toUpperCase() + d.browser.slice(1)}</span></td>
+                    <td class="px-4 py-3 text-sm">${d.engine.charAt(0).toUpperCase() + d.engine.slice(1)}</td>
+                    <td class="px-4 py-3">${d.ai ? '<span class="px-2 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">✓ AI</span>' : '<span class="px-2 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600">Regular</span>'}</td>
+                    <td class="px-4 py-3 text-sm font-semibold">${d.duration}s</td>
+                    <td class="px-4 py-3"><span class="text-base font-bold ${d.energy > 500 ? 'text-red-600' : d.energy > 200 ? 'text-yellow-600' : 'text-green-600'}">${d.energy}</span></td>
+                    <td class="px-4 py-3 text-sm">${d.cpu_mean}%</td>
+                    <td class="px-4 py-3 text-sm text-red-600 font-semibold">${d.cpu_max}%</td>
+                    <td class="px-4 py-3 text-sm">${d.memory_mb} MB</td>
+                    <td class="px-4 py-3 text-sm">${d.memory_percent}%</td>
+                    <td class="px-4 py-3 text-sm">${d.network_mb} MB</td>
+                    <td class="px-4 py-3 text-sm">${d.disk_mb} MB</td>
+                    <td class="px-4 py-3 text-xs text-gray-500">${d.timestamp}</td>
+                </tr>
+            `).join('');
+        }
+
+        function updateDataStats() {
+            const aiCount = rawData.filter(d => d.ai).length;
+            const avgEnergy = (rawData.reduce((sum, d) => sum + d.energy, 0) / rawData.length).toFixed(2);
+            
+            document.getElementById('statsAI').textContent = aiCount;
+            document.getElementById('statsEnergy').textContent = avgEnergy + ' Wh';
+        }
+
+        function changePage(direction) {
+            const totalPages = Math.ceil(filteredData.length / itemsPerPage);
+            currentPage += direction;
+            if (currentPage < 1) currentPage = 1;
+            if (currentPage > totalPages) currentPage = totalPages;
+            renderTable();
+        }
+
+        function applyFilters() {
+            const browser = document.getElementById('filterBrowser').value;
+            const engine = document.getElementById('filterEngine').value;
+            const ai = document.getElementById('filterAI').value;
+            const energy = document.getElementById('filterEnergy').value;
+
+            filteredData = rawData;
+            if (browser) filteredData = filteredData.filter(d => d.browser === browser);
+            if (engine) filteredData = filteredData.filter(d => d.engine === engine);
+            if (ai) filteredData = filteredData.filter(d => d.ai === (ai === 'true'));
+            if (energy === 'low') filteredData = filteredData.filter(d => d.energy < 200);
+            if (energy === 'medium') filteredData = filteredData.filter(d => d.energy >= 200 && d.energy <= 500);
+            if (energy === 'high') filteredData = filteredData.filter(d => d.energy > 500);
+
+            currentPage = 1;
+            renderTable();
+        }
+
+        function resetFilters() {
+            document.getElementById('filterBrowser').value = '';
+            document.getElementById('filterEngine').value = '';
+            document.getElementById('filterAI').value = '';
+            document.getElementById('filterEnergy').value = '';
+            filteredData = rawData;
+            currentPage = 1;
+            renderTable();
+        }
+
+        function exportData() {
+            const dataToExport = filteredData.length > 0 ? filteredData : rawData;
+            const csv = ['ID,Browser,Engine,AI,Duration(s),Energy(Wh),CPU_Avg(%),CPU_Max(%),Memory(MB),Memory(%),Network(MB),Disk_IO(MB),Timestamp'];
+            dataToExport.forEach(d => {
+                csv.push(`${d.id},${d.browser},${d.engine},${d.ai},${d.duration},${d.energy},${d.cpu_mean},${d.cpu_max},${d.memory_mb},${d.memory_percent},${d.network_mb},${d.disk_mb},${d.timestamp}`);
+            });
+            const blob = new Blob([csv.join('\n')], { type: 'text/csv' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `safe-web-data-${dataToExport.length}-tests.csv`;
+            a.click();
+            
+            console.log(`✓ Exported ${dataToExport.length} tests to CSV`);
+        }
+
+        function select(browser, num, el) {
+            const parent = el.parentElement;
+            parent.querySelectorAll('div').forEach(d => {
+                d.classList.remove('border-purple-600', 'bg-purple-50', 'shadow-lg', 'scale-105');
+            });
+            el.classList.add('border-purple-600', 'bg-purple-50', 'shadow-lg', 'scale-105');
+            
+            if (num === 1) selected1 = browser;
+            else selected2 = browser;
+            
+            if (selected1 && selected2) {
+                const engine1 = document.getElementById('engine1').value;
+                const engine2 = document.getElementById('engine2').value;
+                const ai1 = document.getElementById('ai1').value;
+                const ai2 = document.getElementById('ai2').value;
+                
+                if (selected1.name === selected2.name && engine1 === engine2 && ai1 === ai2) {
+                    alert('Please select different browsers or different search engines');
+                    return;
+                }
+                compare();
+            }
+        }
+
+        function compare() {
+            const engine1 = document.getElementById('engine1').value;
+            const engine2 = document.getElementById('engine2').value;
+            const ai1 = document.getElementById('ai1').value;
+            const ai2 = document.getElementById('ai2').value;
+
+            // Filter data for each selection
+            const data1 = rawData.filter(d => 
+                d.browser.toLowerCase() === selected1.name.toLowerCase() &&
+                d.engine.toLowerCase() === engine1 &&
+                (ai1 === '' || String(d.ai) === ai1)
+            );
+            const data2 = rawData.filter(d => 
+                d.browser.toLowerCase() === selected2.name.toLowerCase() &&
+                d.engine.toLowerCase() === engine2 &&
+                (ai2 === '' || String(d.ai) === ai2)
+            );
+
+            if (!data1.length || !data2.length) {
+                alert('No data available for selected combination');
+                return;
+            }
+
+            // Calculate averages for all 15 metrics
+            const avg1 = {
+                name: `${selected1.name} (${engine1})`,
+                energy: data1.reduce((s,d) => s + d.energy, 0) / data1.length,
+                cpu_mean: data1.reduce((s,d) => s + d.cpu_mean, 0) / data1.length,
+                cpu_max: data1.reduce((s,d) => s + d.cpu_max, 0) / data1.length,
+                cpu_min: data1.reduce((s,d) => s + d.cpu_min, 0) / data1.length,
+                memory_mb: data1.reduce((s,d) => s + d.memory_mb, 0) / data1.length,
+                memory_max_mb: data1.reduce((s,d) => s + d.memory_max_mb, 0) / data1.length,
+                memory_percent: data1.reduce((s,d) => s + d.memory_percent, 0) / data1.length,
+                network_mb: data1.reduce((s,d) => s + d.network_mb, 0) / data1.length,
+                disk_mb: data1.reduce((s,d) => s + d.disk_mb, 0) / data1.length,
+                duration: data1.reduce((s,d) => s + d.duration, 0) / data1.length
+            };
+            const avg2 = {
+                name: `${selected2.name} (${engine2})`,
+                energy: data2.reduce((s,d) => s + d.energy, 0) / data2.length,
+                cpu_mean: data2.reduce((s,d) => s + d.cpu_mean, 0) / data2.length,
+                cpu_max: data2.reduce((s,d) => s + d.cpu_max, 0) / data2.length,
+                cpu_min: data2.reduce((s,d) => s + d.cpu_min, 0) / data2.length,
+                memory_mb: data2.reduce((s,d) => s + d.memory_mb, 0) / data2.length,
+                memory_max_mb: data2.reduce((s,d) => s + d.memory_max_mb, 0) / data2.length,
+                memory_percent: data2.reduce((s,d) => s + d.memory_percent, 0) / data2.length,
+                network_mb: data2.reduce((s,d) => s + d.network_mb, 0) / data2.length,
+                disk_mb: data2.reduce((s,d) => s + d.disk_mb, 0) / data2.length,
+                duration: data2.reduce((s,d) => s + d.duration, 0) / data2.length
+            };
+
+            // Research-based weighted scoring (Koomey 2011, Nielsen 2020, Acquisti 2015)
+            // Normalize function (lower is better for performance, higher for privacy/security)
+            const normalize = (val1, val2, higherBetter = false) => {
+                if (val1 === 0 && val2 === 0) return [0.5, 0.5];
+                if (higherBetter) {
+                    const total = val1 + val2;
+                    return [val1/total, val2/total];
+                }
+                if (val1 === 0) return [1.0, 0.0];
+                if (val2 === 0) return [0.0, 1.0];
+                return [val2/(val1+val2), val1/(val1+val2)];
+            };
+
+            // Energy (40% weight)
+            const [energy1, energy2] = normalize(avg1.energy, avg2.energy);
+            
+            // Performance (30% weight) - average of CPU, memory, duration, network, disk
+            const [cpu1, cpu2] = normalize(avg1.cpu_mean, avg2.cpu_mean);
+            const [mem1, mem2] = normalize(avg1.memory_mb, avg2.memory_mb);
+            const [dur1, dur2] = normalize(avg1.duration, avg2.duration);
+            const [net1, net2] = normalize(avg1.network_mb, avg2.network_mb);
+            const [disk1, disk2] = normalize(avg1.disk_mb, avg2.disk_mb);
+            const perf1 = (cpu1 + mem1 + dur1 + net1 + disk1) / 5;
+            const perf2 = (cpu2 + mem2 + dur2 + net2 + disk2) / 5;
+            
+            // Privacy & Security (30% combined) - from research scores
+            const [priv1, priv2] = normalize(selected1.privacy, selected2.privacy, true);
+            const [sec1, sec2] = normalize(selected1.security, selected2.security, true);
+            
+            // Weighted total score
+            const score1 = (0.40 * energy1) + (0.30 * perf1) + (0.20 * priv1) + (0.10 * sec1);
+            const score2 = (0.40 * energy2) + (0.30 * perf2) + (0.20 * priv2) + (0.10 * sec2);
+            
+            console.log('Score1:', score1, 'Score2:', score2);
+            console.log('Energy:', energy1, energy2, 'Perf:', perf1, perf2, 'Priv:', priv1, priv2, 'Sec:', sec1, sec2);
+            
+            const scoreDiff = Math.abs(score1 - score2);
+            const winner = score1 > score2 ? 1 : (score2 > score1 ? 2 : 0);  // No threshold, only exact tie
+            const advantage = winner === 0 ? 0 : Math.round(scoreDiff * 100);
+
+            document.getElementById('comparisonResults').classList.remove('hidden');
+            const cards = document.getElementById('comparisonCards');
+            
+            cards.innerHTML = `
+                <div class="${winner === 1 ? 'bg-gradient-to-br from-purple-600 to-indigo-700 text-white' : 'bg-white border-2 border-gray-300'} rounded-3xl p-10 shadow-xl">
+                    ${winner === 1 ? '<div class="text-sm uppercase font-bold mb-4">🏆 WINNER</div>' : ''}
+                    ${winner === 0 && 1 === 1 ? '<div class="text-sm uppercase font-bold mb-4 text-gray-600">🤝 TIE</div>' : ''}
+                    <div class="text-4xl font-bold mb-4">${avg1.name}</div>
+                    <div class="text-2xl mb-6">Score: ${(score1 * 100).toFixed(1)}/100</div>
+                    <div class="space-y-3 text-lg">
+                        <div class="flex justify-between border-b pb-2"><span>⚡ Energy (40%)</span><b>${avg1.energy.toFixed(2)} Wh</b></div>
+                        <div class="flex justify-between border-b pb-2"><span>🚀 Performance (30%)</span><b>${((perf1) * 100).toFixed(1)}/100</b></div>
+                        <div class="flex justify-between border-b pb-2"><span>🔒 Privacy (20%)</span><b>${selected1.privacy}/10</b></div>
+                        <div class="flex justify-between"><span>🛡️ Security (10%)</span><b>${selected1.security}/10</b></div>
+                    </div>
+                </div>
+                <div class="${winner === 2 ? 'bg-gradient-to-br from-purple-600 to-indigo-700 text-white' : 'bg-white border-2 border-gray-300'} rounded-3xl p-10 shadow-xl">
+                    ${winner === 2 ? '<div class="text-sm uppercase font-bold mb-4">🏆 WINNER</div>' : ''}
+                    ${winner === 0 && 2 === 2 ? '<div class="text-sm uppercase font-bold mb-4 text-gray-600">🤝 TIE</div>' : ''}
+                    <div class="text-4xl font-bold mb-4">${avg2.name}</div>
+                    <div class="text-2xl mb-6">Score: ${(score2 * 100).toFixed(1)}/100</div>
+                    <div class="space-y-3 text-lg">
+                        <div class="flex justify-between border-b pb-2"><span>⚡ Energy (40%)</span><b>${avg2.energy.toFixed(2)} Wh</b></div>
+                        <div class="flex justify-between border-b pb-2"><span>🚀 Performance (30%)</span><b>${((perf2) * 100).toFixed(1)}/100</b></div>
+                        <div class="flex justify-between border-b pb-2"><span>🔒 Privacy (20%)</span><b>${selected2.privacy}/10</b></div>
+                        <div class="flex justify-between"><span>🛡️ Security (10%)</span><b>${selected2.security}/10</b></div>
+                    </div>
+                </div>
+            `;
+
+            // Destroy old charts
+            if (chart) chart.destroy();
+            if (energyChart) energyChart.destroy();
+            if (resourceChart) resourceChart.destroy();
+            if (efficiencyChart) efficiencyChart.destroy();
+
+            // Radar Chart
+            chart = new Chart(document.getElementById('comparisonChart'), {
+                type: 'radar',
+                data: {
+                    labels: ['Energy Efficiency', 'CPU Efficiency', 'Memory Efficiency'],
+                    datasets: [{
+                        label: avg1.name,
+                        data: [100 - avg1.energy/5, 100 - avg1.cpu_mean, 100 - avg1.memory_mb/50],
+                        borderColor: 'rgb(147, 51, 234)',
+                        backgroundColor: 'rgba(147, 51, 234, 0.2)'
+                    }, {
+                        label: avg2.name,
+                        data: [100 - avg2.energy/5, 100 - avg2.cpu_mean, 100 - avg2.memory_mb/50],
+                        borderColor: 'rgb(79, 70, 229)',
+                        backgroundColor: 'rgba(79, 70, 229, 0.2)'
+                    }]
+                },
+                options: { scales: { r: { max: 100 } } }
+            });
+
+            // Energy Bar Chart
+            energyChart = new Chart(document.getElementById('energyBarChart'), {
+                type: 'bar',
+                data: {
+                    labels: [avg1.name, avg2.name],
+                    datasets: [{
+                        label: 'Energy (Wh)',
+                        data: [avg1.energy, avg2.energy],
+                        backgroundColor: ['rgba(147, 51, 234, 0.8)', 'rgba(79, 70, 229, 0.8)']
+                    }]
+                },
+                options: { scales: { y: { beginAtZero: true } } }
+            });
+
+            // Resource Chart
+            resourceChart = new Chart(document.getElementById('resourceChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['CPU (%)', 'Memory (MB/10)'],
+                    datasets: [{
+                        label: avg1.name,
+                        data: [avg1.cpu_mean, avg1.memory_mb/10],
+                        backgroundColor: 'rgba(147, 51, 234, 0.8)'
+                    }, {
+                        label: avg2.name,
+                        data: [avg2.cpu_mean, avg2.memory_mb/10],
+                        backgroundColor: 'rgba(79, 70, 229, 0.8)'
+                    }]
+                }
+            });
+
+            // Efficiency Doughnut
+            const chartScore1 = (100 - avg1.energy/5) + (100 - avg1.cpu_mean) + (100 - avg1.memory_mb/50);
+            const chartScore2 = (100 - avg2.energy/5) + (100 - avg2.cpu_mean) + (100 - avg2.memory_mb/50);
+            efficiencyChart = new Chart(document.getElementById('efficiencyChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: [avg1.name, avg2.name],
+                    datasets: [{
+                        data: [chartScore1, chartScore2],
+                        backgroundColor: ['rgba(147, 51, 234, 0.8)', 'rgba(79, 70, 229, 0.8)']
+                    }]
+                }
+            });
+        }
+
+        // Test functionality
+        let availableBrowsers = [];
+        
+        // Load available browsers on page load
+        async function loadAvailableBrowsers() {
+            try {
+                const response = await fetch(`${API}/available-browsers`);
+                const data = await response.json();
+                availableBrowsers = data.available;
+            } catch (error) {
+                console.error('Failed to load available browsers:', error);
+            }
+        }
+        
+        function showConsentModal() {
+            document.getElementById('consentModal').classList.remove('hidden');
+        }
+        
+        function acceptConsent() {
+            document.getElementById('consentModal').classList.add('hidden');
+            runTest();
+        }
+        
+        function declineConsent() {
+            document.getElementById('consentModal').classList.add('hidden');
+            // Scroll back to top of test section
+            document.getElementById('test').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        
+        async function runTest() {
+            const browser1 = document.getElementById('testBrowser1').value;
+            const engine1 = document.getElementById('testEngine1').value;
+            const browser2 = document.getElementById('testBrowser2').value;
+            const engine2 = document.getElementById('testEngine2').value;
+            const query = document.getElementById('testQuery').value || 'weather today';
+
+            if (!browser1 || !engine1 || !browser2 || !engine2) {
+                showAlert('Please select both browser and search engine for both configurations', 'error');
+                return;
+            }
+
+            // Check if browsers are installed
+            if (!availableBrowsers.includes(browser1)) {
+                showAlert(`${browser1.charAt(0).toUpperCase() + browser1.slice(1)} is not installed on your system. Please install it first.`, 'error');
+                return;
+            }
+            if (!availableBrowsers.includes(browser2)) {
+                showAlert(`${browser2.charAt(0).toUpperCase() + browser2.slice(1)} is not installed on your system. Please install it first.`, 'error');
+                return;
+            }
+
+            // Show loading state
+            const banner = document.getElementById('winnerBanner');
+            banner.className = 'mb-8 p-6 rounded-2xl text-center bg-gradient-to-r from-blue-500 to-blue-600 text-white';
+            banner.innerHTML = '<div class="text-2xl font-bold">🔄 Starting tests...</div><div class="text-lg mt-2">Running tests sequentially with 5 second buffer between them</div>';
+            document.getElementById('testResults').classList.remove('hidden');
+
+            try {
+                // Run tests sequentially with buffer
+                banner.innerHTML = '<div class="text-2xl font-bold">🔄 Running Test 1...</div><div class="text-lg mt-2">Testing ' + browser1.toUpperCase() + ' + ' + engine1.toUpperCase() + '</div>';
+                
+                // Run live Selenium test 1
+                const response1 = await fetch(`${API}/run-live-test`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({browser: browser1, engine: engine1, query: query})
+                });
+                const result1 = await response1.json();
+                
+                if (!result1.success) {
+                    throw new Error(result1.error || 'Test 1 failed');
+                }
+                
+                // 5 second buffer
+                banner.innerHTML = '<div class="text-2xl font-bold">⏳ Buffer...</div><div class="text-lg mt-2">Waiting 5 seconds before next test</div>';
+                await new Promise(resolve => setTimeout(resolve, 5000));
+                
+                // Run live Selenium test 2
+                banner.innerHTML = '<div class="text-2xl font-bold">🔄 Running Test 2...</div><div class="text-lg mt-2">Testing ' + browser2.toUpperCase() + ' + ' + engine2.toUpperCase() + '</div>';
+                
+                const response2 = await fetch(`${API}/run-live-test`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({browser: browser2, engine: engine2, query: query})
+                });
+                const result2 = await response2.json();
+                
+                if (!result2.success) {
+                    throw new Error(result2.error || 'Test 2 failed');
+                }
+
+                // Computing phase with witty messages
+                const wittyMessages = [
+                    '🧮 Crunching the numbers...',
+                    '🔬 Analyzing performance data...',
+                    '⚡ Calculating energy consumption...',
+                    '🏆 Determining the champion...',
+                    '📊 Comparing all 35 metrics...',
+                    '🎯 Finding the winner...'
+                ];
+                
+                for (let i = 0; i < wittyMessages.length; i++) {
+                    banner.innerHTML = `<div class="text-2xl font-bold">${wittyMessages[i]}</div><div class="text-lg mt-2">Please wait...</div>`;
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                const m1 = result1.metrics;
+                const m2 = result2.metrics;
+
+                // Display configuration names with AI detection
+                const ai1 = result1.ai_detected ? ` 🤖 AI: ${result1.ai_type}` : ' (No AI)';
+                const ai2 = result2.ai_detected ? ` 🤖 AI: ${result2.ai_type}` : ' (No AI)';
+                document.getElementById('config1Name').textContent = `${browser1.charAt(0).toUpperCase() + browser1.slice(1)} + ${engine1.charAt(0).toUpperCase() + engine1.slice(1)}${ai1}`;
+                document.getElementById('config2Name').textContent = `${browser2.charAt(0).toUpperCase() + browser2.slice(1)} + ${engine2.charAt(0).toUpperCase() + engine2.slice(1)}${ai2}`;
+
+                // Display results
+                document.getElementById('result1Energy').textContent = m1.energy + ' Wh';
+                document.getElementById('result1CPU').textContent = m1.cpu_mean + '%';
+                document.getElementById('result1Memory').textContent = m1.memory_mb + ' MB';
+                document.getElementById('result1Network').textContent = m1.network_mb + ' MB';
+                document.getElementById('result1Duration').textContent = m1.duration + ' s';
+                document.getElementById('result1Tests').textContent = '1 (Live)';
+
+                document.getElementById('result2Energy').textContent = m2.energy + ' Wh';
+                document.getElementById('result2CPU').textContent = m2.cpu_mean + '%';
+                document.getElementById('result2Memory').textContent = m2.memory_mb + ' MB';
+                document.getElementById('result2Network').textContent = m2.network_mb + ' MB';
+                document.getElementById('result2Duration').textContent = m2.duration + ' s';
+                document.getElementById('result2Tests').textContent = '1 (Live)';
+
+                // Privacy & Security scores
+                // Calculate base scores from real-time analysis
+                const privacy1_raw = m1.privacy_score + (m1.tracker_blocking ? 1 : 0) + (m1.cookie_protection ? 1 : 0);
+                const privacy2_raw = m2.privacy_score + (m2.tracker_blocking ? 1 : 0) + (m2.cookie_protection ? 1 : 0);
+                const security1_raw = m1.security_score + (m1.https_enforcement ? 1 : 0);
+                const security2_raw = m2.security_score + (m2.https_enforcement ? 1 : 0);
+                
+                // Cap at 10 (nothing can exceed 10/10 scale)
+                const privacy1 = Math.min(10, privacy1_raw);
+                const privacy2 = Math.min(10, privacy2_raw);
+                const security1 = Math.min(10, security1_raw);
+                const security2 = Math.min(10, security2_raw);
+
+                // Update cards to show capped scores
+                document.getElementById('privacy1Score').textContent = `${privacy1.toFixed(1)}/10`;
+                document.getElementById('security1Score').textContent = `${security1.toFixed(1)}/10`;
+                document.getElementById('privacy2Score').textContent = `${privacy2.toFixed(1)}/10`;
+                document.getElementById('security2Score').textContent = `${security2.toFixed(1)}/10`;
+
+                // Determine winner using academic formula (same as Compare page)
+                // Normalize function (lower is better for performance, higher for privacy/security)
+                const normalize = (val1, val2, higherBetter = false) => {
+                    if (val1 === 0 && val2 === 0) return [0.5, 0.5];
+                    if (higherBetter) {
+                        const total = val1 + val2;
+                        return [val1/total, val2/total];
+                    }
+                    if (val1 === 0) return [1.0, 0.0];
+                    if (val2 === 0) return [0.0, 1.0];
+                    return [val2/(val1+val2), val1/(val1+val2)];
+                };
+
+                // Energy (40% weight)
+                const [energy1_norm, energy2_norm] = normalize(m1.energy, m2.energy);
+                
+                // Performance (30% weight) - average of CPU, memory, duration, network, disk
+                const [cpu1_norm, cpu2_norm] = normalize(m1.cpu_mean, m2.cpu_mean);
+                const [mem1_norm, mem2_norm] = normalize(m1.memory_mb, m2.memory_mb);
+                const [dur1_norm, dur2_norm] = normalize(m1.duration, m2.duration);
+                const [net1_norm, net2_norm] = normalize(m1.network_mb, m2.network_mb);
+                const [disk1_norm, disk2_norm] = normalize(m1.disk_mb, m2.disk_mb);
+                const perf1_norm = (cpu1_norm + mem1_norm + dur1_norm + net1_norm + disk1_norm) / 5;
+                const perf2_norm = (cpu2_norm + mem2_norm + dur2_norm + net2_norm + disk2_norm) / 5;
+                
+                // Privacy & Security (30% combined) - normalized scores
+                const [priv1_norm, priv2_norm] = normalize(privacy1, privacy2, true);
+                const [sec1_norm, sec2_norm] = normalize(security1, security2, true);
+                
+                // Weighted total score (Academic formula: Energy 40%, Performance 30%, Privacy 20%, Security 10%)
+                const score1 = (0.40 * energy1_norm) + (0.30 * perf1_norm) + (0.20 * priv1_norm) + (0.10 * sec1_norm);
+                const score2 = (0.40 * energy2_norm) + (0.30 * perf2_norm) + (0.20 * priv2_norm) + (0.10 * sec2_norm);
+
+                const config1Name = `${browser1.charAt(0).toUpperCase() + browser1.slice(1)} + ${engine1.charAt(0).toUpperCase() + engine1.slice(1)}`;
+                const config2Name = `${browser2.charAt(0).toUpperCase() + browser2.slice(1)} + ${engine2.charAt(0).toUpperCase() + engine2.slice(1)}`;
+
+                const scoreDiff = Math.abs(score1 - score2);
+                const winner = score1 > score2 ? 1 : (score2 > score1 ? 2 : 0);
+                const advantage = winner === 0 ? 0 : Math.round(scoreDiff * 100);
+
+                if (score1 > score2) {
+                    banner.className = 'mb-8 p-6 rounded-2xl text-center bg-gradient-to-r from-purple-500 to-purple-600 text-white';
+                    banner.innerHTML = `<div class="text-3xl font-bold">🏆 ${config1Name} Wins!</div><div class="text-lg mt-2">${advantage}% more efficient overall (Energy: 40%, Performance: 30%, Privacy: 20%, Security: 10%)</div>`;
+                } else if (score2 > score1) {
+                    banner.className = 'mb-8 p-6 rounded-2xl text-center bg-gradient-to-r from-indigo-500 to-indigo-600 text-white';
+                    banner.innerHTML = `<div class="text-3xl font-bold">🏆 ${config2Name} Wins!</div><div class="text-lg mt-2">${advantage}% more efficient overall (Energy: 40%, Performance: 30%, Privacy: 20%, Security: 10%)</div>`;
+                } else {
+                    banner.className = 'mb-8 p-6 rounded-2xl text-center bg-gradient-to-r from-gray-500 to-gray-600 text-white';
+                    banner.innerHTML = `<div class="text-3xl font-bold">🤝 It's a Tie!</div><div class="text-lg mt-2">Both configurations perform equally well across all metrics</div>`;
+                }
+                
+                // Add scoring explanation with real-time AI analysis
+                const explanation = document.createElement('div');
+                explanation.className = 'mb-8 p-6 rounded-2xl bg-blue-50 border-2 border-blue-200';
+                
+                // Calculate AI energy impact from actual test data
+                let aiEnergyInfo = 'No AI detected in either configuration.';
+                if (result1.ai_detected && !result2.ai_detected) {
+                    const aiMultiplier = (m1.energy / m2.energy).toFixed(2);
+                    aiEnergyInfo = `AI detected in ${config1Name}. Uses ${aiMultiplier}x more energy than non-AI.`;
+                } else if (result2.ai_detected && !result1.ai_detected) {
+                    const aiMultiplier = (m2.energy / m1.energy).toFixed(2);
+                    aiEnergyInfo = `AI detected in ${config2Name}. Uses ${aiMultiplier}x more energy than non-AI.`;
+                } else if (result1.ai_detected && result2.ai_detected) {
+                    aiEnergyInfo = `AI detected in both configurations. Energy comparison based on actual measured values.`;
+                }
+                
+                explanation.innerHTML = `
+                    <h4 class="text-xl font-bold mb-3 text-blue-900">📊 How We Determine the Winner</h4>
+                    <div class="text-sm text-gray-700 space-y-2">
+                        <p><strong>Research-Based Scoring System:</strong></p>
+                        <ul class="list-disc ml-6 space-y-1">
+                            <li><strong>Energy (40%)</strong> - Most critical for sustainability (IPCC climate urgency)</li>
+                            <li><strong>Performance (30%)</strong> - User experience (Nielsen 2020): Average of CPU, Memory, Duration, Network, Disk</li>
+                            <li><strong>Privacy Score (20%)</strong> - Real-time: Config1=${m1.privacy_score}/10, Config2=${m2.privacy_score}/10 (Acquisti 2015)</li>
+                            <li><strong>Security Score (10%)</strong> - Real-time: Config1=${m1.security_score}/10, Config2=${m2.security_score}/10 (Whitten & Tygar 1999)</li>
+                        </ul>
+                        <p class="mt-3"><strong>AI Detection:</strong> ${aiEnergyInfo}</p>
+                        <p class="mt-2 text-xs text-gray-600">All metrics measured in real-time during this test. Privacy/Security scores calculated from actual page analysis.</p>
+                    </div>
+                `;
+                banner.parentElement.insertBefore(explanation, banner.nextSibling);
+
+                // Comparison table with ALL 35 metrics
+                const metrics = [
+                    // CPU Metrics (5)
+                    {name: 'CPU Mean (%)', val1: m1.cpu_mean, val2: m2.cpu_mean},
+                    {name: 'CPU Max (%)', val1: m1.cpu_max, val2: m2.cpu_max},
+                    {name: 'CPU Min (%)', val1: m1.cpu_min, val2: m2.cpu_min},
+                    {name: 'CPU StdDev', val1: m1.cpu_stddev, val2: m2.cpu_stddev},
+                    {name: 'CPU Samples', val1: m1.cpu_samples, val2: m2.cpu_samples},
+                    
+                    // Memory Metrics (6)
+                    {name: 'Memory Mean (MB)', val1: m1.memory_mb, val2: m2.memory_mb},
+                    {name: 'Memory Max (MB)', val1: m1.memory_max_mb, val2: m2.memory_max_mb},
+                    {name: 'Memory Min (MB)', val1: m1.memory_min_mb, val2: m2.memory_min_mb},
+                    {name: 'Memory (%)', val1: m1.memory_percent, val2: m2.memory_percent},
+                    {name: 'Memory Max (%)', val1: m1.memory_max_percent, val2: m2.memory_max_percent},
+                    {name: 'Memory StdDev (MB)', val1: m1.memory_stddev, val2: m2.memory_stddev},
+                    
+                    // Network Metrics (4)
+                    {name: 'Network Total (MB)', val1: m1.network_mb, val2: m2.network_mb},
+                    {name: 'Network Sent (MB)', val1: m1.network_sent_mb, val2: m2.network_sent_mb},
+                    {name: 'Network Recv (MB)', val1: m1.network_recv_mb, val2: m2.network_recv_mb},
+                    {name: 'Network Packets', val1: m1.network_packets, val2: m2.network_packets},
+                    
+                    // Disk Metrics (4)
+                    {name: 'Disk Total I/O (MB)', val1: m1.disk_mb, val2: m2.disk_mb},
+                    {name: 'Disk Read (MB)', val1: m1.disk_read_mb, val2: m2.disk_read_mb},
+                    {name: 'Disk Write (MB)', val1: m1.disk_write_mb, val2: m2.disk_write_mb},
+                    {name: 'Disk Operations', val1: m1.disk_operations, val2: m2.disk_operations},
+                    
+                    // Energy Metrics (3)
+                    {name: 'Local Energy (Wh)', val1: m1.local_energy, val2: m2.local_energy},
+                    {name: 'Remote Energy (Wh)', val1: m1.remote_energy, val2: m2.remote_energy},
+                    {name: 'Total Energy (Wh)', val1: m1.energy, val2: m2.energy},
+                    
+                    // Performance Metrics (3)
+                    {name: 'Duration (s)', val1: m1.duration, val2: m2.duration},
+                    {name: 'Page Load Time (s)', val1: m1.page_load_time, val2: m2.page_load_time},
+                    {name: 'Response Time (s)', val1: m1.response_time, val2: m2.response_time},
+                    
+                    // Privacy & Security (5) - Show capped scores (max 10/10)
+                    {name: 'Privacy Score', val1: privacy1, val2: privacy2, higher: true},
+                    {name: 'Security Score', val1: security1, val2: security2, higher: true},
+                    {name: 'Tracker Blocking', val1: m1.tracker_blocking ? 1 : 0, val2: m2.tracker_blocking ? 1 : 0, higher: true},
+                    {name: 'HTTPS Enforcement', val1: m1.https_enforcement ? 1 : 0, val2: m2.https_enforcement ? 1 : 0, higher: true},
+                    {name: 'Cookie Protection', val1: m1.cookie_protection ? 1 : 0, val2: m2.cookie_protection ? 1 : 0, higher: true},
+                    
+                    // Process Metrics (3)
+                    {name: 'Process Count', val1: m1.process_count, val2: m2.process_count},
+                    {name: 'Thread Count', val1: m1.thread_count, val2: m2.thread_count},
+                    {name: 'Handle Count', val1: m1.handle_count, val2: m2.handle_count}
+                ];
+
+                const tbody = document.getElementById('comparisonTableBody');
+                tbody.innerHTML = metrics.map(m => {
+                    let winner;
+                    let val1Display = m.val1;
+                    let val2Display = m.val2;
+                    
+                    // Format boolean values as Yes/No
+                    if (m.name.includes('Blocking') || m.name.includes('Enforcement') || m.name.includes('Protection')) {
+                        val1Display = m.val1 ? 'Yes' : 'No';
+                        val2Display = m.val2 ? 'Yes' : 'No';
+                    } else {
+                        val1Display = typeof m.val1 === 'number' ? m.val1.toFixed(2) : m.val1;
+                        val2Display = typeof m.val2 === 'number' ? m.val2.toFixed(2) : m.val2;
+                    }
+                    
+                    if (m.higher) {
+                        winner = m.val1 > m.val2 ? 'Config 1 ✓' : (m.val2 > m.val1 ? 'Config 2 ✓' : 'Tie');
+                    } else {
+                        winner = m.val1 < m.val2 ? 'Config 1 ✓' : (m.val2 < m.val1 ? 'Config 2 ✓' : 'Tie');
+                    }
+                    const winnerColor = winner.includes('Config 1') ? 'text-purple-600' : (winner.includes('Config 2') ? 'text-indigo-600' : 'text-gray-600');
+                    return `
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="px-4 py-3 font-medium">${m.name}</td>
+                            <td class="px-4 py-3">${val1Display}</td>
+                            <td class="px-4 py-3">${val2Display}</td>
+                            <td class="px-4 py-3 ${winnerColor} font-bold">${winner}</td>
+                        </tr>
+                    `;
+                }).join('');
+
+                // Comparison chart
+                const ctx = document.getElementById('testComparisonChart');
+                if (window.testChart) window.testChart.destroy();
+                window.testChart = new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Energy (Wh)', 'CPU (%)', 'Memory (MB/100)', 'Network (MB×10)', 'Duration (s×10)'],
+                        datasets: [{
+                            label: `${browser1.charAt(0).toUpperCase() + browser1.slice(1)} + ${engine1.charAt(0).toUpperCase() + engine1.slice(1)}`,
+                            data: [m1.energy, m1.cpu_mean, m1.memory_mb/100, m1.network_mb*10, m1.duration*10],
+                            backgroundColor: 'rgba(147, 51, 234, 0.8)'
+                        }, {
+                            label: `${browser2.charAt(0).toUpperCase() + browser2.slice(1)} + ${engine2.charAt(0).toUpperCase() + engine2.slice(1)}`,
+                            data: [m2.energy, m2.cpu_mean, m2.memory_mb/100, m2.network_mb*10, m2.duration*10],
+                            backgroundColor: 'rgba(79, 70, 229, 0.8)'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: {position: 'top'},
+                            title: {display: true, text: 'Live Test Results (normalized for visualization)'}
+                        }
+                    }
+                });
+
+            } catch (error) {
+                banner.className = 'mb-8 p-6 rounded-2xl text-center bg-gradient-to-r from-red-500 to-red-600 text-white';
+                banner.innerHTML = `<div class="text-2xl font-bold">❌ Test Failed</div><div class="text-lg mt-2">${error.message}</div>`;
+            }
+        }
+
+        function showPage(name) {
+            document.querySelectorAll('.page').forEach(p => p.classList.add('hidden'));
+            document.getElementById(name).classList.remove('hidden');
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('text-gray-900'));
+            event.target.classList.add('text-gray-900');
+            window.scrollTo(0, 0);
+            
+            // Load available browsers when Test page is shown
+            if (name === 'test') {
+                loadAvailableBrowsers();
+            }
+        }
+        
+        function showAlert(message, type = 'error') {
+            // Create alert element
+            const alert = document.createElement('div');
+            alert.className = `fixed top-4 right-4 z-50 max-w-md p-6 rounded-2xl shadow-2xl transform transition-all duration-500 ease-out ${
+                type === 'error' 
+                    ? 'bg-gradient-to-r from-red-500 to-red-600' 
+                    : 'bg-gradient-to-r from-green-500 to-green-600'
+            } text-white`;
+            alert.style.transform = 'translateX(400px)';
+            alert.innerHTML = `
+                <div class="flex items-start">
+                    <div class="flex-shrink-0">
+                        <span class="text-3xl">${type === 'error' ? '⚠️' : '✓'}</span>
+                    </div>
+                    <div class="ml-4 flex-1">
+                        <p class="text-lg font-bold mb-1">${type === 'error' ? 'Browser Not Found' : 'Success'}</p>
+                        <p class="text-sm">${message}</p>
+                    </div>
+                    <button onclick="this.parentElement.parentElement.remove()" class="ml-4 text-white hover:text-gray-200">
+                        <span class="text-2xl">×</span>
+                    </button>
+                </div>
+            `;
+            
+            document.body.appendChild(alert);
+            
+            // Animate in
+            setTimeout(() => {
+                alert.style.transform = 'translateX(0)';
+            }, 10);
+            
+            // Auto remove after 5 seconds
+            setTimeout(() => {
+                alert.style.transform = 'translateX(400px)';
+                setTimeout(() => alert.remove(), 500);
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

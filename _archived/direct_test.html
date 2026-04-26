@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Direct Test</title>
+</head>
+<body>
+    <h1>Direct DOM Test</h1>
+    <div id="aiMultiplier">Loading...</div>
+    <div id="totalTests">—</div>
+    <div id="totalBrowsers">—</div>
+    <div id="topBrowsers"></div>
+    
+    <script>
+    // Test direct DOM manipulation
+    document.getElementById('aiMultiplier').textContent = '1.65x';
+    document.getElementById('totalTests').textContent = '1258';
+    document.getElementById('totalBrowsers').textContent = '7';
+    
+    // Test API call
+    fetch('http://localhost:4500/api/browsers')
+        .then(response => response.json())
+        .then(data => {
+            console.log('API Data:', data);
+            const topDiv = document.getElementById('topBrowsers');
+            topDiv.innerHTML = '<div>Chrome: ' + data[0].energy + ' Wh</div>';
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            document.getElementById('topBrowsers').innerHTML = 'Error: ' + error.message;
+        });
+    </script>
+</body>
+</html>

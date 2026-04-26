@@ -1,0 +1,2929 @@
+2026-04-22 05:31:22,015 - Database initialized successfully
+2026-04-22 05:31:22,016 - System monitoring started
+2026-04-22 05:31:22,016 - Launching Microsoft Edge
+2026-04-22 05:31:23,329 - Successfully launched Microsoft Edge
+2026-04-22 05:31:23,329 - Navigating to https://www.google.com
+2026-04-22 05:31:29,051 - Search completed: 'What are the environmental impacts of climate change on ocean ecosystems?' on Google
+2026-04-22 05:31:31,055 - Detecting AI features for google
+2026-04-22 05:32:33,372 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:32:33,378 - Created test run 1929
+2026-04-22 05:32:33,379 - Saved system metrics for test run 1929
+2026-04-22 05:32:33,379 - Saved energy calculation for test run 1929
+2026-04-22 05:32:33,380 - Saved energy calculation for test run 1929
+2026-04-22 05:32:33,381 - Saved AI detection for test run 1929
+2026-04-22 05:32:33,381 - Updated test run 1929
+2026-04-22 05:32:33,477 - Closed edge browser
+2026-04-22 05:32:33,480 - System monitoring started
+2026-04-22 05:32:33,480 - Launching Microsoft Edge
+2026-04-22 05:32:34,083 - Successfully launched Microsoft Edge
+2026-04-22 05:32:34,083 - Navigating to https://www.google.com
+2026-04-22 05:32:39,748 - Search completed: 'How does artificial intelligence affect job markets and employment trends?' on Google
+2026-04-22 05:32:41,753 - Detecting AI features for google
+2026-04-22 05:33:44,858 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:33:44,860 - Created test run 1930
+2026-04-22 05:33:44,861 - Saved system metrics for test run 1930
+2026-04-22 05:33:44,861 - Saved energy calculation for test run 1930
+2026-04-22 05:33:44,861 - Saved energy calculation for test run 1930
+2026-04-22 05:33:44,862 - Saved AI detection for test run 1930
+2026-04-22 05:33:44,862 - Updated test run 1930
+2026-04-22 05:33:44,949 - Closed edge browser
+2026-04-22 05:33:44,952 - System monitoring started
+2026-04-22 05:33:44,952 - Launching Microsoft Edge
+2026-04-22 05:33:45,524 - Successfully launched Microsoft Edge
+2026-04-22 05:33:45,524 - Navigating to https://www.google.com
+2026-04-22 05:33:51,135 - Search completed: 'What are the health benefits of renewable energy compared to fossil fuels?' on Google
+2026-04-22 05:33:53,140 - Detecting AI features for google
+2026-04-22 05:34:56,315 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:34:56,317 - Created test run 1931
+2026-04-22 05:34:56,318 - Saved system metrics for test run 1931
+2026-04-22 05:34:56,318 - Saved energy calculation for test run 1931
+2026-04-22 05:34:56,318 - Saved energy calculation for test run 1931
+2026-04-22 05:34:56,319 - Saved AI detection for test run 1931
+2026-04-22 05:34:56,319 - Updated test run 1931
+2026-04-22 05:34:56,406 - Closed edge browser
+2026-04-22 05:34:56,407 - System monitoring started
+2026-04-22 05:34:56,407 - Launching Microsoft Edge
+2026-04-22 05:34:56,956 - Successfully launched Microsoft Edge
+2026-04-22 05:34:56,956 - Navigating to https://www.google.com
+2026-04-22 05:35:02,646 - Search completed: 'Explain quantum computing applications in healthcare and medical research' on Google
+2026-04-22 05:35:04,651 - Detecting AI features for google
+2026-04-22 05:36:07,787 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:36:07,789 - Created test run 1932
+2026-04-22 05:36:07,790 - Saved system metrics for test run 1932
+2026-04-22 05:36:07,790 - Saved energy calculation for test run 1932
+2026-04-22 05:36:07,791 - Saved energy calculation for test run 1932
+2026-04-22 05:36:07,791 - Saved AI detection for test run 1932
+2026-04-22 05:36:07,792 - Updated test run 1932
+2026-04-22 05:36:07,879 - Closed edge browser
+2026-04-22 05:36:07,880 - System monitoring started
+2026-04-22 05:36:07,880 - Launching Microsoft Edge
+2026-04-22 05:36:08,453 - Successfully launched Microsoft Edge
+2026-04-22 05:36:08,453 - Navigating to https://www.google.com
+2026-04-22 05:36:14,073 - Search completed: 'What are sustainable transportation solutions for urban cities?' on Google
+2026-04-22 05:36:16,077 - Detecting AI features for google
+2026-04-22 05:37:19,246 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:37:19,248 - Created test run 1933
+2026-04-22 05:37:19,249 - Saved system metrics for test run 1933
+2026-04-22 05:37:19,249 - Saved energy calculation for test run 1933
+2026-04-22 05:37:19,250 - Saved energy calculation for test run 1933
+2026-04-22 05:37:19,250 - Saved AI detection for test run 1933
+2026-04-22 05:37:19,251 - Updated test run 1933
+2026-04-22 05:37:19,337 - Closed edge browser
+2026-04-22 05:37:19,340 - System monitoring started
+2026-04-22 05:37:19,340 - Launching Microsoft Edge
+2026-04-22 05:37:19,855 - Successfully launched Microsoft Edge
+2026-04-22 05:37:19,855 - Navigating to https://www.google.com
+2026-04-22 05:37:25,508 - Search completed: 'How does blockchain technology impact financial security and privacy?' on Google
+2026-04-22 05:37:27,512 - Detecting AI features for google
+2026-04-22 05:38:30,701 - System monitoring stopped. Collected 71 data points
+2026-04-22 05:38:30,703 - Created test run 1934
+2026-04-22 05:38:30,703 - Saved system metrics for test run 1934
+2026-04-22 05:38:30,704 - Saved energy calculation for test run 1934
+2026-04-22 05:38:30,704 - Saved energy calculation for test run 1934
+2026-04-22 05:38:30,705 - Saved AI detection for test run 1934
+2026-04-22 05:38:30,705 - Updated test run 1934
+2026-04-22 05:38:30,785 - Closed edge browser
+2026-04-22 05:38:30,787 - System monitoring started
+2026-04-22 05:38:30,787 - Launching Microsoft Edge
+2026-04-22 05:38:31,269 - Successfully launched Microsoft Edge
+2026-04-22 05:38:31,269 - Navigating to https://www.google.com
+2026-04-22 05:38:36,829 - Search completed: 'What are the ethical implications of gene editing in humans?' on Google
+2026-04-22 05:38:38,832 - Detecting AI features for google
+2026-04-22 05:39:51,188 - System monitoring stopped. Collected 80 data points
+2026-04-22 05:39:51,190 - Created test run 1935
+2026-04-22 05:39:51,191 - Saved system metrics for test run 1935
+2026-04-22 05:39:51,191 - Saved energy calculation for test run 1935
+2026-04-22 05:39:51,192 - Saved energy calculation for test run 1935
+2026-04-22 05:39:51,193 - Saved AI detection for test run 1935
+2026-04-22 05:39:51,193 - Updated test run 1935
+2026-04-22 05:39:51,305 - Closed edge browser
+2026-04-22 05:39:51,307 - System monitoring started
+2026-04-22 05:39:51,307 - Launching Microsoft Edge
+2026-04-22 05:39:51,871 - Successfully launched Microsoft Edge
+2026-04-22 05:39:51,871 - Navigating to https://www.google.com
+2026-04-22 05:39:57,418 - Search completed: 'How does social media influence mental health in teenagers?' on Google
+2026-04-22 05:39:59,418 - Detecting AI features for google
+2026-04-22 05:41:11,795 - System monitoring stopped. Collected 80 data points
+2026-04-22 05:41:11,797 - Created test run 1936
+2026-04-22 05:41:11,797 - Saved system metrics for test run 1936
+2026-04-22 05:41:11,797 - Saved energy calculation for test run 1936
+2026-04-22 05:41:11,798 - Saved energy calculation for test run 1936
+2026-04-22 05:41:11,798 - Saved AI detection for test run 1936
+2026-04-22 05:41:11,798 - Updated test run 1936
+2026-04-22 05:41:11,910 - Closed edge browser
+2026-04-22 05:41:11,911 - System monitoring started
+2026-04-22 05:41:11,911 - Launching Microsoft Edge
+2026-04-22 05:41:12,441 - Successfully launched Microsoft Edge
+2026-04-22 05:41:12,441 - Navigating to https://www.google.com
+2026-04-22 05:41:18,052 - Search completed: 'What are the economic effects of universal basic income?' on Google
+2026-04-22 05:41:20,059 - Detecting AI features for google
+2026-04-22 05:42:22,541 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:42:22,543 - Created test run 1937
+2026-04-22 05:42:22,544 - Saved system metrics for test run 1937
+2026-04-22 05:42:22,544 - Saved energy calculation for test run 1937
+2026-04-22 05:42:22,545 - Saved energy calculation for test run 1937
+2026-04-22 05:42:22,546 - Saved AI detection for test run 1937
+2026-04-22 05:42:22,546 - Updated test run 1937
+2026-04-22 05:42:22,636 - Closed edge browser
+2026-04-22 05:42:22,638 - System monitoring started
+2026-04-22 05:42:22,638 - Launching Microsoft Edge
+2026-04-22 05:42:23,184 - Successfully launched Microsoft Edge
+2026-04-22 05:42:23,184 - Navigating to https://www.google.com
+2026-04-22 05:42:28,783 - Search completed: 'How does deforestation contribute to global biodiversity loss?' on Google
+2026-04-22 05:42:30,793 - Detecting AI features for google
+2026-04-22 05:43:33,212 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:43:33,213 - Created test run 1938
+2026-04-22 05:43:33,214 - Saved system metrics for test run 1938
+2026-04-22 05:43:33,215 - Saved energy calculation for test run 1938
+2026-04-22 05:43:33,215 - Saved energy calculation for test run 1938
+2026-04-22 05:43:33,216 - Saved AI detection for test run 1938
+2026-04-22 05:43:33,216 - Updated test run 1938
+2026-04-22 05:43:33,297 - Closed edge browser
+2026-04-22 05:43:33,300 - System monitoring started
+2026-04-22 05:43:33,300 - Launching Microsoft Edge
+2026-04-22 05:43:33,849 - Successfully launched Microsoft Edge
+2026-04-22 05:43:33,849 - Navigating to https://www.google.com
+2026-04-22 05:43:39,443 - Search completed: 'What are the benefits and risks of nuclear energy?' on Google
+2026-04-22 05:43:41,453 - Detecting AI features for google
+2026-04-22 05:44:43,891 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:44:43,893 - Created test run 1939
+2026-04-22 05:44:43,894 - Saved system metrics for test run 1939
+2026-04-22 05:44:43,894 - Saved energy calculation for test run 1939
+2026-04-22 05:44:43,895 - Saved energy calculation for test run 1939
+2026-04-22 05:44:43,895 - Saved AI detection for test run 1939
+2026-04-22 05:44:43,895 - Updated test run 1939
+2026-04-22 05:44:43,987 - Closed edge browser
+2026-04-22 05:44:43,990 - System monitoring started
+2026-04-22 05:44:43,990 - Launching Microsoft Edge
+2026-04-22 05:44:44,514 - Successfully launched Microsoft Edge
+2026-04-22 05:44:44,514 - Navigating to https://www.google.com
+2026-04-22 05:44:50,131 - Search completed: 'How does remote work affect productivity and work-life balance?' on Google
+2026-04-22 05:44:52,141 - Detecting AI features for google
+2026-04-22 05:45:54,486 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:45:54,489 - Created test run 1940
+2026-04-22 05:45:54,489 - Saved system metrics for test run 1940
+2026-04-22 05:45:54,490 - Saved energy calculation for test run 1940
+2026-04-22 05:45:54,490 - Saved energy calculation for test run 1940
+2026-04-22 05:45:54,491 - Saved AI detection for test run 1940
+2026-04-22 05:45:54,491 - Updated test run 1940
+2026-04-22 05:45:54,572 - Closed edge browser
+2026-04-22 05:45:54,575 - System monitoring started
+2026-04-22 05:45:54,575 - Launching Microsoft Edge
+2026-04-22 05:45:55,125 - Successfully launched Microsoft Edge
+2026-04-22 05:45:55,125 - Navigating to https://www.google.com
+2026-04-22 05:46:00,759 - Search completed: 'What are the psychological effects of virtual reality on human behavior?' on Google
+2026-04-22 05:46:02,770 - Detecting AI features for google
+2026-04-22 05:47:05,073 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:47:05,075 - Created test run 1941
+2026-04-22 05:47:05,075 - Saved system metrics for test run 1941
+2026-04-22 05:47:05,076 - Saved energy calculation for test run 1941
+2026-04-22 05:47:05,076 - Saved energy calculation for test run 1941
+2026-04-22 05:47:05,077 - Saved AI detection for test run 1941
+2026-04-22 05:47:05,077 - Updated test run 1941
+2026-04-22 05:47:05,165 - Closed edge browser
+2026-04-22 05:47:05,167 - System monitoring started
+2026-04-22 05:47:05,167 - Launching Microsoft Edge
+2026-04-22 05:47:05,679 - Successfully launched Microsoft Edge
+2026-04-22 05:47:05,679 - Navigating to https://www.google.com
+2026-04-22 05:47:11,303 - Search completed: 'How does income inequality impact social mobility?' on Google
+2026-04-22 05:47:13,306 - Detecting AI features for google
+2026-04-22 05:48:25,794 - System monitoring stopped. Collected 80 data points
+2026-04-22 05:48:25,796 - Created test run 1942
+2026-04-22 05:48:25,797 - Saved system metrics for test run 1942
+2026-04-22 05:48:25,797 - Saved energy calculation for test run 1942
+2026-04-22 05:48:25,798 - Saved energy calculation for test run 1942
+2026-04-22 05:48:25,798 - Saved AI detection for test run 1942
+2026-04-22 05:48:25,799 - Updated test run 1942
+2026-04-22 05:48:25,890 - Closed edge browser
+2026-04-22 05:48:25,891 - System monitoring started
+2026-04-22 05:48:25,891 - Launching Microsoft Edge
+2026-04-22 05:48:26,417 - Successfully launched Microsoft Edge
+2026-04-22 05:48:26,417 - Navigating to https://www.google.com
+2026-04-22 05:48:32,101 - Search completed: 'What are the environmental consequences of fast fashion industry?' on Google
+2026-04-22 05:48:34,108 - Detecting AI features for google
+2026-04-22 05:49:36,470 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:49:36,472 - Created test run 1943
+2026-04-22 05:49:36,472 - Saved system metrics for test run 1943
+2026-04-22 05:49:36,473 - Saved energy calculation for test run 1943
+2026-04-22 05:49:36,474 - Saved energy calculation for test run 1943
+2026-04-22 05:49:36,474 - Saved AI detection for test run 1943
+2026-04-22 05:49:36,475 - Updated test run 1943
+2026-04-22 05:49:36,564 - Closed edge browser
+2026-04-22 05:49:36,565 - System monitoring started
+2026-04-22 05:49:36,565 - Launching Microsoft Edge
+2026-04-22 05:49:37,121 - Successfully launched Microsoft Edge
+2026-04-22 05:49:37,122 - Navigating to https://www.google.com
+2026-04-22 05:49:42,743 - Search completed: 'How does artificial intelligence bias affect decision-making systems?' on Google
+2026-04-22 05:49:44,744 - Detecting AI features for google
+2026-04-22 05:50:47,125 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:50:47,127 - Created test run 1944
+2026-04-22 05:50:47,128 - Saved system metrics for test run 1944
+2026-04-22 05:50:47,128 - Saved energy calculation for test run 1944
+2026-04-22 05:50:47,128 - Saved energy calculation for test run 1944
+2026-04-22 05:50:47,129 - Saved AI detection for test run 1944
+2026-04-22 05:50:47,129 - Updated test run 1944
+2026-04-22 05:50:47,209 - Closed edge browser
+2026-04-22 05:50:47,211 - System monitoring started
+2026-04-22 05:50:47,211 - Launching Microsoft Edge
+2026-04-22 05:50:47,722 - Successfully launched Microsoft Edge
+2026-04-22 05:50:47,722 - Navigating to https://www.google.com
+2026-04-22 05:50:53,566 - Search completed: 'What are the health impacts of microplastics in food and water?' on Google
+2026-04-22 05:50:55,577 - Detecting AI features for google
+2026-04-22 05:51:57,824 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:51:57,826 - Created test run 1945
+2026-04-22 05:51:57,826 - Saved system metrics for test run 1945
+2026-04-22 05:51:57,827 - Saved energy calculation for test run 1945
+2026-04-22 05:51:57,827 - Saved energy calculation for test run 1945
+2026-04-22 05:51:57,827 - Saved AI detection for test run 1945
+2026-04-22 05:51:57,828 - Updated test run 1945
+2026-04-22 05:51:57,910 - Closed edge browser
+2026-04-22 05:51:57,911 - System monitoring started
+2026-04-22 05:51:57,911 - Launching Microsoft Edge
+2026-04-22 05:51:58,412 - Successfully launched Microsoft Edge
+2026-04-22 05:51:58,412 - Navigating to https://www.google.com
+2026-04-22 05:52:04,000 - Search completed: 'How does urbanization affect wildlife habitats and migration patterns?' on Google
+2026-04-22 05:52:06,011 - Detecting AI features for google
+2026-04-22 05:53:08,463 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:53:08,464 - Created test run 1946
+2026-04-22 05:53:08,465 - Saved system metrics for test run 1946
+2026-04-22 05:53:08,465 - Saved energy calculation for test run 1946
+2026-04-22 05:53:08,466 - Saved energy calculation for test run 1946
+2026-04-22 05:53:08,466 - Saved AI detection for test run 1946
+2026-04-22 05:53:08,466 - Updated test run 1946
+2026-04-22 05:53:08,554 - Closed edge browser
+2026-04-22 05:53:08,556 - System monitoring started
+2026-04-22 05:53:08,556 - Launching Microsoft Edge
+2026-04-22 05:53:09,072 - Successfully launched Microsoft Edge
+2026-04-22 05:53:09,072 - Navigating to https://www.google.com
+2026-04-22 05:53:14,726 - Search completed: 'What are the cognitive benefits of bilingualism in children?' on Google
+2026-04-22 05:53:16,728 - Detecting AI features for google
+2026-04-22 05:54:19,067 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:54:19,069 - Created test run 1947
+2026-04-22 05:54:19,069 - Saved system metrics for test run 1947
+2026-04-22 05:54:19,070 - Saved energy calculation for test run 1947
+2026-04-22 05:54:19,070 - Saved energy calculation for test run 1947
+2026-04-22 05:54:19,071 - Saved AI detection for test run 1947
+2026-04-22 05:54:19,071 - Updated test run 1947
+2026-04-22 05:54:19,159 - Closed edge browser
+2026-04-22 05:54:19,161 - System monitoring started
+2026-04-22 05:54:19,161 - Launching Microsoft Edge
+2026-04-22 05:54:19,682 - Successfully launched Microsoft Edge
+2026-04-22 05:54:19,682 - Navigating to https://www.google.com
+2026-04-22 05:54:25,307 - Search completed: 'How does cryptocurrency mining impact energy consumption?' on Google
+2026-04-22 05:54:27,314 - Detecting AI features for google
+2026-04-22 05:55:29,770 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:55:29,773 - Created test run 1948
+2026-04-22 05:55:29,773 - Saved system metrics for test run 1948
+2026-04-22 05:55:29,774 - Saved energy calculation for test run 1948
+2026-04-22 05:55:29,774 - Saved energy calculation for test run 1948
+2026-04-22 05:55:29,775 - Saved AI detection for test run 1948
+2026-04-22 05:55:29,775 - Updated test run 1948
+2026-04-22 05:55:29,870 - Closed edge browser
+2026-04-22 05:55:29,871 - System monitoring started
+2026-04-22 05:55:29,871 - Launching Microsoft Edge
+2026-04-22 05:55:30,392 - Successfully launched Microsoft Edge
+2026-04-22 05:55:30,393 - Navigating to https://www.google.com
+2026-04-22 05:55:35,993 - Search completed: 'What are the long-term effects of screen time on child development?' on Google
+2026-04-22 05:55:38,003 - Detecting AI features for google
+2026-04-22 05:56:40,428 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:56:40,431 - Created test run 1949
+2026-04-22 05:56:40,431 - Saved system metrics for test run 1949
+2026-04-22 05:56:40,432 - Saved energy calculation for test run 1949
+2026-04-22 05:56:40,432 - Saved energy calculation for test run 1949
+2026-04-22 05:56:40,433 - Saved AI detection for test run 1949
+2026-04-22 05:56:40,433 - Updated test run 1949
+2026-04-22 05:56:40,512 - Closed edge browser
+2026-04-22 05:56:40,514 - System monitoring started
+2026-04-22 05:56:40,514 - Launching Microsoft Edge
+2026-04-22 05:56:41,059 - Successfully launched Microsoft Edge
+2026-04-22 05:56:41,059 - Navigating to https://www.google.com
+2026-04-22 05:56:46,745 - Search completed: 'How does ocean acidification affect marine food chains?' on Google
+2026-04-22 05:56:48,752 - Detecting AI features for google
+2026-04-22 05:57:51,139 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:57:51,141 - Created test run 1950
+2026-04-22 05:57:51,141 - Saved system metrics for test run 1950
+2026-04-22 05:57:51,142 - Saved energy calculation for test run 1950
+2026-04-22 05:57:51,142 - Saved energy calculation for test run 1950
+2026-04-22 05:57:51,143 - Saved AI detection for test run 1950
+2026-04-22 05:57:51,143 - Updated test run 1950
+2026-04-22 05:57:51,227 - Closed edge browser
+2026-04-22 05:57:51,228 - System monitoring started
+2026-04-22 05:57:51,228 - Launching Microsoft Edge
+2026-04-22 05:57:51,749 - Successfully launched Microsoft Edge
+2026-04-22 05:57:51,749 - Navigating to https://www.google.com
+2026-04-22 05:57:57,362 - Search completed: 'What are the societal impacts of autonomous vehicles?' on Google
+2026-04-22 05:57:59,372 - Detecting AI features for google
+2026-04-22 05:59:01,778 - System monitoring stopped. Collected 70 data points
+2026-04-22 05:59:01,780 - Created test run 1951
+2026-04-22 05:59:01,780 - Saved system metrics for test run 1951
+2026-04-22 05:59:01,781 - Saved energy calculation for test run 1951
+2026-04-22 05:59:01,781 - Saved energy calculation for test run 1951
+2026-04-22 05:59:01,782 - Saved AI detection for test run 1951
+2026-04-22 05:59:01,782 - Updated test run 1951
+2026-04-22 05:59:01,877 - Closed edge browser
+2026-04-22 05:59:01,880 - System monitoring started
+2026-04-22 05:59:01,880 - Launching Microsoft Edge
+2026-04-22 05:59:02,423 - Successfully launched Microsoft Edge
+2026-04-22 05:59:02,423 - Navigating to https://www.google.com
+2026-04-22 05:59:08,071 - Search completed: 'How does air pollution affect respiratory health in urban areas?' on Google
+2026-04-22 05:59:10,081 - Detecting AI features for google
+2026-04-22 06:00:12,456 - System monitoring stopped. Collected 70 data points
+2026-04-22 06:00:12,458 - Created test run 1952
+2026-04-22 06:00:12,459 - Saved system metrics for test run 1952
+2026-04-22 06:00:12,460 - Saved energy calculation for test run 1952
+2026-04-22 06:00:12,460 - Saved energy calculation for test run 1952
+2026-04-22 06:00:12,461 - Saved AI detection for test run 1952
+2026-04-22 06:00:12,461 - Updated test run 1952
+2026-04-22 06:00:12,548 - Closed edge browser
+2026-04-22 06:00:12,550 - System monitoring started
+2026-04-22 06:00:12,550 - Launching Microsoft Edge
+2026-04-22 06:00:13,110 - Successfully launched Microsoft Edge
+2026-04-22 06:00:13,110 - Navigating to https://www.google.com
+2026-04-22 06:00:18,733 - Search completed: 'What are the economic benefits of investing in space exploration?' on Google
+2026-04-22 06:00:20,741 - Detecting AI features for google
+2026-04-22 06:01:23,100 - System monitoring stopped. Collected 70 data points
+2026-04-22 06:01:23,102 - Created test run 1953
+2026-04-22 06:01:23,102 - Saved system metrics for test run 1953
+2026-04-22 06:01:23,103 - Saved energy calculation for test run 1953
+2026-04-22 06:01:23,103 - Saved energy calculation for test run 1953
+2026-04-22 06:01:23,103 - Saved AI detection for test run 1953
+2026-04-22 06:01:23,104 - Updated test run 1953
+2026-04-22 06:01:23,190 - Closed edge browser
+2026-04-22 06:01:23,191 - System monitoring started
+2026-04-22 06:01:23,191 - Launching Microsoft Edge
+2026-04-22 06:01:23,696 - Successfully launched Microsoft Edge
+2026-04-22 06:01:23,696 - Navigating to https://www.google.com
+2026-04-22 06:01:29,372 - Search completed: 'weather today' on Google
+2026-04-22 06:01:32,241 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:01:32,244 - Created test run 1954
+2026-04-22 06:01:32,244 - Saved system metrics for test run 1954
+2026-04-22 06:01:32,245 - Saved energy calculation for test run 1954
+2026-04-22 06:01:32,245 - Saved energy calculation for test run 1954
+2026-04-22 06:01:32,246 - Updated test run 1954
+2026-04-22 06:01:32,328 - Closed edge browser
+2026-04-22 06:01:32,331 - System monitoring started
+2026-04-22 06:01:32,331 - Launching Microsoft Edge
+2026-04-22 06:01:32,830 - Successfully launched Microsoft Edge
+2026-04-22 06:01:32,830 - Navigating to https://www.google.com
+2026-04-22 06:01:38,395 - Search completed: 'news headlines' on Google
+2026-04-22 06:01:41,393 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:01:41,395 - Created test run 1955
+2026-04-22 06:01:41,396 - Saved system metrics for test run 1955
+2026-04-22 06:01:41,396 - Saved energy calculation for test run 1955
+2026-04-22 06:01:41,397 - Saved energy calculation for test run 1955
+2026-04-22 06:01:41,397 - Updated test run 1955
+2026-04-22 06:01:41,496 - Closed edge browser
+2026-04-22 06:01:41,498 - System monitoring started
+2026-04-22 06:01:41,498 - Launching Microsoft Edge
+2026-04-22 06:01:41,953 - Successfully launched Microsoft Edge
+2026-04-22 06:01:41,953 - Navigating to https://www.google.com
+2026-04-22 06:01:47,825 - Search completed: 'stock market today' on Google
+2026-04-22 06:01:50,552 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:01:50,554 - Created test run 1956
+2026-04-22 06:01:50,555 - Saved system metrics for test run 1956
+2026-04-22 06:01:50,555 - Saved energy calculation for test run 1956
+2026-04-22 06:01:50,556 - Saved energy calculation for test run 1956
+2026-04-22 06:01:50,556 - Updated test run 1956
+2026-04-22 06:01:50,642 - Closed edge browser
+2026-04-22 06:01:50,645 - System monitoring started
+2026-04-22 06:01:50,645 - Launching Microsoft Edge
+2026-04-22 06:01:51,155 - Successfully launched Microsoft Edge
+2026-04-22 06:01:51,155 - Navigating to https://www.google.com
+2026-04-22 06:01:56,711 - Search completed: 'sports scores' on Google
+2026-04-22 06:01:59,717 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:01:59,720 - Created test run 1957
+2026-04-22 06:01:59,720 - Saved system metrics for test run 1957
+2026-04-22 06:01:59,721 - Saved energy calculation for test run 1957
+2026-04-22 06:01:59,721 - Saved energy calculation for test run 1957
+2026-04-22 06:01:59,722 - Updated test run 1957
+2026-04-22 06:01:59,818 - Closed edge browser
+2026-04-22 06:01:59,819 - System monitoring started
+2026-04-22 06:01:59,819 - Launching Microsoft Edge
+2026-04-22 06:02:00,291 - Successfully launched Microsoft Edge
+2026-04-22 06:02:00,291 - Navigating to https://www.google.com
+2026-04-22 06:02:06,068 - Search completed: 'movie times near me' on Google
+2026-04-22 06:02:08,881 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:02:08,883 - Created test run 1958
+2026-04-22 06:02:08,883 - Saved system metrics for test run 1958
+2026-04-22 06:02:08,884 - Saved energy calculation for test run 1958
+2026-04-22 06:02:08,884 - Saved energy calculation for test run 1958
+2026-04-22 06:02:08,884 - Updated test run 1958
+2026-04-22 06:02:08,969 - Closed edge browser
+2026-04-22 06:02:08,971 - System monitoring started
+2026-04-22 06:02:08,971 - Launching Microsoft Edge
+2026-04-22 06:02:09,444 - Successfully launched Microsoft Edge
+2026-04-22 06:02:09,444 - Navigating to https://www.google.com
+2026-04-22 06:02:15,193 - Search completed: 'pizza delivery' on Google
+2026-04-22 06:02:18,042 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:02:18,044 - Created test run 1959
+2026-04-22 06:02:18,045 - Saved system metrics for test run 1959
+2026-04-22 06:02:18,046 - Saved energy calculation for test run 1959
+2026-04-22 06:02:18,046 - Saved energy calculation for test run 1959
+2026-04-22 06:02:18,047 - Updated test run 1959
+2026-04-22 06:02:18,132 - Closed edge browser
+2026-04-22 06:02:18,136 - System monitoring started
+2026-04-22 06:02:18,137 - Launching Microsoft Edge
+2026-04-22 06:02:18,624 - Successfully launched Microsoft Edge
+2026-04-22 06:02:18,624 - Navigating to https://www.google.com
+2026-04-22 06:02:24,285 - Search completed: 'gas prices' on Google
+2026-04-22 06:02:27,193 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:02:27,195 - Created test run 1960
+2026-04-22 06:02:27,196 - Saved system metrics for test run 1960
+2026-04-22 06:02:27,196 - Saved energy calculation for test run 1960
+2026-04-22 06:02:27,196 - Saved energy calculation for test run 1960
+2026-04-22 06:02:27,197 - Updated test run 1960
+2026-04-22 06:02:27,290 - Closed edge browser
+2026-04-22 06:02:27,292 - System monitoring started
+2026-04-22 06:02:27,292 - Launching Microsoft Edge
+2026-04-22 06:02:27,746 - Successfully launched Microsoft Edge
+2026-04-22 06:02:27,746 - Navigating to https://www.google.com
+2026-04-22 06:02:33,630 - Search completed: 'time in New York' on Google
+2026-04-22 06:02:36,367 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:02:36,369 - Created test run 1961
+2026-04-22 06:02:36,370 - Saved system metrics for test run 1961
+2026-04-22 06:02:36,370 - Saved energy calculation for test run 1961
+2026-04-22 06:02:36,371 - Saved energy calculation for test run 1961
+2026-04-22 06:02:36,371 - Updated test run 1961
+2026-04-22 06:02:36,452 - Closed edge browser
+2026-04-22 06:02:36,454 - System monitoring started
+2026-04-22 06:02:36,454 - Launching Microsoft Edge
+2026-04-22 06:02:36,946 - Successfully launched Microsoft Edge
+2026-04-22 06:02:36,946 - Navigating to https://www.google.com
+2026-04-22 06:02:42,496 - Search completed: 'currency converter' on Google
+2026-04-22 06:02:44,515 - System monitoring stopped. Collected 8 data points
+2026-04-22 06:02:44,516 - Created test run 1962
+2026-04-22 06:02:44,517 - Saved system metrics for test run 1962
+2026-04-22 06:02:44,517 - Saved energy calculation for test run 1962
+2026-04-22 06:02:44,517 - Saved energy calculation for test run 1962
+2026-04-22 06:02:44,518 - Updated test run 1962
+2026-04-22 06:02:44,594 - Closed edge browser
+2026-04-22 06:02:44,595 - System monitoring started
+2026-04-22 06:02:44,595 - Launching Microsoft Edge
+2026-04-22 06:02:45,049 - Successfully launched Microsoft Edge
+2026-04-22 06:02:45,050 - Navigating to https://www.google.com
+2026-04-22 06:02:50,613 - Search completed: 'flight status' on Google
+2026-04-22 06:02:52,647 - System monitoring stopped. Collected 8 data points
+2026-04-22 06:02:52,648 - Created test run 1963
+2026-04-22 06:02:52,649 - Saved system metrics for test run 1963
+2026-04-22 06:02:52,650 - Saved energy calculation for test run 1963
+2026-04-22 06:02:52,650 - Saved energy calculation for test run 1963
+2026-04-22 06:02:52,651 - Updated test run 1963
+2026-04-22 06:02:52,737 - Closed edge browser
+2026-04-22 06:02:52,739 - System monitoring started
+2026-04-22 06:02:52,739 - Launching Microsoft Edge
+2026-04-22 06:02:53,220 - Successfully launched Microsoft Edge
+2026-04-22 06:02:53,220 - Navigating to https://www.google.com
+2026-04-22 06:02:58,880 - Search completed: 'restaurant reservations' on Google
+2026-04-22 06:03:01,793 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:01,795 - Created test run 1964
+2026-04-22 06:03:01,795 - Saved system metrics for test run 1964
+2026-04-22 06:03:01,796 - Saved energy calculation for test run 1964
+2026-04-22 06:03:01,796 - Saved energy calculation for test run 1964
+2026-04-22 06:03:01,797 - Updated test run 1964
+2026-04-22 06:03:01,891 - Closed edge browser
+2026-04-22 06:03:01,895 - System monitoring started
+2026-04-22 06:03:01,895 - Launching Microsoft Edge
+2026-04-22 06:03:02,405 - Successfully launched Microsoft Edge
+2026-04-22 06:03:02,405 - Navigating to https://www.google.com
+2026-04-22 06:03:08,202 - Search completed: 'hotel booking' on Google
+2026-04-22 06:03:10,981 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:10,984 - Created test run 1965
+2026-04-22 06:03:10,985 - Saved system metrics for test run 1965
+2026-04-22 06:03:10,986 - Saved energy calculation for test run 1965
+2026-04-22 06:03:10,987 - Saved energy calculation for test run 1965
+2026-04-22 06:03:10,987 - Updated test run 1965
+2026-04-22 06:03:11,071 - Closed edge browser
+2026-04-22 06:03:11,075 - System monitoring started
+2026-04-22 06:03:11,075 - Launching Microsoft Edge
+2026-04-22 06:03:11,606 - Successfully launched Microsoft Edge
+2026-04-22 06:03:11,607 - Navigating to https://www.google.com
+2026-04-22 06:03:17,278 - Search completed: 'traffic update' on Google
+2026-04-22 06:03:20,148 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:20,151 - Created test run 1966
+2026-04-22 06:03:20,151 - Saved system metrics for test run 1966
+2026-04-22 06:03:20,152 - Saved energy calculation for test run 1966
+2026-04-22 06:03:20,152 - Saved energy calculation for test run 1966
+2026-04-22 06:03:20,153 - Updated test run 1966
+2026-04-22 06:03:20,235 - Closed edge browser
+2026-04-22 06:03:20,236 - System monitoring started
+2026-04-22 06:03:20,236 - Launching Microsoft Edge
+2026-04-22 06:03:20,730 - Successfully launched Microsoft Edge
+2026-04-22 06:03:20,730 - Navigating to https://www.google.com
+2026-04-22 06:03:26,277 - Search completed: 'lottery numbers' on Google
+2026-04-22 06:03:28,314 - System monitoring stopped. Collected 8 data points
+2026-04-22 06:03:28,316 - Created test run 1967
+2026-04-22 06:03:28,316 - Saved system metrics for test run 1967
+2026-04-22 06:03:28,317 - Saved energy calculation for test run 1967
+2026-04-22 06:03:28,317 - Saved energy calculation for test run 1967
+2026-04-22 06:03:28,317 - Updated test run 1967
+2026-04-22 06:03:28,401 - Closed edge browser
+2026-04-22 06:03:28,403 - System monitoring started
+2026-04-22 06:03:28,403 - Launching Microsoft Edge
+2026-04-22 06:03:28,852 - Successfully launched Microsoft Edge
+2026-04-22 06:03:28,852 - Navigating to https://www.google.com
+2026-04-22 06:03:34,454 - Search completed: 'sunrise time' on Google
+2026-04-22 06:03:37,461 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:37,463 - Created test run 1968
+2026-04-22 06:03:37,464 - Saved system metrics for test run 1968
+2026-04-22 06:03:37,464 - Saved energy calculation for test run 1968
+2026-04-22 06:03:37,465 - Saved energy calculation for test run 1968
+2026-04-22 06:03:37,466 - Updated test run 1968
+2026-04-22 06:03:37,563 - Closed edge browser
+2026-04-22 06:03:37,566 - System monitoring started
+2026-04-22 06:03:37,566 - Launching Microsoft Edge
+2026-04-22 06:03:38,033 - Successfully launched Microsoft Edge
+2026-04-22 06:03:38,033 - Navigating to https://www.google.com
+2026-04-22 06:03:43,648 - Search completed: 'tide schedule' on Google
+2026-04-22 06:03:46,635 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:46,636 - Created test run 1969
+2026-04-22 06:03:46,637 - Saved system metrics for test run 1969
+2026-04-22 06:03:46,638 - Saved energy calculation for test run 1969
+2026-04-22 06:03:46,638 - Saved energy calculation for test run 1969
+2026-04-22 06:03:46,638 - Updated test run 1969
+2026-04-22 06:03:46,722 - Closed edge browser
+2026-04-22 06:03:46,724 - System monitoring started
+2026-04-22 06:03:46,724 - Launching Microsoft Edge
+2026-04-22 06:03:47,188 - Successfully launched Microsoft Edge
+2026-04-22 06:03:47,188 - Navigating to https://www.google.com
+2026-04-22 06:03:52,850 - Search completed: 'pollen count' on Google
+2026-04-22 06:03:55,788 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:03:55,790 - Created test run 1970
+2026-04-22 06:03:55,790 - Saved system metrics for test run 1970
+2026-04-22 06:03:55,791 - Saved energy calculation for test run 1970
+2026-04-22 06:03:55,791 - Saved energy calculation for test run 1970
+2026-04-22 06:03:55,792 - Updated test run 1970
+2026-04-22 06:03:55,885 - Closed edge browser
+2026-04-22 06:03:55,887 - System monitoring started
+2026-04-22 06:03:55,887 - Launching Microsoft Edge
+2026-04-22 06:03:56,382 - Successfully launched Microsoft Edge
+2026-04-22 06:03:56,382 - Navigating to https://www.google.com
+2026-04-22 06:04:01,982 - Search completed: 'earthquake today' on Google
+2026-04-22 06:04:04,964 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:04,966 - Created test run 1971
+2026-04-22 06:04:04,967 - Saved system metrics for test run 1971
+2026-04-22 06:04:04,968 - Saved energy calculation for test run 1971
+2026-04-22 06:04:04,969 - Saved energy calculation for test run 1971
+2026-04-22 06:04:04,969 - Updated test run 1971
+2026-04-22 06:04:05,062 - Closed edge browser
+2026-04-22 06:04:05,063 - System monitoring started
+2026-04-22 06:04:05,063 - Launching Microsoft Edge
+2026-04-22 06:04:05,515 - Successfully launched Microsoft Edge
+2026-04-22 06:04:05,515 - Navigating to https://www.google.com
+2026-04-22 06:04:11,140 - Search completed: 'power outage map' on Google
+2026-04-22 06:04:14,137 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:14,139 - Created test run 1972
+2026-04-22 06:04:14,140 - Saved system metrics for test run 1972
+2026-04-22 06:04:14,140 - Saved energy calculation for test run 1972
+2026-04-22 06:04:14,141 - Saved energy calculation for test run 1972
+2026-04-22 06:04:14,141 - Updated test run 1972
+2026-04-22 06:04:14,218 - Closed edge browser
+2026-04-22 06:04:14,221 - System monitoring started
+2026-04-22 06:04:14,221 - Launching Microsoft Edge
+2026-04-22 06:04:14,712 - Successfully launched Microsoft Edge
+2026-04-22 06:04:14,712 - Navigating to https://www.google.com
+2026-04-22 06:04:20,282 - Search completed: 'school closings' on Google
+2026-04-22 06:04:23,300 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:23,301 - Created test run 1973
+2026-04-22 06:04:23,302 - Saved system metrics for test run 1973
+2026-04-22 06:04:23,302 - Saved energy calculation for test run 1973
+2026-04-22 06:04:23,303 - Saved energy calculation for test run 1973
+2026-04-22 06:04:23,303 - Updated test run 1973
+2026-04-22 06:04:23,388 - Closed edge browser
+2026-04-22 06:04:23,389 - System monitoring started
+2026-04-22 06:04:23,389 - Launching Microsoft Edge
+2026-04-22 06:04:23,847 - Successfully launched Microsoft Edge
+2026-04-22 06:04:23,847 - Navigating to https://www.google.com
+2026-04-22 06:04:29,502 - Search completed: 'library hours' on Google
+2026-04-22 06:04:32,448 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:32,449 - Created test run 1974
+2026-04-22 06:04:32,450 - Saved system metrics for test run 1974
+2026-04-22 06:04:32,450 - Saved energy calculation for test run 1974
+2026-04-22 06:04:32,451 - Saved energy calculation for test run 1974
+2026-04-22 06:04:32,451 - Updated test run 1974
+2026-04-22 06:04:32,538 - Closed edge browser
+2026-04-22 06:04:32,540 - System monitoring started
+2026-04-22 06:04:32,540 - Launching Microsoft Edge
+2026-04-22 06:04:33,031 - Successfully launched Microsoft Edge
+2026-04-22 06:04:33,031 - Navigating to https://www.google.com
+2026-04-22 06:04:38,655 - Search completed: 'post office hours' on Google
+2026-04-22 06:04:41,614 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:41,616 - Created test run 1975
+2026-04-22 06:04:41,617 - Saved system metrics for test run 1975
+2026-04-22 06:04:41,617 - Saved energy calculation for test run 1975
+2026-04-22 06:04:41,618 - Saved energy calculation for test run 1975
+2026-04-22 06:04:41,618 - Updated test run 1975
+2026-04-22 06:04:41,713 - Closed edge browser
+2026-04-22 06:04:41,714 - System monitoring started
+2026-04-22 06:04:41,714 - Launching Microsoft Edge
+2026-04-22 06:04:42,211 - Successfully launched Microsoft Edge
+2026-04-22 06:04:42,211 - Navigating to https://www.google.com
+2026-04-22 06:04:47,899 - Search completed: 'pharmacy near me' on Google
+2026-04-22 06:04:50,781 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:50,783 - Created test run 1976
+2026-04-22 06:04:50,784 - Saved system metrics for test run 1976
+2026-04-22 06:04:50,784 - Saved energy calculation for test run 1976
+2026-04-22 06:04:50,785 - Saved energy calculation for test run 1976
+2026-04-22 06:04:50,785 - Updated test run 1976
+2026-04-22 06:04:50,878 - Closed edge browser
+2026-04-22 06:04:50,879 - System monitoring started
+2026-04-22 06:04:50,879 - Launching Microsoft Edge
+2026-04-22 06:04:51,367 - Successfully launched Microsoft Edge
+2026-04-22 06:04:51,367 - Navigating to https://www.google.com
+2026-04-22 06:04:57,000 - Search completed: 'ATM locations' on Google
+2026-04-22 06:04:59,947 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:04:59,949 - Created test run 1977
+2026-04-22 06:04:59,950 - Saved system metrics for test run 1977
+2026-04-22 06:04:59,950 - Saved energy calculation for test run 1977
+2026-04-22 06:04:59,950 - Saved energy calculation for test run 1977
+2026-04-22 06:04:59,951 - Updated test run 1977
+2026-04-22 06:05:00,037 - Closed edge browser
+2026-04-22 06:05:00,038 - System monitoring started
+2026-04-22 06:05:00,039 - Launching Microsoft Edge
+2026-04-22 06:05:00,494 - Successfully launched Microsoft Edge
+2026-04-22 06:05:00,494 - Navigating to https://www.google.com
+2026-04-22 06:05:06,095 - Search completed: 'bus schedule' on Google
+2026-04-22 06:05:09,104 - System monitoring stopped. Collected 9 data points
+2026-04-22 06:05:09,106 - Created test run 1978
+2026-04-22 06:05:09,107 - Saved system metrics for test run 1978
+2026-04-22 06:05:09,107 - Saved energy calculation for test run 1978
+2026-04-22 06:05:09,108 - Saved energy calculation for test run 1978
+2026-04-22 06:05:09,108 - Updated test run 1978
+2026-04-22 06:05:09,191 - Closed edge browser
+2026-04-22 06:05:09,194 - System monitoring started
+2026-04-22 06:05:09,194 - Launching Microsoft Edge
+2026-04-22 06:05:09,652 - Successfully launched Microsoft Edge
+2026-04-22 06:05:09,652 - Navigating to https://www.bing.com
+2026-04-22 06:06:17,502 - Search completed: 'What are the environmental impacts of climate change on ocean ecosystems?' on Bing
+2026-04-22 06:06:19,512 - Detecting AI features for bing
+2026-04-22 06:07:22,174 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:07:22,178 - Created test run 1979
+2026-04-22 06:07:22,179 - Saved system metrics for test run 1979
+2026-04-22 06:07:22,180 - Saved energy calculation for test run 1979
+2026-04-22 06:07:22,181 - Saved energy calculation for test run 1979
+2026-04-22 06:07:22,181 - Saved AI detection for test run 1979
+2026-04-22 06:07:22,181 - Updated test run 1979
+2026-04-22 06:07:22,313 - Closed edge browser
+2026-04-22 06:07:22,316 - System monitoring started
+2026-04-22 06:07:22,316 - Launching Microsoft Edge
+2026-04-22 06:07:22,890 - Successfully launched Microsoft Edge
+2026-04-22 06:07:22,890 - Navigating to https://www.bing.com
+2026-04-22 06:08:30,465 - Search completed: 'How does artificial intelligence affect job markets and employment trends?' on Bing
+2026-04-22 06:08:32,476 - Detecting AI features for bing
+2026-04-22 06:09:35,367 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:09:35,369 - Created test run 1980
+2026-04-22 06:09:35,370 - Saved system metrics for test run 1980
+2026-04-22 06:09:35,370 - Saved energy calculation for test run 1980
+2026-04-22 06:09:35,370 - Saved energy calculation for test run 1980
+2026-04-22 06:09:35,371 - Saved AI detection for test run 1980
+2026-04-22 06:09:35,371 - Updated test run 1980
+2026-04-22 06:09:35,510 - Closed edge browser
+2026-04-22 06:09:35,511 - System monitoring started
+2026-04-22 06:09:35,511 - Launching Microsoft Edge
+2026-04-22 06:09:36,035 - Successfully launched Microsoft Edge
+2026-04-22 06:09:36,035 - Navigating to https://www.bing.com
+2026-04-22 06:10:43,613 - Search completed: 'What are the health benefits of renewable energy compared to fossil fuels?' on Bing
+2026-04-22 06:10:45,623 - Detecting AI features for bing
+2026-04-22 06:11:27,749 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:11:28,416 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:11:28,419 - Created test run 1981
+2026-04-22 06:11:28,419 - Saved system metrics for test run 1981
+2026-04-22 06:11:28,420 - Saved energy calculation for test run 1981
+2026-04-22 06:11:28,420 - Saved energy calculation for test run 1981
+2026-04-22 06:11:28,421 - Saved AI detection for test run 1981
+2026-04-22 06:11:28,421 - Updated test run 1981
+2026-04-22 06:11:28,564 - Closed edge browser
+2026-04-22 06:11:28,566 - System monitoring started
+2026-04-22 06:11:28,566 - Launching Microsoft Edge
+2026-04-22 06:11:29,144 - Successfully launched Microsoft Edge
+2026-04-22 06:11:29,144 - Navigating to https://www.bing.com
+2026-04-22 06:12:36,750 - Search completed: 'Explain quantum computing applications in healthcare and medical research' on Bing
+2026-04-22 06:12:38,760 - Detecting AI features for bing
+2026-04-22 06:13:41,627 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:13:41,629 - Created test run 1982
+2026-04-22 06:13:41,629 - Saved system metrics for test run 1982
+2026-04-22 06:13:41,630 - Saved energy calculation for test run 1982
+2026-04-22 06:13:41,630 - Saved energy calculation for test run 1982
+2026-04-22 06:13:41,631 - Saved AI detection for test run 1982
+2026-04-22 06:13:41,631 - Updated test run 1982
+2026-04-22 06:13:41,758 - Closed edge browser
+2026-04-22 06:13:41,760 - System monitoring started
+2026-04-22 06:13:41,760 - Launching Microsoft Edge
+2026-04-22 06:13:42,314 - Successfully launched Microsoft Edge
+2026-04-22 06:13:42,314 - Navigating to https://www.bing.com
+2026-04-22 06:14:50,066 - Search completed: 'What are sustainable transportation solutions for urban cities?' on Bing
+2026-04-22 06:14:52,069 - Detecting AI features for bing
+2026-04-22 06:15:34,259 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:15:34,646 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:15:34,648 - Created test run 1983
+2026-04-22 06:15:34,649 - Saved system metrics for test run 1983
+2026-04-22 06:15:34,650 - Saved energy calculation for test run 1983
+2026-04-22 06:15:34,650 - Saved energy calculation for test run 1983
+2026-04-22 06:15:34,651 - Saved AI detection for test run 1983
+2026-04-22 06:15:34,651 - Updated test run 1983
+2026-04-22 06:15:34,789 - Closed edge browser
+2026-04-22 06:15:34,790 - System monitoring started
+2026-04-22 06:15:34,790 - Launching Microsoft Edge
+2026-04-22 06:15:35,316 - Successfully launched Microsoft Edge
+2026-04-22 06:15:35,317 - Navigating to https://www.bing.com
+2026-04-22 06:16:43,106 - Search completed: 'How does blockchain technology impact financial security and privacy?' on Bing
+2026-04-22 06:16:45,116 - Detecting AI features for bing
+2026-04-22 06:17:27,216 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:17:27,643 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:17:27,645 - Created test run 1984
+2026-04-22 06:17:27,646 - Saved system metrics for test run 1984
+2026-04-22 06:17:27,647 - Saved energy calculation for test run 1984
+2026-04-22 06:17:27,647 - Saved energy calculation for test run 1984
+2026-04-22 06:17:27,647 - Saved AI detection for test run 1984
+2026-04-22 06:17:27,648 - Updated test run 1984
+2026-04-22 06:17:27,790 - Closed edge browser
+2026-04-22 06:17:27,791 - System monitoring started
+2026-04-22 06:17:27,791 - Launching Microsoft Edge
+2026-04-22 06:17:28,387 - Successfully launched Microsoft Edge
+2026-04-22 06:17:28,387 - Navigating to https://www.bing.com
+2026-04-22 06:18:36,234 - Search completed: 'What are the ethical implications of gene editing in humans?' on Bing
+2026-04-22 06:18:38,244 - Detecting AI features for bing
+2026-04-22 06:19:40,849 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:19:40,852 - Created test run 1985
+2026-04-22 06:19:40,853 - Saved system metrics for test run 1985
+2026-04-22 06:19:40,853 - Saved energy calculation for test run 1985
+2026-04-22 06:19:40,854 - Saved energy calculation for test run 1985
+2026-04-22 06:19:40,854 - Saved AI detection for test run 1985
+2026-04-22 06:19:40,855 - Updated test run 1985
+2026-04-22 06:19:40,988 - Closed edge browser
+2026-04-22 06:19:40,990 - System monitoring started
+2026-04-22 06:19:40,990 - Launching Microsoft Edge
+2026-04-22 06:19:41,523 - Successfully launched Microsoft Edge
+2026-04-22 06:19:41,523 - Navigating to https://www.bing.com
+2026-04-22 06:20:49,352 - Search completed: 'How does social media influence mental health in teenagers?' on Bing
+2026-04-22 06:20:51,362 - Detecting AI features for bing
+2026-04-22 06:21:33,436 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:21:33,815 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:21:33,818 - Created test run 1986
+2026-04-22 06:21:33,818 - Saved system metrics for test run 1986
+2026-04-22 06:21:33,819 - Saved energy calculation for test run 1986
+2026-04-22 06:21:33,819 - Saved energy calculation for test run 1986
+2026-04-22 06:21:33,820 - Saved AI detection for test run 1986
+2026-04-22 06:21:33,821 - Updated test run 1986
+2026-04-22 06:21:33,972 - Closed edge browser
+2026-04-22 06:21:33,975 - System monitoring started
+2026-04-22 06:21:33,975 - Launching Microsoft Edge
+2026-04-22 06:21:34,532 - Successfully launched Microsoft Edge
+2026-04-22 06:21:34,532 - Navigating to https://www.bing.com
+2026-04-22 06:22:42,305 - Search completed: 'What are the economic effects of universal basic income?' on Bing
+2026-04-22 06:22:44,316 - Detecting AI features for bing
+2026-04-22 06:23:26,372 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:23:26,793 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:23:26,795 - Created test run 1987
+2026-04-22 06:23:26,796 - Saved system metrics for test run 1987
+2026-04-22 06:23:26,796 - Saved energy calculation for test run 1987
+2026-04-22 06:23:26,796 - Saved energy calculation for test run 1987
+2026-04-22 06:23:26,797 - Saved AI detection for test run 1987
+2026-04-22 06:23:26,797 - Updated test run 1987
+2026-04-22 06:23:26,925 - Closed edge browser
+2026-04-22 06:23:26,926 - System monitoring started
+2026-04-22 06:23:26,926 - Launching Microsoft Edge
+2026-04-22 06:23:27,480 - Successfully launched Microsoft Edge
+2026-04-22 06:23:27,480 - Navigating to https://www.bing.com
+2026-04-22 06:24:35,210 - Search completed: 'How does deforestation contribute to global biodiversity loss?' on Bing
+2026-04-22 06:24:37,212 - Detecting AI features for bing
+2026-04-22 06:25:19,364 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:25:19,739 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:25:19,741 - Created test run 1988
+2026-04-22 06:25:19,741 - Saved system metrics for test run 1988
+2026-04-22 06:25:19,742 - Saved energy calculation for test run 1988
+2026-04-22 06:25:19,742 - Saved energy calculation for test run 1988
+2026-04-22 06:25:19,742 - Saved AI detection for test run 1988
+2026-04-22 06:25:19,743 - Updated test run 1988
+2026-04-22 06:25:19,875 - Closed edge browser
+2026-04-22 06:25:19,876 - System monitoring started
+2026-04-22 06:25:19,876 - Launching Microsoft Edge
+2026-04-22 06:25:20,395 - Successfully launched Microsoft Edge
+2026-04-22 06:25:20,395 - Navigating to https://www.bing.com
+2026-04-22 06:26:28,222 - Search completed: 'What are the benefits and risks of nuclear energy?' on Bing
+2026-04-22 06:26:30,232 - Detecting AI features for bing
+2026-04-22 06:27:12,358 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:27:12,823 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:27:12,825 - Created test run 1989
+2026-04-22 06:27:12,826 - Saved system metrics for test run 1989
+2026-04-22 06:27:12,826 - Saved energy calculation for test run 1989
+2026-04-22 06:27:12,827 - Saved energy calculation for test run 1989
+2026-04-22 06:27:12,827 - Saved AI detection for test run 1989
+2026-04-22 06:27:12,828 - Updated test run 1989
+2026-04-22 06:27:12,968 - Closed edge browser
+2026-04-22 06:27:12,969 - System monitoring started
+2026-04-22 06:27:12,969 - Launching Microsoft Edge
+2026-04-22 06:27:13,495 - Successfully launched Microsoft Edge
+2026-04-22 06:27:13,495 - Navigating to https://www.bing.com
+2026-04-22 06:28:21,355 - Search completed: 'How does remote work affect productivity and work-life balance?' on Bing
+2026-04-22 06:28:23,363 - Detecting AI features for bing
+2026-04-22 06:29:05,609 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:29:05,949 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:29:05,951 - Created test run 1990
+2026-04-22 06:29:05,952 - Saved system metrics for test run 1990
+2026-04-22 06:29:05,952 - Saved energy calculation for test run 1990
+2026-04-22 06:29:05,952 - Saved energy calculation for test run 1990
+2026-04-22 06:29:05,953 - Saved AI detection for test run 1990
+2026-04-22 06:29:05,953 - Updated test run 1990
+2026-04-22 06:29:06,095 - Closed edge browser
+2026-04-22 06:29:06,098 - System monitoring started
+2026-04-22 06:29:06,098 - Launching Microsoft Edge
+2026-04-22 06:29:06,654 - Successfully launched Microsoft Edge
+2026-04-22 06:29:06,654 - Navigating to https://www.bing.com
+2026-04-22 06:30:14,543 - Search completed: 'What are the psychological effects of virtual reality on human behavior?' on Bing
+2026-04-22 06:30:16,550 - Detecting AI features for bing
+2026-04-22 06:31:19,161 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:31:19,163 - Created test run 1991
+2026-04-22 06:31:19,164 - Saved system metrics for test run 1991
+2026-04-22 06:31:19,165 - Saved energy calculation for test run 1991
+2026-04-22 06:31:19,165 - Saved energy calculation for test run 1991
+2026-04-22 06:31:19,166 - Saved AI detection for test run 1991
+2026-04-22 06:31:19,166 - Updated test run 1991
+2026-04-22 06:31:19,302 - Closed edge browser
+2026-04-22 06:31:19,304 - System monitoring started
+2026-04-22 06:31:19,304 - Launching Microsoft Edge
+2026-04-22 06:31:19,822 - Successfully launched Microsoft Edge
+2026-04-22 06:31:19,823 - Navigating to https://www.bing.com
+2026-04-22 06:32:27,493 - Search completed: 'How does income inequality impact social mobility?' on Bing
+2026-04-22 06:32:29,498 - Detecting AI features for bing
+2026-04-22 06:33:11,598 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:33:12,135 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:33:12,137 - Created test run 1992
+2026-04-22 06:33:12,138 - Saved system metrics for test run 1992
+2026-04-22 06:33:12,139 - Saved energy calculation for test run 1992
+2026-04-22 06:33:12,139 - Saved energy calculation for test run 1992
+2026-04-22 06:33:12,139 - Saved AI detection for test run 1992
+2026-04-22 06:33:12,140 - Updated test run 1992
+2026-04-22 06:33:12,284 - Closed edge browser
+2026-04-22 06:33:12,286 - System monitoring started
+2026-04-22 06:33:12,286 - Launching Microsoft Edge
+2026-04-22 06:33:13,345 - Successfully launched Microsoft Edge
+2026-04-22 06:33:13,345 - Navigating to https://www.bing.com
+2026-04-22 06:34:21,163 - Search completed: 'What are the environmental consequences of fast fashion industry?' on Bing
+2026-04-22 06:34:23,164 - Detecting AI features for bing
+2026-04-22 06:35:25,404 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:35:25,407 - Created test run 1993
+2026-04-22 06:35:25,408 - Saved system metrics for test run 1993
+2026-04-22 06:35:25,409 - Saved energy calculation for test run 1993
+2026-04-22 06:35:25,409 - Saved energy calculation for test run 1993
+2026-04-22 06:35:25,410 - Saved AI detection for test run 1993
+2026-04-22 06:35:25,410 - Updated test run 1993
+2026-04-22 06:35:25,559 - Closed edge browser
+2026-04-22 06:35:25,560 - System monitoring started
+2026-04-22 06:35:25,560 - Launching Microsoft Edge
+2026-04-22 06:35:26,094 - Successfully launched Microsoft Edge
+2026-04-22 06:35:26,094 - Navigating to https://www.bing.com
+2026-04-22 06:36:33,732 - Search completed: 'How does artificial intelligence bias affect decision-making systems?' on Bing
+2026-04-22 06:36:35,739 - Detecting AI features for bing
+2026-04-22 06:37:17,922 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:37:18,421 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:37:18,423 - Created test run 1994
+2026-04-22 06:37:18,424 - Saved system metrics for test run 1994
+2026-04-22 06:37:18,425 - Saved energy calculation for test run 1994
+2026-04-22 06:37:18,425 - Saved energy calculation for test run 1994
+2026-04-22 06:37:18,425 - Saved AI detection for test run 1994
+2026-04-22 06:37:18,426 - Updated test run 1994
+2026-04-22 06:37:18,562 - Closed edge browser
+2026-04-22 06:37:18,563 - System monitoring started
+2026-04-22 06:37:18,563 - Launching Microsoft Edge
+2026-04-22 06:37:19,103 - Successfully launched Microsoft Edge
+2026-04-22 06:37:19,103 - Navigating to https://www.bing.com
+2026-04-22 06:38:26,854 - Search completed: 'What are the health impacts of microplastics in food and water?' on Bing
+2026-04-22 06:38:28,862 - Detecting AI features for bing
+2026-04-22 06:39:31,620 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:39:31,622 - Created test run 1995
+2026-04-22 06:39:31,622 - Saved system metrics for test run 1995
+2026-04-22 06:39:31,623 - Saved energy calculation for test run 1995
+2026-04-22 06:39:31,623 - Saved energy calculation for test run 1995
+2026-04-22 06:39:31,624 - Saved AI detection for test run 1995
+2026-04-22 06:39:31,624 - Updated test run 1995
+2026-04-22 06:39:31,764 - Closed edge browser
+2026-04-22 06:39:31,767 - System monitoring started
+2026-04-22 06:39:31,767 - Launching Microsoft Edge
+2026-04-22 06:39:32,354 - Successfully launched Microsoft Edge
+2026-04-22 06:39:32,354 - Navigating to https://www.bing.com
+2026-04-22 06:40:40,029 - Search completed: 'How does urbanization affect wildlife habitats and migration patterns?' on Bing
+2026-04-22 06:40:42,036 - Detecting AI features for bing
+2026-04-22 06:41:44,830 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:41:44,832 - Created test run 1996
+2026-04-22 06:41:44,832 - Saved system metrics for test run 1996
+2026-04-22 06:41:44,833 - Saved energy calculation for test run 1996
+2026-04-22 06:41:44,833 - Saved energy calculation for test run 1996
+2026-04-22 06:41:44,834 - Saved AI detection for test run 1996
+2026-04-22 06:41:44,834 - Updated test run 1996
+2026-04-22 06:41:44,967 - Closed edge browser
+2026-04-22 06:41:44,969 - System monitoring started
+2026-04-22 06:41:44,969 - Launching Microsoft Edge
+2026-04-22 06:41:45,483 - Successfully launched Microsoft Edge
+2026-04-22 06:41:45,484 - Navigating to https://www.bing.com
+2026-04-22 06:42:53,261 - Search completed: 'What are the cognitive benefits of bilingualism in children?' on Bing
+2026-04-22 06:42:55,265 - Detecting AI features for bing
+2026-04-22 06:43:58,064 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:43:58,066 - Created test run 1997
+2026-04-22 06:43:58,067 - Saved system metrics for test run 1997
+2026-04-22 06:43:58,067 - Saved energy calculation for test run 1997
+2026-04-22 06:43:58,067 - Saved energy calculation for test run 1997
+2026-04-22 06:43:58,068 - Saved AI detection for test run 1997
+2026-04-22 06:43:58,068 - Updated test run 1997
+2026-04-22 06:43:58,201 - Closed edge browser
+2026-04-22 06:43:58,203 - System monitoring started
+2026-04-22 06:43:58,203 - Launching Microsoft Edge
+2026-04-22 06:43:58,732 - Successfully launched Microsoft Edge
+2026-04-22 06:43:58,732 - Navigating to https://www.bing.com
+2026-04-22 06:45:06,491 - Search completed: 'How does cryptocurrency mining impact energy consumption?' on Bing
+2026-04-22 06:45:08,491 - Detecting AI features for bing
+2026-04-22 06:45:50,587 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:45:51,079 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:45:51,081 - Created test run 1998
+2026-04-22 06:45:51,082 - Saved system metrics for test run 1998
+2026-04-22 06:45:51,083 - Saved energy calculation for test run 1998
+2026-04-22 06:45:51,083 - Saved energy calculation for test run 1998
+2026-04-22 06:45:51,084 - Saved AI detection for test run 1998
+2026-04-22 06:45:51,084 - Updated test run 1998
+2026-04-22 06:45:51,225 - Closed edge browser
+2026-04-22 06:45:51,226 - System monitoring started
+2026-04-22 06:45:51,226 - Launching Microsoft Edge
+2026-04-22 06:45:51,782 - Successfully launched Microsoft Edge
+2026-04-22 06:45:51,782 - Navigating to https://www.bing.com
+2026-04-22 06:46:59,641 - Search completed: 'What are the long-term effects of screen time on child development?' on Bing
+2026-04-22 06:47:01,646 - Detecting AI features for bing
+2026-04-22 06:48:04,226 - System monitoring stopped. Collected 132 data points
+2026-04-22 06:48:04,229 - Created test run 1999
+2026-04-22 06:48:04,230 - Saved system metrics for test run 1999
+2026-04-22 06:48:04,230 - Saved energy calculation for test run 1999
+2026-04-22 06:48:04,231 - Saved energy calculation for test run 1999
+2026-04-22 06:48:04,231 - Saved AI detection for test run 1999
+2026-04-22 06:48:04,232 - Updated test run 1999
+2026-04-22 06:48:04,376 - Closed edge browser
+2026-04-22 06:48:04,378 - System monitoring started
+2026-04-22 06:48:04,378 - Launching Microsoft Edge
+2026-04-22 06:48:04,915 - Successfully launched Microsoft Edge
+2026-04-22 06:48:04,915 - Navigating to https://www.bing.com
+2026-04-22 06:49:12,598 - Search completed: 'How does ocean acidification affect marine food chains?' on Bing
+2026-04-22 06:49:14,608 - Detecting AI features for bing
+2026-04-22 06:49:56,751 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:49:57,226 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:49:57,228 - Created test run 2000
+2026-04-22 06:49:57,229 - Saved system metrics for test run 2000
+2026-04-22 06:49:57,229 - Saved energy calculation for test run 2000
+2026-04-22 06:49:57,229 - Saved energy calculation for test run 2000
+2026-04-22 06:49:57,230 - Saved AI detection for test run 2000
+2026-04-22 06:49:57,230 - Updated test run 2000
+2026-04-22 06:49:57,367 - Closed edge browser
+2026-04-22 06:49:57,369 - System monitoring started
+2026-04-22 06:49:57,369 - Launching Microsoft Edge
+2026-04-22 06:49:57,865 - Successfully launched Microsoft Edge
+2026-04-22 06:49:57,866 - Navigating to https://www.bing.com
+2026-04-22 06:51:05,457 - Search completed: 'What are the societal impacts of autonomous vehicles?' on Bing
+2026-04-22 06:51:07,467 - Detecting AI features for bing
+2026-04-22 06:51:49,566 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:51:50,270 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:51:50,272 - Created test run 2001
+2026-04-22 06:51:50,272 - Saved system metrics for test run 2001
+2026-04-22 06:51:50,273 - Saved energy calculation for test run 2001
+2026-04-22 06:51:50,273 - Saved energy calculation for test run 2001
+2026-04-22 06:51:50,274 - Saved AI detection for test run 2001
+2026-04-22 06:51:50,274 - Updated test run 2001
+2026-04-22 06:51:50,409 - Closed edge browser
+2026-04-22 06:51:50,411 - System monitoring started
+2026-04-22 06:51:50,411 - Launching Microsoft Edge
+2026-04-22 06:51:50,965 - Successfully launched Microsoft Edge
+2026-04-22 06:51:50,965 - Navigating to https://www.bing.com
+2026-04-22 06:52:58,553 - Search completed: 'How does air pollution affect respiratory health in urban areas?' on Bing
+2026-04-22 06:53:00,556 - Detecting AI features for bing
+2026-04-22 06:53:42,711 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:53:43,308 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:53:43,310 - Created test run 2002
+2026-04-22 06:53:43,310 - Saved system metrics for test run 2002
+2026-04-22 06:53:43,310 - Saved energy calculation for test run 2002
+2026-04-22 06:53:43,311 - Saved energy calculation for test run 2002
+2026-04-22 06:53:43,311 - Saved AI detection for test run 2002
+2026-04-22 06:53:43,311 - Updated test run 2002
+2026-04-22 06:53:43,455 - Closed edge browser
+2026-04-22 06:53:43,457 - System monitoring started
+2026-04-22 06:53:43,457 - Launching Microsoft Edge
+2026-04-22 06:53:44,031 - Successfully launched Microsoft Edge
+2026-04-22 06:53:44,031 - Navigating to https://www.bing.com
+2026-04-22 06:54:51,744 - Search completed: 'What are the economic benefits of investing in space exploration?' on Bing
+2026-04-22 06:54:53,748 - Detecting AI features for bing
+2026-04-22 06:55:35,866 - Bing Copilot detected: [aria-label*="Copilot"]
+2026-04-22 06:55:36,403 - System monitoring stopped. Collected 112 data points
+2026-04-22 06:55:36,405 - Created test run 2003
+2026-04-22 06:55:36,406 - Saved system metrics for test run 2003
+2026-04-22 06:55:36,406 - Saved energy calculation for test run 2003
+2026-04-22 06:55:36,407 - Saved energy calculation for test run 2003
+2026-04-22 06:55:36,407 - Saved AI detection for test run 2003
+2026-04-22 06:55:36,408 - Updated test run 2003
+2026-04-22 06:55:36,553 - Closed edge browser
+2026-04-22 06:55:36,554 - System monitoring started
+2026-04-22 06:55:36,555 - Launching Microsoft Edge
+2026-04-22 06:55:37,075 - Successfully launched Microsoft Edge
+2026-04-22 06:55:37,075 - Navigating to https://www.bing.com
+2026-04-22 06:56:44,756 - Search completed: 'weather today' on Bing
+2026-04-22 06:56:47,170 - System monitoring stopped. Collected 70 data points
+2026-04-22 06:56:47,172 - Created test run 2004
+2026-04-22 06:56:47,173 - Saved system metrics for test run 2004
+2026-04-22 06:56:47,174 - Saved energy calculation for test run 2004
+2026-04-22 06:56:47,175 - Saved energy calculation for test run 2004
+2026-04-22 06:56:47,175 - Updated test run 2004
+2026-04-22 06:56:47,287 - Closed edge browser
+2026-04-22 06:56:47,290 - System monitoring started
+2026-04-22 06:56:47,290 - Launching Microsoft Edge
+2026-04-22 06:56:47,848 - Successfully launched Microsoft Edge
+2026-04-22 06:56:47,848 - Navigating to https://www.bing.com
+2026-04-22 06:57:55,565 - Search completed: 'news headlines' on Bing
+2026-04-22 06:57:57,818 - System monitoring stopped. Collected 70 data points
+2026-04-22 06:57:57,820 - Created test run 2005
+2026-04-22 06:57:57,821 - Saved system metrics for test run 2005
+2026-04-22 06:57:57,822 - Saved energy calculation for test run 2005
+2026-04-22 06:57:57,822 - Saved energy calculation for test run 2005
+2026-04-22 06:57:57,822 - Updated test run 2005
+2026-04-22 06:57:57,944 - Closed edge browser
+2026-04-22 06:57:57,945 - System monitoring started
+2026-04-22 06:57:57,945 - Launching Microsoft Edge
+2026-04-22 06:57:58,495 - Successfully launched Microsoft Edge
+2026-04-22 06:57:58,495 - Navigating to https://www.bing.com
+2026-04-22 06:59:06,154 - Search completed: 'stock market today' on Bing
+2026-04-22 06:59:08,489 - System monitoring stopped. Collected 70 data points
+2026-04-22 06:59:08,492 - Created test run 2006
+2026-04-22 06:59:08,492 - Saved system metrics for test run 2006
+2026-04-22 06:59:08,493 - Saved energy calculation for test run 2006
+2026-04-22 06:59:08,494 - Saved energy calculation for test run 2006
+2026-04-22 06:59:08,494 - Updated test run 2006
+2026-04-22 06:59:08,605 - Closed edge browser
+2026-04-22 06:59:08,606 - System monitoring started
+2026-04-22 06:59:08,606 - Launching Microsoft Edge
+2026-04-22 06:59:09,164 - Successfully launched Microsoft Edge
+2026-04-22 06:59:09,165 - Navigating to https://www.bing.com
+2026-04-22 07:00:16,845 - Search completed: 'sports scores' on Bing
+2026-04-22 07:00:19,128 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:00:19,130 - Created test run 2007
+2026-04-22 07:00:19,130 - Saved system metrics for test run 2007
+2026-04-22 07:00:19,131 - Saved energy calculation for test run 2007
+2026-04-22 07:00:19,131 - Saved energy calculation for test run 2007
+2026-04-22 07:00:19,132 - Updated test run 2007
+2026-04-22 07:00:19,238 - Closed edge browser
+2026-04-22 07:00:19,240 - System monitoring started
+2026-04-22 07:00:19,240 - Launching Microsoft Edge
+2026-04-22 07:00:19,774 - Successfully launched Microsoft Edge
+2026-04-22 07:00:19,774 - Navigating to https://www.bing.com
+2026-04-22 07:01:27,393 - Search completed: 'movie times near me' on Bing
+2026-04-22 07:01:29,807 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:01:29,808 - Created test run 2008
+2026-04-22 07:01:29,809 - Saved system metrics for test run 2008
+2026-04-22 07:01:29,809 - Saved energy calculation for test run 2008
+2026-04-22 07:01:29,810 - Saved energy calculation for test run 2008
+2026-04-22 07:01:29,810 - Updated test run 2008
+2026-04-22 07:01:29,915 - Closed edge browser
+2026-04-22 07:01:29,917 - System monitoring started
+2026-04-22 07:01:29,917 - Launching Microsoft Edge
+2026-04-22 07:01:30,434 - Successfully launched Microsoft Edge
+2026-04-22 07:01:30,434 - Navigating to https://www.bing.com
+2026-04-22 07:02:38,122 - Search completed: 'pizza delivery' on Bing
+2026-04-22 07:02:40,448 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:02:40,450 - Created test run 2009
+2026-04-22 07:02:40,450 - Saved system metrics for test run 2009
+2026-04-22 07:02:40,451 - Saved energy calculation for test run 2009
+2026-04-22 07:02:40,451 - Saved energy calculation for test run 2009
+2026-04-22 07:02:40,452 - Updated test run 2009
+2026-04-22 07:02:40,573 - Closed edge browser
+2026-04-22 07:02:40,574 - System monitoring started
+2026-04-22 07:02:40,575 - Launching Microsoft Edge
+2026-04-22 07:02:41,105 - Successfully launched Microsoft Edge
+2026-04-22 07:02:41,105 - Navigating to https://www.bing.com
+2026-04-22 07:03:48,699 - Search completed: 'gas prices' on Bing
+2026-04-22 07:03:51,123 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:03:51,125 - Created test run 2010
+2026-04-22 07:03:51,125 - Saved system metrics for test run 2010
+2026-04-22 07:03:51,126 - Saved energy calculation for test run 2010
+2026-04-22 07:03:51,126 - Saved energy calculation for test run 2010
+2026-04-22 07:03:51,127 - Updated test run 2010
+2026-04-22 07:03:51,233 - Closed edge browser
+2026-04-22 07:03:51,234 - System monitoring started
+2026-04-22 07:03:51,234 - Launching Microsoft Edge
+2026-04-22 07:03:51,789 - Successfully launched Microsoft Edge
+2026-04-22 07:03:51,789 - Navigating to https://www.bing.com
+2026-04-22 07:04:59,473 - Search completed: 'time in New York' on Bing
+2026-04-22 07:05:01,814 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:05:01,817 - Created test run 2011
+2026-04-22 07:05:01,818 - Saved system metrics for test run 2011
+2026-04-22 07:05:01,819 - Saved energy calculation for test run 2011
+2026-04-22 07:05:01,820 - Saved energy calculation for test run 2011
+2026-04-22 07:05:01,820 - Updated test run 2011
+2026-04-22 07:05:01,935 - Closed edge browser
+2026-04-22 07:05:01,937 - System monitoring started
+2026-04-22 07:05:01,937 - Launching Microsoft Edge
+2026-04-22 07:05:02,540 - Successfully launched Microsoft Edge
+2026-04-22 07:05:02,541 - Navigating to https://www.bing.com
+2026-04-22 07:06:10,223 - Search completed: 'currency converter' on Bing
+2026-04-22 07:06:12,520 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:06:12,522 - Created test run 2012
+2026-04-22 07:06:12,523 - Saved system metrics for test run 2012
+2026-04-22 07:06:12,523 - Saved energy calculation for test run 2012
+2026-04-22 07:06:12,524 - Saved energy calculation for test run 2012
+2026-04-22 07:06:12,524 - Updated test run 2012
+2026-04-22 07:06:12,632 - Closed edge browser
+2026-04-22 07:06:12,634 - System monitoring started
+2026-04-22 07:06:12,634 - Launching Microsoft Edge
+2026-04-22 07:06:13,184 - Successfully launched Microsoft Edge
+2026-04-22 07:06:13,185 - Navigating to https://www.bing.com
+2026-04-22 07:07:20,910 - Search completed: 'flight status' on Bing
+2026-04-22 07:07:23,172 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:07:23,174 - Created test run 2013
+2026-04-22 07:07:23,175 - Saved system metrics for test run 2013
+2026-04-22 07:07:23,175 - Saved energy calculation for test run 2013
+2026-04-22 07:07:23,176 - Saved energy calculation for test run 2013
+2026-04-22 07:07:23,176 - Updated test run 2013
+2026-04-22 07:07:23,285 - Closed edge browser
+2026-04-22 07:07:23,287 - System monitoring started
+2026-04-22 07:07:23,287 - Launching Microsoft Edge
+2026-04-22 07:07:23,827 - Successfully launched Microsoft Edge
+2026-04-22 07:07:23,827 - Navigating to https://www.bing.com
+2026-04-22 07:08:31,442 - Search completed: 'restaurant reservations' on Bing
+2026-04-22 07:08:33,862 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:08:33,864 - Created test run 2014
+2026-04-22 07:08:33,864 - Saved system metrics for test run 2014
+2026-04-22 07:08:33,865 - Saved energy calculation for test run 2014
+2026-04-22 07:08:33,866 - Saved energy calculation for test run 2014
+2026-04-22 07:08:33,866 - Updated test run 2014
+2026-04-22 07:08:33,987 - Closed edge browser
+2026-04-22 07:08:33,988 - System monitoring started
+2026-04-22 07:08:33,988 - Launching Microsoft Edge
+2026-04-22 07:08:34,508 - Successfully launched Microsoft Edge
+2026-04-22 07:08:34,508 - Navigating to https://www.bing.com
+2026-04-22 07:09:42,103 - Search completed: 'hotel booking' on Bing
+2026-04-22 07:09:44,487 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:09:44,489 - Created test run 2015
+2026-04-22 07:09:44,490 - Saved system metrics for test run 2015
+2026-04-22 07:09:44,490 - Saved energy calculation for test run 2015
+2026-04-22 07:09:44,490 - Saved energy calculation for test run 2015
+2026-04-22 07:09:44,491 - Updated test run 2015
+2026-04-22 07:09:44,596 - Closed edge browser
+2026-04-22 07:09:44,597 - System monitoring started
+2026-04-22 07:09:44,597 - Launching Microsoft Edge
+2026-04-22 07:09:45,137 - Successfully launched Microsoft Edge
+2026-04-22 07:09:45,137 - Navigating to https://www.bing.com
+2026-04-22 07:10:52,923 - Search completed: 'traffic update' on Bing
+2026-04-22 07:10:55,116 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:10:55,118 - Created test run 2016
+2026-04-22 07:10:55,119 - Saved system metrics for test run 2016
+2026-04-22 07:10:55,119 - Saved energy calculation for test run 2016
+2026-04-22 07:10:55,120 - Saved energy calculation for test run 2016
+2026-04-22 07:10:55,120 - Updated test run 2016
+2026-04-22 07:10:55,238 - Closed edge browser
+2026-04-22 07:10:55,240 - System monitoring started
+2026-04-22 07:10:55,240 - Launching Microsoft Edge
+2026-04-22 07:10:55,809 - Successfully launched Microsoft Edge
+2026-04-22 07:10:55,809 - Navigating to https://www.bing.com
+2026-04-22 07:12:03,443 - Search completed: 'lottery numbers' on Bing
+2026-04-22 07:12:05,773 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:12:05,775 - Created test run 2017
+2026-04-22 07:12:05,775 - Saved system metrics for test run 2017
+2026-04-22 07:12:05,776 - Saved energy calculation for test run 2017
+2026-04-22 07:12:05,776 - Saved energy calculation for test run 2017
+2026-04-22 07:12:05,776 - Updated test run 2017
+2026-04-22 07:12:05,887 - Closed edge browser
+2026-04-22 07:12:05,890 - System monitoring started
+2026-04-22 07:12:05,890 - Launching Microsoft Edge
+2026-04-22 07:12:06,391 - Successfully launched Microsoft Edge
+2026-04-22 07:12:06,391 - Navigating to https://www.bing.com
+2026-04-22 07:13:14,141 - Search completed: 'sunrise time' on Bing
+2026-04-22 07:13:16,487 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:13:16,490 - Created test run 2018
+2026-04-22 07:13:16,491 - Saved system metrics for test run 2018
+2026-04-22 07:13:16,491 - Saved energy calculation for test run 2018
+2026-04-22 07:13:16,492 - Saved energy calculation for test run 2018
+2026-04-22 07:13:16,493 - Updated test run 2018
+2026-04-22 07:13:16,599 - Closed edge browser
+2026-04-22 07:13:16,600 - System monitoring started
+2026-04-22 07:13:16,600 - Launching Microsoft Edge
+2026-04-22 07:13:17,170 - Successfully launched Microsoft Edge
+2026-04-22 07:13:17,170 - Navigating to https://www.bing.com
+2026-04-22 07:14:24,823 - Search completed: 'tide schedule' on Bing
+2026-04-22 07:14:27,176 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:14:27,178 - Created test run 2019
+2026-04-22 07:14:27,178 - Saved system metrics for test run 2019
+2026-04-22 07:14:27,179 - Saved energy calculation for test run 2019
+2026-04-22 07:14:27,179 - Saved energy calculation for test run 2019
+2026-04-22 07:14:27,180 - Updated test run 2019
+2026-04-22 07:14:27,296 - Closed edge browser
+2026-04-22 07:14:27,298 - System monitoring started
+2026-04-22 07:14:27,298 - Launching Microsoft Edge
+2026-04-22 07:14:27,826 - Successfully launched Microsoft Edge
+2026-04-22 07:14:27,826 - Navigating to https://www.bing.com
+2026-04-22 07:15:35,456 - Search completed: 'pollen count' on Bing
+2026-04-22 07:15:37,842 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:15:37,843 - Created test run 2020
+2026-04-22 07:15:37,844 - Saved system metrics for test run 2020
+2026-04-22 07:15:37,844 - Saved energy calculation for test run 2020
+2026-04-22 07:15:37,845 - Saved energy calculation for test run 2020
+2026-04-22 07:15:37,845 - Updated test run 2020
+2026-04-22 07:15:37,960 - Closed edge browser
+2026-04-22 07:15:37,963 - System monitoring started
+2026-04-22 07:15:37,963 - Launching Microsoft Edge
+2026-04-22 07:15:38,504 - Successfully launched Microsoft Edge
+2026-04-22 07:15:38,504 - Navigating to https://www.bing.com
+2026-04-22 07:16:46,314 - Search completed: 'earthquake today' on Bing
+2026-04-22 07:16:48,514 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:16:48,517 - Created test run 2021
+2026-04-22 07:16:48,518 - Saved system metrics for test run 2021
+2026-04-22 07:16:48,518 - Saved energy calculation for test run 2021
+2026-04-22 07:16:48,519 - Saved energy calculation for test run 2021
+2026-04-22 07:16:48,519 - Updated test run 2021
+2026-04-22 07:16:48,624 - Closed edge browser
+2026-04-22 07:16:48,626 - System monitoring started
+2026-04-22 07:16:48,626 - Launching Microsoft Edge
+2026-04-22 07:16:49,243 - Successfully launched Microsoft Edge
+2026-04-22 07:16:49,243 - Navigating to https://www.bing.com
+2026-04-22 07:17:56,930 - Search completed: 'power outage map' on Bing
+2026-04-22 07:17:59,159 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:17:59,162 - Created test run 2022
+2026-04-22 07:17:59,162 - Saved system metrics for test run 2022
+2026-04-22 07:17:59,163 - Saved energy calculation for test run 2022
+2026-04-22 07:17:59,163 - Saved energy calculation for test run 2022
+2026-04-22 07:17:59,164 - Updated test run 2022
+2026-04-22 07:17:59,276 - Closed edge browser
+2026-04-22 07:17:59,278 - System monitoring started
+2026-04-22 07:17:59,278 - Launching Microsoft Edge
+2026-04-22 07:17:59,833 - Successfully launched Microsoft Edge
+2026-04-22 07:17:59,834 - Navigating to https://www.bing.com
+2026-04-22 07:19:07,792 - Search completed: 'school closings' on Bing
+2026-04-22 07:19:09,849 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:19:09,851 - Created test run 2023
+2026-04-22 07:19:09,852 - Saved system metrics for test run 2023
+2026-04-22 07:19:09,852 - Saved energy calculation for test run 2023
+2026-04-22 07:19:09,853 - Saved energy calculation for test run 2023
+2026-04-22 07:19:09,853 - Updated test run 2023
+2026-04-22 07:19:09,965 - Closed edge browser
+2026-04-22 07:19:09,967 - System monitoring started
+2026-04-22 07:19:09,967 - Launching Microsoft Edge
+2026-04-22 07:19:10,524 - Successfully launched Microsoft Edge
+2026-04-22 07:19:10,524 - Navigating to https://www.bing.com
+2026-04-22 07:20:18,219 - Search completed: 'library hours' on Bing
+2026-04-22 07:20:20,541 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:20:20,543 - Created test run 2024
+2026-04-22 07:20:20,544 - Saved system metrics for test run 2024
+2026-04-22 07:20:20,544 - Saved energy calculation for test run 2024
+2026-04-22 07:20:20,544 - Saved energy calculation for test run 2024
+2026-04-22 07:20:20,545 - Updated test run 2024
+2026-04-22 07:20:20,659 - Closed edge browser
+2026-04-22 07:20:20,661 - System monitoring started
+2026-04-22 07:20:20,661 - Launching Microsoft Edge
+2026-04-22 07:20:21,216 - Successfully launched Microsoft Edge
+2026-04-22 07:20:21,216 - Navigating to https://www.bing.com
+2026-04-22 07:21:28,885 - Search completed: 'post office hours' on Bing
+2026-04-22 07:21:31,189 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:21:31,191 - Created test run 2025
+2026-04-22 07:21:31,192 - Saved system metrics for test run 2025
+2026-04-22 07:21:31,192 - Saved energy calculation for test run 2025
+2026-04-22 07:21:31,193 - Saved energy calculation for test run 2025
+2026-04-22 07:21:31,193 - Updated test run 2025
+2026-04-22 07:21:31,309 - Closed edge browser
+2026-04-22 07:21:31,311 - System monitoring started
+2026-04-22 07:21:31,311 - Launching Microsoft Edge
+2026-04-22 07:21:31,880 - Successfully launched Microsoft Edge
+2026-04-22 07:21:31,880 - Navigating to https://www.bing.com
+2026-04-22 07:22:39,460 - Search completed: 'pharmacy near me' on Bing
+2026-04-22 07:22:41,901 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:22:41,903 - Created test run 2026
+2026-04-22 07:22:41,903 - Saved system metrics for test run 2026
+2026-04-22 07:22:41,904 - Saved energy calculation for test run 2026
+2026-04-22 07:22:41,904 - Saved energy calculation for test run 2026
+2026-04-22 07:22:41,905 - Updated test run 2026
+2026-04-22 07:22:42,017 - Closed edge browser
+2026-04-22 07:22:42,019 - System monitoring started
+2026-04-22 07:22:42,019 - Launching Microsoft Edge
+2026-04-22 07:22:42,558 - Successfully launched Microsoft Edge
+2026-04-22 07:22:42,558 - Navigating to https://www.bing.com
+2026-04-22 07:23:50,209 - Search completed: 'ATM locations' on Bing
+2026-04-22 07:23:52,547 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:23:52,550 - Created test run 2027
+2026-04-22 07:23:52,551 - Saved system metrics for test run 2027
+2026-04-22 07:23:52,552 - Saved energy calculation for test run 2027
+2026-04-22 07:23:52,552 - Saved energy calculation for test run 2027
+2026-04-22 07:23:52,552 - Updated test run 2027
+2026-04-22 07:23:52,673 - Closed edge browser
+2026-04-22 07:23:52,674 - System monitoring started
+2026-04-22 07:23:52,674 - Launching Microsoft Edge
+2026-04-22 07:23:53,255 - Successfully launched Microsoft Edge
+2026-04-22 07:23:53,256 - Navigating to https://www.bing.com
+2026-04-22 07:25:00,898 - Search completed: 'bus schedule' on Bing
+2026-04-22 07:25:03,248 - System monitoring stopped. Collected 70 data points
+2026-04-22 07:25:03,250 - Created test run 2028
+2026-04-22 07:25:03,250 - Saved system metrics for test run 2028
+2026-04-22 07:25:03,251 - Saved energy calculation for test run 2028
+2026-04-22 07:25:03,252 - Saved energy calculation for test run 2028
+2026-04-22 07:25:03,252 - Updated test run 2028
+2026-04-22 07:25:03,361 - Closed edge browser
+2026-04-22 07:25:03,362 - System monitoring started
+2026-04-22 07:25:03,363 - Launching Microsoft Edge
+2026-04-22 07:25:03,953 - Successfully launched Microsoft Edge
+2026-04-22 07:25:03,953 - Navigating to https://duckduckgo.com
+2026-04-22 07:25:10,716 - Search completed: 'What are the environmental impacts of climate change on ocean ecosystems?' on DuckDuckGo
+2026-04-22 07:25:12,726 - Detecting AI features for duckduckgo
+2026-04-22 07:25:55,830 - System monitoring stopped. Collected 52 data points
+2026-04-22 07:25:55,832 - Created test run 2029
+2026-04-22 07:25:55,832 - Saved system metrics for test run 2029
+2026-04-22 07:25:55,833 - Saved energy calculation for test run 2029
+2026-04-22 07:25:55,833 - Saved energy calculation for test run 2029
+2026-04-22 07:25:55,833 - Saved AI detection for test run 2029
+2026-04-22 07:25:55,834 - Updated test run 2029
+2026-04-22 07:25:55,920 - Closed edge browser
+2026-04-22 07:25:55,921 - System monitoring started
+2026-04-22 07:25:55,922 - Launching Microsoft Edge
+2026-04-22 07:25:56,422 - Successfully launched Microsoft Edge
+2026-04-22 07:25:56,422 - Navigating to https://duckduckgo.com
+2026-04-22 07:26:02,120 - Search completed: 'How does artificial intelligence affect job markets and employment trends?' on DuckDuckGo
+2026-04-22 07:26:04,123 - Detecting AI features for duckduckgo
+2026-04-22 07:26:46,340 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:26:46,342 - Created test run 2030
+2026-04-22 07:26:46,342 - Saved system metrics for test run 2030
+2026-04-22 07:26:46,343 - Saved energy calculation for test run 2030
+2026-04-22 07:26:46,343 - Saved energy calculation for test run 2030
+2026-04-22 07:26:46,343 - Saved AI detection for test run 2030
+2026-04-22 07:26:46,344 - Updated test run 2030
+2026-04-22 07:26:46,433 - Closed edge browser
+2026-04-22 07:26:46,434 - System monitoring started
+2026-04-22 07:26:46,434 - Launching Microsoft Edge
+2026-04-22 07:26:46,928 - Successfully launched Microsoft Edge
+2026-04-22 07:26:46,928 - Navigating to https://duckduckgo.com
+2026-04-22 07:26:52,675 - Search completed: 'What are the health benefits of renewable energy compared to fossil fuels?' on DuckDuckGo
+2026-04-22 07:26:54,686 - Detecting AI features for duckduckgo
+2026-04-22 07:27:36,828 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:27:36,830 - Created test run 2031
+2026-04-22 07:27:36,830 - Saved system metrics for test run 2031
+2026-04-22 07:27:36,831 - Saved energy calculation for test run 2031
+2026-04-22 07:27:36,831 - Saved energy calculation for test run 2031
+2026-04-22 07:27:36,832 - Saved AI detection for test run 2031
+2026-04-22 07:27:36,832 - Updated test run 2031
+2026-04-22 07:27:36,922 - Closed edge browser
+2026-04-22 07:27:36,924 - System monitoring started
+2026-04-22 07:27:36,924 - Launching Microsoft Edge
+2026-04-22 07:27:37,420 - Successfully launched Microsoft Edge
+2026-04-22 07:27:37,421 - Navigating to https://duckduckgo.com
+2026-04-22 07:27:43,111 - Search completed: 'Explain quantum computing applications in healthcare and medical research' on DuckDuckGo
+2026-04-22 07:27:45,121 - Detecting AI features for duckduckgo
+2026-04-22 07:28:27,355 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:28:27,357 - Created test run 2032
+2026-04-22 07:28:27,358 - Saved system metrics for test run 2032
+2026-04-22 07:28:27,359 - Saved energy calculation for test run 2032
+2026-04-22 07:28:27,359 - Saved energy calculation for test run 2032
+2026-04-22 07:28:27,360 - Saved AI detection for test run 2032
+2026-04-22 07:28:27,360 - Updated test run 2032
+2026-04-22 07:28:27,446 - Closed edge browser
+2026-04-22 07:28:27,448 - System monitoring started
+2026-04-22 07:28:27,448 - Launching Microsoft Edge
+2026-04-22 07:28:27,939 - Successfully launched Microsoft Edge
+2026-04-22 07:28:27,939 - Navigating to https://duckduckgo.com
+2026-04-22 07:28:33,640 - Search completed: 'What are sustainable transportation solutions for urban cities?' on DuckDuckGo
+2026-04-22 07:28:35,651 - Detecting AI features for duckduckgo
+2026-04-22 07:29:17,870 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:29:17,872 - Created test run 2033
+2026-04-22 07:29:17,873 - Saved system metrics for test run 2033
+2026-04-22 07:29:17,873 - Saved energy calculation for test run 2033
+2026-04-22 07:29:17,874 - Saved energy calculation for test run 2033
+2026-04-22 07:29:17,874 - Saved AI detection for test run 2033
+2026-04-22 07:29:17,875 - Updated test run 2033
+2026-04-22 07:29:17,957 - Closed edge browser
+2026-04-22 07:29:17,958 - System monitoring started
+2026-04-22 07:29:17,958 - Launching Microsoft Edge
+2026-04-22 07:29:18,475 - Successfully launched Microsoft Edge
+2026-04-22 07:29:18,475 - Navigating to https://duckduckgo.com
+2026-04-22 07:29:24,342 - Search completed: 'How does blockchain technology impact financial security and privacy?' on DuckDuckGo
+2026-04-22 07:29:26,350 - Detecting AI features for duckduckgo
+2026-04-22 07:30:09,379 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:30:09,381 - Created test run 2034
+2026-04-22 07:30:09,382 - Saved system metrics for test run 2034
+2026-04-22 07:30:09,382 - Saved energy calculation for test run 2034
+2026-04-22 07:30:09,383 - Saved energy calculation for test run 2034
+2026-04-22 07:30:09,383 - Saved AI detection for test run 2034
+2026-04-22 07:30:09,384 - Updated test run 2034
+2026-04-22 07:30:09,471 - Closed edge browser
+2026-04-22 07:30:09,472 - System monitoring started
+2026-04-22 07:30:09,472 - Launching Microsoft Edge
+2026-04-22 07:30:09,963 - Successfully launched Microsoft Edge
+2026-04-22 07:30:09,963 - Navigating to https://duckduckgo.com
+2026-04-22 07:30:15,722 - Search completed: 'What are the ethical implications of gene editing in humans?' on DuckDuckGo
+2026-04-22 07:30:17,732 - Detecting AI features for duckduckgo
+2026-04-22 07:31:00,809 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:31:00,811 - Created test run 2035
+2026-04-22 07:31:00,812 - Saved system metrics for test run 2035
+2026-04-22 07:31:00,812 - Saved energy calculation for test run 2035
+2026-04-22 07:31:00,813 - Saved energy calculation for test run 2035
+2026-04-22 07:31:00,813 - Saved AI detection for test run 2035
+2026-04-22 07:31:00,814 - Updated test run 2035
+2026-04-22 07:31:00,904 - Closed edge browser
+2026-04-22 07:31:00,905 - System monitoring started
+2026-04-22 07:31:00,905 - Launching Microsoft Edge
+2026-04-22 07:31:01,351 - Successfully launched Microsoft Edge
+2026-04-22 07:31:01,351 - Navigating to https://duckduckgo.com
+2026-04-22 07:31:07,017 - Search completed: 'How does social media influence mental health in teenagers?' on DuckDuckGo
+2026-04-22 07:31:09,026 - Detecting AI features for duckduckgo
+2026-04-22 07:31:51,276 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:31:51,278 - Created test run 2036
+2026-04-22 07:31:51,278 - Saved system metrics for test run 2036
+2026-04-22 07:31:51,279 - Saved energy calculation for test run 2036
+2026-04-22 07:31:51,279 - Saved energy calculation for test run 2036
+2026-04-22 07:31:51,280 - Saved AI detection for test run 2036
+2026-04-22 07:31:51,280 - Updated test run 2036
+2026-04-22 07:31:51,370 - Closed edge browser
+2026-04-22 07:31:51,372 - System monitoring started
+2026-04-22 07:31:51,372 - Launching Microsoft Edge
+2026-04-22 07:31:51,825 - Successfully launched Microsoft Edge
+2026-04-22 07:31:51,825 - Navigating to https://duckduckgo.com
+2026-04-22 07:31:57,524 - Search completed: 'What are the economic effects of universal basic income?' on DuckDuckGo
+2026-04-22 07:31:59,535 - Detecting AI features for duckduckgo
+2026-04-22 07:32:41,697 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:32:41,699 - Created test run 2037
+2026-04-22 07:32:41,700 - Saved system metrics for test run 2037
+2026-04-22 07:32:41,700 - Saved energy calculation for test run 2037
+2026-04-22 07:32:41,700 - Saved energy calculation for test run 2037
+2026-04-22 07:32:41,701 - Saved AI detection for test run 2037
+2026-04-22 07:32:41,701 - Updated test run 2037
+2026-04-22 07:32:41,794 - Closed edge browser
+2026-04-22 07:32:41,796 - System monitoring started
+2026-04-22 07:32:41,796 - Launching Microsoft Edge
+2026-04-22 07:32:42,319 - Successfully launched Microsoft Edge
+2026-04-22 07:32:42,319 - Navigating to https://duckduckgo.com
+2026-04-22 07:32:48,046 - Search completed: 'How does deforestation contribute to global biodiversity loss?' on DuckDuckGo
+2026-04-22 07:32:50,050 - Detecting AI features for duckduckgo
+2026-04-22 07:33:33,059 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:33:33,061 - Created test run 2038
+2026-04-22 07:33:33,062 - Saved system metrics for test run 2038
+2026-04-22 07:33:33,062 - Saved energy calculation for test run 2038
+2026-04-22 07:33:33,063 - Saved energy calculation for test run 2038
+2026-04-22 07:33:33,063 - Saved AI detection for test run 2038
+2026-04-22 07:33:33,064 - Updated test run 2038
+2026-04-22 07:33:33,161 - Closed edge browser
+2026-04-22 07:33:33,163 - System monitoring started
+2026-04-22 07:33:33,163 - Launching Microsoft Edge
+2026-04-22 07:33:33,905 - Successfully launched Microsoft Edge
+2026-04-22 07:33:33,905 - Navigating to https://duckduckgo.com
+2026-04-22 07:33:39,625 - Search completed: 'What are the benefits and risks of nuclear energy?' on DuckDuckGo
+2026-04-22 07:33:41,630 - Detecting AI features for duckduckgo
+2026-04-22 07:34:24,431 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:34:24,433 - Created test run 2039
+2026-04-22 07:34:24,434 - Saved system metrics for test run 2039
+2026-04-22 07:34:24,434 - Saved energy calculation for test run 2039
+2026-04-22 07:34:24,435 - Saved energy calculation for test run 2039
+2026-04-22 07:34:24,435 - Saved AI detection for test run 2039
+2026-04-22 07:34:24,436 - Updated test run 2039
+2026-04-22 07:34:24,520 - Closed edge browser
+2026-04-22 07:34:24,522 - System monitoring started
+2026-04-22 07:34:24,522 - Launching Microsoft Edge
+2026-04-22 07:34:25,030 - Successfully launched Microsoft Edge
+2026-04-22 07:34:25,030 - Navigating to https://duckduckgo.com
+2026-04-22 07:34:30,791 - Search completed: 'How does remote work affect productivity and work-life balance?' on DuckDuckGo
+2026-04-22 07:34:32,792 - Detecting AI features for duckduckgo
+2026-04-22 07:35:15,792 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:35:15,794 - Created test run 2040
+2026-04-22 07:35:15,794 - Saved system metrics for test run 2040
+2026-04-22 07:35:15,795 - Saved energy calculation for test run 2040
+2026-04-22 07:35:15,795 - Saved energy calculation for test run 2040
+2026-04-22 07:35:15,796 - Saved AI detection for test run 2040
+2026-04-22 07:35:15,796 - Updated test run 2040
+2026-04-22 07:35:15,881 - Closed edge browser
+2026-04-22 07:35:15,882 - System monitoring started
+2026-04-22 07:35:15,882 - Launching Microsoft Edge
+2026-04-22 07:35:16,346 - Successfully launched Microsoft Edge
+2026-04-22 07:35:16,346 - Navigating to https://duckduckgo.com
+2026-04-22 07:35:22,072 - Search completed: 'What are the psychological effects of virtual reality on human behavior?' on DuckDuckGo
+2026-04-22 07:35:24,077 - Detecting AI features for duckduckgo
+2026-04-22 07:36:07,158 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:36:07,160 - Created test run 2041
+2026-04-22 07:36:07,160 - Saved system metrics for test run 2041
+2026-04-22 07:36:07,161 - Saved energy calculation for test run 2041
+2026-04-22 07:36:07,161 - Saved energy calculation for test run 2041
+2026-04-22 07:36:07,162 - Saved AI detection for test run 2041
+2026-04-22 07:36:07,163 - Updated test run 2041
+2026-04-22 07:36:07,259 - Closed edge browser
+2026-04-22 07:36:07,262 - System monitoring started
+2026-04-22 07:36:07,262 - Launching Microsoft Edge
+2026-04-22 07:36:07,762 - Successfully launched Microsoft Edge
+2026-04-22 07:36:07,763 - Navigating to https://duckduckgo.com
+2026-04-22 07:36:13,461 - Search completed: 'How does income inequality impact social mobility?' on DuckDuckGo
+2026-04-22 07:36:15,466 - Detecting AI features for duckduckgo
+2026-04-22 07:36:58,520 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:36:58,523 - Created test run 2042
+2026-04-22 07:36:58,524 - Saved system metrics for test run 2042
+2026-04-22 07:36:58,525 - Saved energy calculation for test run 2042
+2026-04-22 07:36:58,525 - Saved energy calculation for test run 2042
+2026-04-22 07:36:58,526 - Saved AI detection for test run 2042
+2026-04-22 07:36:58,526 - Updated test run 2042
+2026-04-22 07:36:58,628 - Closed edge browser
+2026-04-22 07:36:58,632 - System monitoring started
+2026-04-22 07:36:58,632 - Launching Microsoft Edge
+2026-04-22 07:36:59,173 - Successfully launched Microsoft Edge
+2026-04-22 07:36:59,173 - Navigating to https://duckduckgo.com
+2026-04-22 07:37:04,872 - Search completed: 'What are the environmental consequences of fast fashion industry?' on DuckDuckGo
+2026-04-22 07:37:06,875 - Detecting AI features for duckduckgo
+2026-04-22 07:37:49,869 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:37:49,871 - Created test run 2043
+2026-04-22 07:37:49,871 - Saved system metrics for test run 2043
+2026-04-22 07:37:49,872 - Saved energy calculation for test run 2043
+2026-04-22 07:37:49,872 - Saved energy calculation for test run 2043
+2026-04-22 07:37:49,872 - Saved AI detection for test run 2043
+2026-04-22 07:37:49,873 - Updated test run 2043
+2026-04-22 07:37:49,956 - Closed edge browser
+2026-04-22 07:37:49,957 - System monitoring started
+2026-04-22 07:37:49,957 - Launching Microsoft Edge
+2026-04-22 07:37:50,425 - Successfully launched Microsoft Edge
+2026-04-22 07:37:50,425 - Navigating to https://duckduckgo.com
+2026-04-22 07:37:56,063 - Search completed: 'How does artificial intelligence bias affect decision-making systems?' on DuckDuckGo
+2026-04-22 07:37:58,065 - Detecting AI features for duckduckgo
+2026-04-22 07:38:40,291 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:38:40,293 - Created test run 2044
+2026-04-22 07:38:40,294 - Saved system metrics for test run 2044
+2026-04-22 07:38:40,295 - Saved energy calculation for test run 2044
+2026-04-22 07:38:40,295 - Saved energy calculation for test run 2044
+2026-04-22 07:38:40,296 - Saved AI detection for test run 2044
+2026-04-22 07:38:40,296 - Updated test run 2044
+2026-04-22 07:38:40,388 - Closed edge browser
+2026-04-22 07:38:40,391 - System monitoring started
+2026-04-22 07:38:40,391 - Launching Microsoft Edge
+2026-04-22 07:38:40,935 - Successfully launched Microsoft Edge
+2026-04-22 07:38:40,935 - Navigating to https://duckduckgo.com
+2026-04-22 07:38:46,570 - Search completed: 'What are the health impacts of microplastics in food and water?' on DuckDuckGo
+2026-04-22 07:38:48,572 - Detecting AI features for duckduckgo
+2026-04-22 07:39:30,813 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:39:30,816 - Created test run 2045
+2026-04-22 07:39:30,817 - Saved system metrics for test run 2045
+2026-04-22 07:39:30,817 - Saved energy calculation for test run 2045
+2026-04-22 07:39:30,818 - Saved energy calculation for test run 2045
+2026-04-22 07:39:30,818 - Saved AI detection for test run 2045
+2026-04-22 07:39:30,819 - Updated test run 2045
+2026-04-22 07:39:30,909 - Closed edge browser
+2026-04-22 07:39:30,911 - System monitoring started
+2026-04-22 07:39:30,911 - Launching Microsoft Edge
+2026-04-22 07:39:31,387 - Successfully launched Microsoft Edge
+2026-04-22 07:39:31,388 - Navigating to https://duckduckgo.com
+2026-04-22 07:39:37,067 - Search completed: 'How does urbanization affect wildlife habitats and migration patterns?' on DuckDuckGo
+2026-04-22 07:39:39,073 - Detecting AI features for duckduckgo
+2026-04-22 07:40:21,289 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:40:21,291 - Created test run 2046
+2026-04-22 07:40:21,292 - Saved system metrics for test run 2046
+2026-04-22 07:40:21,293 - Saved energy calculation for test run 2046
+2026-04-22 07:40:21,293 - Saved energy calculation for test run 2046
+2026-04-22 07:40:21,293 - Saved AI detection for test run 2046
+2026-04-22 07:40:21,294 - Updated test run 2046
+2026-04-22 07:40:21,386 - Closed edge browser
+2026-04-22 07:40:21,387 - System monitoring started
+2026-04-22 07:40:21,387 - Launching Microsoft Edge
+2026-04-22 07:40:21,877 - Successfully launched Microsoft Edge
+2026-04-22 07:40:21,877 - Navigating to https://duckduckgo.com
+2026-04-22 07:40:28,733 - Search completed: 'What are the cognitive benefits of bilingualism in children?' on DuckDuckGo
+2026-04-22 07:40:30,744 - Detecting AI features for duckduckgo
+2026-04-22 07:41:13,828 - System monitoring stopped. Collected 52 data points
+2026-04-22 07:41:13,831 - Created test run 2047
+2026-04-22 07:41:13,832 - Saved system metrics for test run 2047
+2026-04-22 07:41:13,832 - Saved energy calculation for test run 2047
+2026-04-22 07:41:13,833 - Saved energy calculation for test run 2047
+2026-04-22 07:41:13,833 - Saved AI detection for test run 2047
+2026-04-22 07:41:13,834 - Updated test run 2047
+2026-04-22 07:41:13,928 - Closed edge browser
+2026-04-22 07:41:13,929 - System monitoring started
+2026-04-22 07:41:13,929 - Launching Microsoft Edge
+2026-04-22 07:41:14,484 - Successfully launched Microsoft Edge
+2026-04-22 07:41:14,485 - Navigating to https://duckduckgo.com
+2026-04-22 07:41:20,144 - Search completed: 'How does cryptocurrency mining impact energy consumption?' on DuckDuckGo
+2026-04-22 07:41:22,146 - Detecting AI features for duckduckgo
+2026-04-22 07:42:04,333 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:42:04,335 - Created test run 2048
+2026-04-22 07:42:04,335 - Saved system metrics for test run 2048
+2026-04-22 07:42:04,336 - Saved energy calculation for test run 2048
+2026-04-22 07:42:04,336 - Saved energy calculation for test run 2048
+2026-04-22 07:42:04,336 - Saved AI detection for test run 2048
+2026-04-22 07:42:04,337 - Updated test run 2048
+2026-04-22 07:42:04,431 - Closed edge browser
+2026-04-22 07:42:04,433 - System monitoring started
+2026-04-22 07:42:04,433 - Launching Microsoft Edge
+2026-04-22 07:42:04,949 - Successfully launched Microsoft Edge
+2026-04-22 07:42:04,949 - Navigating to https://duckduckgo.com
+2026-04-22 07:42:10,714 - Search completed: 'What are the long-term effects of screen time on child development?' on DuckDuckGo
+2026-04-22 07:42:12,723 - Detecting AI features for duckduckgo
+2026-04-22 07:42:54,825 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:42:54,827 - Created test run 2049
+2026-04-22 07:42:54,828 - Saved system metrics for test run 2049
+2026-04-22 07:42:54,828 - Saved energy calculation for test run 2049
+2026-04-22 07:42:54,829 - Saved energy calculation for test run 2049
+2026-04-22 07:42:54,829 - Saved AI detection for test run 2049
+2026-04-22 07:42:54,830 - Updated test run 2049
+2026-04-22 07:42:54,919 - Closed edge browser
+2026-04-22 07:42:54,920 - System monitoring started
+2026-04-22 07:42:54,920 - Launching Microsoft Edge
+2026-04-22 07:42:55,387 - Successfully launched Microsoft Edge
+2026-04-22 07:42:55,387 - Navigating to https://duckduckgo.com
+2026-04-22 07:43:02,843 - Search completed: 'How does ocean acidification affect marine food chains?' on DuckDuckGo
+2026-04-22 07:43:04,850 - Detecting AI features for duckduckgo
+2026-04-22 07:43:47,347 - System monitoring stopped. Collected 52 data points
+2026-04-22 07:43:47,349 - Created test run 2050
+2026-04-22 07:43:47,350 - Saved system metrics for test run 2050
+2026-04-22 07:43:47,351 - Saved energy calculation for test run 2050
+2026-04-22 07:43:47,351 - Saved energy calculation for test run 2050
+2026-04-22 07:43:47,352 - Saved AI detection for test run 2050
+2026-04-22 07:43:47,352 - Updated test run 2050
+2026-04-22 07:43:47,445 - Closed edge browser
+2026-04-22 07:43:47,447 - System monitoring started
+2026-04-22 07:43:47,447 - Launching Microsoft Edge
+2026-04-22 07:43:47,993 - Successfully launched Microsoft Edge
+2026-04-22 07:43:47,993 - Navigating to https://duckduckgo.com
+2026-04-22 07:43:53,686 - Search completed: 'What are the societal impacts of autonomous vehicles?' on DuckDuckGo
+2026-04-22 07:43:55,690 - Detecting AI features for duckduckgo
+2026-04-22 07:44:37,846 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:44:37,848 - Created test run 2051
+2026-04-22 07:44:37,849 - Saved system metrics for test run 2051
+2026-04-22 07:44:37,849 - Saved energy calculation for test run 2051
+2026-04-22 07:44:37,850 - Saved energy calculation for test run 2051
+2026-04-22 07:44:37,850 - Saved AI detection for test run 2051
+2026-04-22 07:44:37,851 - Updated test run 2051
+2026-04-22 07:44:37,933 - Closed edge browser
+2026-04-22 07:44:37,934 - System monitoring started
+2026-04-22 07:44:37,934 - Launching Microsoft Edge
+2026-04-22 07:44:38,470 - Successfully launched Microsoft Edge
+2026-04-22 07:44:38,470 - Navigating to https://duckduckgo.com
+2026-04-22 07:44:44,157 - Search completed: 'How does air pollution affect respiratory health in urban areas?' on DuckDuckGo
+2026-04-22 07:44:46,163 - Detecting AI features for duckduckgo
+2026-04-22 07:45:28,344 - System monitoring stopped. Collected 50 data points
+2026-04-22 07:45:28,345 - Created test run 2052
+2026-04-22 07:45:28,346 - Saved system metrics for test run 2052
+2026-04-22 07:45:28,347 - Saved energy calculation for test run 2052
+2026-04-22 07:45:28,347 - Saved energy calculation for test run 2052
+2026-04-22 07:45:28,348 - Saved AI detection for test run 2052
+2026-04-22 07:45:28,348 - Updated test run 2052
+2026-04-22 07:45:28,434 - Closed edge browser
+2026-04-22 07:45:28,435 - System monitoring started
+2026-04-22 07:45:28,435 - Launching Microsoft Edge
+2026-04-22 07:45:28,912 - Successfully launched Microsoft Edge
+2026-04-22 07:45:28,913 - Navigating to https://duckduckgo.com
+2026-04-22 07:45:34,643 - Search completed: 'What are the economic benefits of investing in space exploration?' on DuckDuckGo
+2026-04-22 07:45:36,652 - Detecting AI features for duckduckgo
+2026-04-22 07:46:19,783 - System monitoring stopped. Collected 51 data points
+2026-04-22 07:46:19,785 - Created test run 2053
+2026-04-22 07:46:19,785 - Saved system metrics for test run 2053
+2026-04-22 07:46:19,786 - Saved energy calculation for test run 2053
+2026-04-22 07:46:19,787 - Saved energy calculation for test run 2053
+2026-04-22 07:46:19,788 - Saved AI detection for test run 2053
+2026-04-22 07:46:19,789 - Updated test run 2053
+2026-04-22 07:46:19,875 - Closed edge browser
+2026-04-22 07:46:19,876 - System monitoring started
+2026-04-22 07:46:19,876 - Launching Microsoft Edge
+2026-04-22 07:46:20,380 - Successfully launched Microsoft Edge
+2026-04-22 07:46:20,380 - Navigating to https://duckduckgo.com
+2026-04-22 07:46:26,053 - Search completed: 'weather today' on DuckDuckGo
+2026-04-22 07:46:28,949 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:46:28,951 - Created test run 2054
+2026-04-22 07:46:28,952 - Saved system metrics for test run 2054
+2026-04-22 07:46:28,952 - Saved energy calculation for test run 2054
+2026-04-22 07:46:28,953 - Saved energy calculation for test run 2054
+2026-04-22 07:46:28,953 - Updated test run 2054
+2026-04-22 07:46:29,048 - Closed edge browser
+2026-04-22 07:46:29,049 - System monitoring started
+2026-04-22 07:46:29,049 - Launching Microsoft Edge
+2026-04-22 07:46:29,510 - Successfully launched Microsoft Edge
+2026-04-22 07:46:29,510 - Navigating to https://duckduckgo.com
+2026-04-22 07:46:35,159 - Search completed: 'news headlines' on DuckDuckGo
+2026-04-22 07:46:38,121 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:46:38,123 - Created test run 2055
+2026-04-22 07:46:38,124 - Saved system metrics for test run 2055
+2026-04-22 07:46:38,125 - Saved energy calculation for test run 2055
+2026-04-22 07:46:38,125 - Saved energy calculation for test run 2055
+2026-04-22 07:46:38,126 - Updated test run 2055
+2026-04-22 07:46:38,218 - Closed edge browser
+2026-04-22 07:46:38,220 - System monitoring started
+2026-04-22 07:46:38,220 - Launching Microsoft Edge
+2026-04-22 07:46:38,752 - Successfully launched Microsoft Edge
+2026-04-22 07:46:38,752 - Navigating to https://duckduckgo.com
+2026-04-22 07:46:44,510 - Search completed: 'stock market today' on DuckDuckGo
+2026-04-22 07:46:47,283 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:46:47,285 - Created test run 2056
+2026-04-22 07:46:47,286 - Saved system metrics for test run 2056
+2026-04-22 07:46:47,287 - Saved energy calculation for test run 2056
+2026-04-22 07:46:47,287 - Saved energy calculation for test run 2056
+2026-04-22 07:46:47,288 - Updated test run 2056
+2026-04-22 07:46:47,381 - Closed edge browser
+2026-04-22 07:46:47,384 - System monitoring started
+2026-04-22 07:46:47,384 - Launching Microsoft Edge
+2026-04-22 07:46:47,868 - Successfully launched Microsoft Edge
+2026-04-22 07:46:47,869 - Navigating to https://duckduckgo.com
+2026-04-22 07:46:53,507 - Search completed: 'sports scores' on DuckDuckGo
+2026-04-22 07:46:56,452 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:46:56,454 - Created test run 2057
+2026-04-22 07:46:56,455 - Saved system metrics for test run 2057
+2026-04-22 07:46:56,455 - Saved energy calculation for test run 2057
+2026-04-22 07:46:56,455 - Saved energy calculation for test run 2057
+2026-04-22 07:46:56,456 - Updated test run 2057
+2026-04-22 07:46:56,561 - Closed edge browser
+2026-04-22 07:46:56,565 - System monitoring started
+2026-04-22 07:46:56,565 - Launching Microsoft Edge
+2026-04-22 07:46:57,083 - Successfully launched Microsoft Edge
+2026-04-22 07:46:57,083 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:02,776 - Search completed: 'movie times near me' on DuckDuckGo
+2026-04-22 07:47:05,643 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:47:05,644 - Created test run 2058
+2026-04-22 07:47:05,645 - Saved system metrics for test run 2058
+2026-04-22 07:47:05,645 - Saved energy calculation for test run 2058
+2026-04-22 07:47:05,646 - Saved energy calculation for test run 2058
+2026-04-22 07:47:05,647 - Updated test run 2058
+2026-04-22 07:47:05,732 - Closed edge browser
+2026-04-22 07:47:05,735 - System monitoring started
+2026-04-22 07:47:05,735 - Launching Microsoft Edge
+2026-04-22 07:47:06,247 - Successfully launched Microsoft Edge
+2026-04-22 07:47:06,247 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:11,853 - Search completed: 'pizza delivery' on DuckDuckGo
+2026-04-22 07:47:14,812 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:47:14,814 - Created test run 2059
+2026-04-22 07:47:14,814 - Saved system metrics for test run 2059
+2026-04-22 07:47:14,815 - Saved energy calculation for test run 2059
+2026-04-22 07:47:14,815 - Saved energy calculation for test run 2059
+2026-04-22 07:47:14,815 - Updated test run 2059
+2026-04-22 07:47:14,905 - Closed edge browser
+2026-04-22 07:47:14,907 - System monitoring started
+2026-04-22 07:47:14,907 - Launching Microsoft Edge
+2026-04-22 07:47:15,387 - Successfully launched Microsoft Edge
+2026-04-22 07:47:15,387 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:21,064 - Search completed: 'gas prices' on DuckDuckGo
+2026-04-22 07:47:23,979 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:47:23,982 - Created test run 2060
+2026-04-22 07:47:23,983 - Saved system metrics for test run 2060
+2026-04-22 07:47:23,983 - Saved energy calculation for test run 2060
+2026-04-22 07:47:23,984 - Saved energy calculation for test run 2060
+2026-04-22 07:47:23,984 - Updated test run 2060
+2026-04-22 07:47:24,085 - Closed edge browser
+2026-04-22 07:47:24,087 - System monitoring started
+2026-04-22 07:47:24,087 - Launching Microsoft Edge
+2026-04-22 07:47:24,633 - Successfully launched Microsoft Edge
+2026-04-22 07:47:24,633 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:31,322 - Search completed: 'time in New York' on DuckDuckGo
+2026-04-22 07:47:34,178 - System monitoring stopped. Collected 10 data points
+2026-04-22 07:47:34,180 - Created test run 2061
+2026-04-22 07:47:34,181 - Saved system metrics for test run 2061
+2026-04-22 07:47:34,181 - Saved energy calculation for test run 2061
+2026-04-22 07:47:34,182 - Saved energy calculation for test run 2061
+2026-04-22 07:47:34,182 - Updated test run 2061
+2026-04-22 07:47:34,297 - Closed edge browser
+2026-04-22 07:47:34,300 - System monitoring started
+2026-04-22 07:47:34,300 - Launching Microsoft Edge
+2026-04-22 07:47:34,768 - Successfully launched Microsoft Edge
+2026-04-22 07:47:34,768 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:40,438 - Search completed: 'currency converter' on DuckDuckGo
+2026-04-22 07:47:43,367 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:47:43,371 - Created test run 2062
+2026-04-22 07:47:43,372 - Saved system metrics for test run 2062
+2026-04-22 07:47:43,372 - Saved energy calculation for test run 2062
+2026-04-22 07:47:43,373 - Saved energy calculation for test run 2062
+2026-04-22 07:47:43,373 - Updated test run 2062
+2026-04-22 07:47:43,475 - Closed edge browser
+2026-04-22 07:47:43,477 - System monitoring started
+2026-04-22 07:47:43,477 - Launching Microsoft Edge
+2026-04-22 07:47:43,983 - Successfully launched Microsoft Edge
+2026-04-22 07:47:43,983 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:49,633 - Search completed: 'flight status' on DuckDuckGo
+2026-04-22 07:47:52,538 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:47:52,540 - Created test run 2063
+2026-04-22 07:47:52,540 - Saved system metrics for test run 2063
+2026-04-22 07:47:52,541 - Saved energy calculation for test run 2063
+2026-04-22 07:47:52,541 - Saved energy calculation for test run 2063
+2026-04-22 07:47:52,541 - Updated test run 2063
+2026-04-22 07:47:52,632 - Closed edge browser
+2026-04-22 07:47:52,633 - System monitoring started
+2026-04-22 07:47:52,633 - Launching Microsoft Edge
+2026-04-22 07:47:53,091 - Successfully launched Microsoft Edge
+2026-04-22 07:47:53,092 - Navigating to https://duckduckgo.com
+2026-04-22 07:47:58,777 - Search completed: 'restaurant reservations' on DuckDuckGo
+2026-04-22 07:48:01,696 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:01,698 - Created test run 2064
+2026-04-22 07:48:01,698 - Saved system metrics for test run 2064
+2026-04-22 07:48:01,699 - Saved energy calculation for test run 2064
+2026-04-22 07:48:01,699 - Saved energy calculation for test run 2064
+2026-04-22 07:48:01,699 - Updated test run 2064
+2026-04-22 07:48:01,793 - Closed edge browser
+2026-04-22 07:48:01,794 - System monitoring started
+2026-04-22 07:48:01,795 - Launching Microsoft Edge
+2026-04-22 07:48:02,269 - Successfully launched Microsoft Edge
+2026-04-22 07:48:02,269 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:07,940 - Search completed: 'hotel booking' on DuckDuckGo
+2026-04-22 07:48:10,862 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:10,864 - Created test run 2065
+2026-04-22 07:48:10,865 - Saved system metrics for test run 2065
+2026-04-22 07:48:10,865 - Saved energy calculation for test run 2065
+2026-04-22 07:48:10,865 - Saved energy calculation for test run 2065
+2026-04-22 07:48:10,866 - Updated test run 2065
+2026-04-22 07:48:10,952 - Closed edge browser
+2026-04-22 07:48:10,955 - System monitoring started
+2026-04-22 07:48:10,955 - Launching Microsoft Edge
+2026-04-22 07:48:11,449 - Successfully launched Microsoft Edge
+2026-04-22 07:48:11,449 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:17,124 - Search completed: 'traffic update' on DuckDuckGo
+2026-04-22 07:48:20,046 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:20,049 - Created test run 2066
+2026-04-22 07:48:20,050 - Saved system metrics for test run 2066
+2026-04-22 07:48:20,050 - Saved energy calculation for test run 2066
+2026-04-22 07:48:20,051 - Saved energy calculation for test run 2066
+2026-04-22 07:48:20,052 - Updated test run 2066
+2026-04-22 07:48:20,143 - Closed edge browser
+2026-04-22 07:48:20,147 - System monitoring started
+2026-04-22 07:48:20,147 - Launching Microsoft Edge
+2026-04-22 07:48:20,716 - Successfully launched Microsoft Edge
+2026-04-22 07:48:20,716 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:26,363 - Search completed: 'lottery numbers' on DuckDuckGo
+2026-04-22 07:48:29,213 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:29,215 - Created test run 2067
+2026-04-22 07:48:29,215 - Saved system metrics for test run 2067
+2026-04-22 07:48:29,216 - Saved energy calculation for test run 2067
+2026-04-22 07:48:29,216 - Saved energy calculation for test run 2067
+2026-04-22 07:48:29,217 - Updated test run 2067
+2026-04-22 07:48:29,315 - Closed edge browser
+2026-04-22 07:48:29,317 - System monitoring started
+2026-04-22 07:48:29,317 - Launching Microsoft Edge
+2026-04-22 07:48:29,825 - Successfully launched Microsoft Edge
+2026-04-22 07:48:29,826 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:35,462 - Search completed: 'sunrise time' on DuckDuckGo
+2026-04-22 07:48:38,398 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:38,401 - Created test run 2068
+2026-04-22 07:48:38,402 - Saved system metrics for test run 2068
+2026-04-22 07:48:38,403 - Saved energy calculation for test run 2068
+2026-04-22 07:48:38,403 - Saved energy calculation for test run 2068
+2026-04-22 07:48:38,404 - Updated test run 2068
+2026-04-22 07:48:38,498 - Closed edge browser
+2026-04-22 07:48:38,501 - System monitoring started
+2026-04-22 07:48:38,501 - Launching Microsoft Edge
+2026-04-22 07:48:39,020 - Successfully launched Microsoft Edge
+2026-04-22 07:48:39,020 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:44,716 - Search completed: 'tide schedule' on DuckDuckGo
+2026-04-22 07:48:47,577 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:47,579 - Created test run 2069
+2026-04-22 07:48:47,580 - Saved system metrics for test run 2069
+2026-04-22 07:48:47,581 - Saved energy calculation for test run 2069
+2026-04-22 07:48:47,581 - Saved energy calculation for test run 2069
+2026-04-22 07:48:47,582 - Updated test run 2069
+2026-04-22 07:48:47,670 - Closed edge browser
+2026-04-22 07:48:47,671 - System monitoring started
+2026-04-22 07:48:47,671 - Launching Microsoft Edge
+2026-04-22 07:48:48,166 - Successfully launched Microsoft Edge
+2026-04-22 07:48:48,166 - Navigating to https://duckduckgo.com
+2026-04-22 07:48:53,736 - Search completed: 'pollen count' on DuckDuckGo
+2026-04-22 07:48:56,737 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:48:56,740 - Created test run 2070
+2026-04-22 07:48:56,740 - Saved system metrics for test run 2070
+2026-04-22 07:48:56,741 - Saved energy calculation for test run 2070
+2026-04-22 07:48:56,741 - Saved energy calculation for test run 2070
+2026-04-22 07:48:56,742 - Updated test run 2070
+2026-04-22 07:48:56,832 - Closed edge browser
+2026-04-22 07:48:56,833 - System monitoring started
+2026-04-22 07:48:56,833 - Launching Microsoft Edge
+2026-04-22 07:48:57,304 - Successfully launched Microsoft Edge
+2026-04-22 07:48:57,304 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:03,034 - Search completed: 'earthquake today' on DuckDuckGo
+2026-04-22 07:49:05,894 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:05,896 - Created test run 2071
+2026-04-22 07:49:05,897 - Saved system metrics for test run 2071
+2026-04-22 07:49:05,897 - Saved energy calculation for test run 2071
+2026-04-22 07:49:05,898 - Saved energy calculation for test run 2071
+2026-04-22 07:49:05,898 - Updated test run 2071
+2026-04-22 07:49:06,002 - Closed edge browser
+2026-04-22 07:49:06,008 - System monitoring started
+2026-04-22 07:49:06,008 - Launching Microsoft Edge
+2026-04-22 07:49:06,535 - Successfully launched Microsoft Edge
+2026-04-22 07:49:06,535 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:12,231 - Search completed: 'power outage map' on DuckDuckGo
+2026-04-22 07:49:15,087 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:15,089 - Created test run 2072
+2026-04-22 07:49:15,090 - Saved system metrics for test run 2072
+2026-04-22 07:49:15,090 - Saved energy calculation for test run 2072
+2026-04-22 07:49:15,091 - Saved energy calculation for test run 2072
+2026-04-22 07:49:15,091 - Updated test run 2072
+2026-04-22 07:49:15,177 - Closed edge browser
+2026-04-22 07:49:15,179 - System monitoring started
+2026-04-22 07:49:15,179 - Launching Microsoft Edge
+2026-04-22 07:49:15,649 - Successfully launched Microsoft Edge
+2026-04-22 07:49:15,649 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:21,293 - Search completed: 'school closings' on DuckDuckGo
+2026-04-22 07:49:24,255 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:24,257 - Created test run 2073
+2026-04-22 07:49:24,257 - Saved system metrics for test run 2073
+2026-04-22 07:49:24,258 - Saved energy calculation for test run 2073
+2026-04-22 07:49:24,258 - Saved energy calculation for test run 2073
+2026-04-22 07:49:24,258 - Updated test run 2073
+2026-04-22 07:49:24,345 - Closed edge browser
+2026-04-22 07:49:24,347 - System monitoring started
+2026-04-22 07:49:24,347 - Launching Microsoft Edge
+2026-04-22 07:49:24,802 - Successfully launched Microsoft Edge
+2026-04-22 07:49:24,802 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:30,542 - Search completed: 'library hours' on DuckDuckGo
+2026-04-22 07:49:33,422 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:33,424 - Created test run 2074
+2026-04-22 07:49:33,425 - Saved system metrics for test run 2074
+2026-04-22 07:49:33,426 - Saved energy calculation for test run 2074
+2026-04-22 07:49:33,426 - Saved energy calculation for test run 2074
+2026-04-22 07:49:33,427 - Updated test run 2074
+2026-04-22 07:49:33,521 - Closed edge browser
+2026-04-22 07:49:33,522 - System monitoring started
+2026-04-22 07:49:33,522 - Launching Microsoft Edge
+2026-04-22 07:49:33,985 - Successfully launched Microsoft Edge
+2026-04-22 07:49:33,985 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:39,673 - Search completed: 'post office hours' on DuckDuckGo
+2026-04-22 07:49:42,585 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:42,587 - Created test run 2075
+2026-04-22 07:49:42,588 - Saved system metrics for test run 2075
+2026-04-22 07:49:42,588 - Saved energy calculation for test run 2075
+2026-04-22 07:49:42,588 - Saved energy calculation for test run 2075
+2026-04-22 07:49:42,589 - Updated test run 2075
+2026-04-22 07:49:42,681 - Closed edge browser
+2026-04-22 07:49:42,683 - System monitoring started
+2026-04-22 07:49:42,683 - Launching Microsoft Edge
+2026-04-22 07:49:43,191 - Successfully launched Microsoft Edge
+2026-04-22 07:49:43,191 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:48,832 - Search completed: 'pharmacy near me' on DuckDuckGo
+2026-04-22 07:49:51,764 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:49:51,767 - Created test run 2076
+2026-04-22 07:49:51,767 - Saved system metrics for test run 2076
+2026-04-22 07:49:51,768 - Saved energy calculation for test run 2076
+2026-04-22 07:49:51,769 - Saved energy calculation for test run 2076
+2026-04-22 07:49:51,769 - Updated test run 2076
+2026-04-22 07:49:51,860 - Closed edge browser
+2026-04-22 07:49:51,862 - System monitoring started
+2026-04-22 07:49:51,862 - Launching Microsoft Edge
+2026-04-22 07:49:52,382 - Successfully launched Microsoft Edge
+2026-04-22 07:49:52,382 - Navigating to https://duckduckgo.com
+2026-04-22 07:49:57,985 - Search completed: 'ATM locations' on DuckDuckGo
+2026-04-22 07:50:00,942 - System monitoring stopped. Collected 9 data points
+2026-04-22 07:50:00,945 - Created test run 2077
+2026-04-22 07:50:00,946 - Saved system metrics for test run 2077
+2026-04-22 07:50:00,946 - Saved energy calculation for test run 2077
+2026-04-22 07:50:00,947 - Saved energy calculation for test run 2077
+2026-04-22 07:50:00,947 - Updated test run 2077
+2026-04-22 07:50:01,050 - Closed edge browser
+2026-04-22 07:50:01,052 - System monitoring started
+2026-04-22 07:50:01,052 - Launching Microsoft Edge
+2026-04-22 07:50:01,602 - Successfully launched Microsoft Edge
+2026-04-22 07:50:01,602 - Navigating to https://duckduckgo.com
+2026-04-22 07:50:08,186 - Search completed: 'bus schedule' on DuckDuckGo
+2026-04-22 07:50:11,131 - System monitoring stopped. Collected 10 data points
+2026-04-22 07:50:11,133 - Created test run 2078
+2026-04-22 07:50:11,134 - Saved system metrics for test run 2078
+2026-04-22 07:50:11,134 - Saved energy calculation for test run 2078
+2026-04-22 07:50:11,135 - Saved energy calculation for test run 2078
+2026-04-22 07:50:11,136 - Updated test run 2078
+2026-04-22 07:50:11,220 - Closed edge browser
+2026-04-22 07:50:11,222 - System monitoring started
+2026-04-22 07:50:11,222 - Launching Microsoft Edge
+2026-04-22 07:50:11,693 - Successfully launched Microsoft Edge
+2026-04-22 07:50:11,693 - Navigating to https://search.yahoo.com
+2026-04-22 07:50:25,173 - Search completed: 'What are the environmental impacts of climate change on ocean ecosystems?' on Yahoo
+2026-04-22 07:50:27,176 - Detecting AI features for yahoo
+2026-04-22 07:50:59,607 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:50:59,609 - Created test run 2079
+2026-04-22 07:50:59,610 - Saved system metrics for test run 2079
+2026-04-22 07:50:59,610 - Saved energy calculation for test run 2079
+2026-04-22 07:50:59,611 - Saved energy calculation for test run 2079
+2026-04-22 07:50:59,611 - Saved AI detection for test run 2079
+2026-04-22 07:50:59,611 - Updated test run 2079
+2026-04-22 07:50:59,700 - Closed edge browser
+2026-04-22 07:50:59,703 - System monitoring started
+2026-04-22 07:50:59,703 - Launching Microsoft Edge
+2026-04-22 07:51:00,199 - Successfully launched Microsoft Edge
+2026-04-22 07:51:00,199 - Navigating to https://search.yahoo.com
+2026-04-22 07:51:14,197 - Search completed: 'How does artificial intelligence affect job markets and employment trends?' on Yahoo
+2026-04-22 07:51:16,204 - Detecting AI features for yahoo
+2026-04-22 07:51:49,098 - System monitoring stopped. Collected 49 data points
+2026-04-22 07:51:49,100 - Created test run 2080
+2026-04-22 07:51:49,101 - Saved system metrics for test run 2080
+2026-04-22 07:51:49,101 - Saved energy calculation for test run 2080
+2026-04-22 07:51:49,102 - Saved energy calculation for test run 2080
+2026-04-22 07:51:49,102 - Saved AI detection for test run 2080
+2026-04-22 07:51:49,103 - Updated test run 2080
+2026-04-22 07:51:49,194 - Closed edge browser
+2026-04-22 07:51:49,195 - System monitoring started
+2026-04-22 07:51:49,195 - Launching Microsoft Edge
+2026-04-22 07:51:49,710 - Successfully launched Microsoft Edge
+2026-04-22 07:51:49,710 - Navigating to https://search.yahoo.com
+2026-04-22 07:52:03,124 - Search completed: 'What are the health benefits of renewable energy compared to fossil fuels?' on Yahoo
+2026-04-22 07:52:05,134 - Detecting AI features for yahoo
+2026-04-22 07:52:37,543 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:52:37,546 - Created test run 2081
+2026-04-22 07:52:37,547 - Saved system metrics for test run 2081
+2026-04-22 07:52:37,547 - Saved energy calculation for test run 2081
+2026-04-22 07:52:37,548 - Saved energy calculation for test run 2081
+2026-04-22 07:52:37,548 - Saved AI detection for test run 2081
+2026-04-22 07:52:37,549 - Updated test run 2081
+2026-04-22 07:52:37,644 - Closed edge browser
+2026-04-22 07:52:37,645 - System monitoring started
+2026-04-22 07:52:37,645 - Launching Microsoft Edge
+2026-04-22 07:52:38,134 - Successfully launched Microsoft Edge
+2026-04-22 07:52:38,135 - Navigating to https://search.yahoo.com
+2026-04-22 07:52:51,674 - Search completed: 'Explain quantum computing applications in healthcare and medical research' on Yahoo
+2026-04-22 07:52:53,676 - Detecting AI features for yahoo
+2026-04-22 07:53:26,075 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:53:26,078 - Created test run 2082
+2026-04-22 07:53:26,079 - Saved system metrics for test run 2082
+2026-04-22 07:53:26,080 - Saved energy calculation for test run 2082
+2026-04-22 07:53:26,080 - Saved energy calculation for test run 2082
+2026-04-22 07:53:26,081 - Saved AI detection for test run 2082
+2026-04-22 07:53:26,081 - Updated test run 2082
+2026-04-22 07:53:26,171 - Closed edge browser
+2026-04-22 07:53:26,174 - System monitoring started
+2026-04-22 07:53:26,174 - Launching Microsoft Edge
+2026-04-22 07:53:26,693 - Successfully launched Microsoft Edge
+2026-04-22 07:53:26,693 - Navigating to https://search.yahoo.com
+2026-04-22 07:53:40,215 - Search completed: 'What are sustainable transportation solutions for urban cities?' on Yahoo
+2026-04-22 07:53:42,223 - Detecting AI features for yahoo
+2026-04-22 07:54:14,549 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:54:14,551 - Created test run 2083
+2026-04-22 07:54:14,551 - Saved system metrics for test run 2083
+2026-04-22 07:54:14,552 - Saved energy calculation for test run 2083
+2026-04-22 07:54:14,552 - Saved energy calculation for test run 2083
+2026-04-22 07:54:14,552 - Saved AI detection for test run 2083
+2026-04-22 07:54:14,553 - Updated test run 2083
+2026-04-22 07:54:14,640 - Closed edge browser
+2026-04-22 07:54:14,642 - System monitoring started
+2026-04-22 07:54:14,642 - Launching Microsoft Edge
+2026-04-22 07:54:15,174 - Successfully launched Microsoft Edge
+2026-04-22 07:54:15,174 - Navigating to https://search.yahoo.com
+2026-04-22 07:54:28,684 - Search completed: 'How does blockchain technology impact financial security and privacy?' on Yahoo
+2026-04-22 07:54:30,689 - Detecting AI features for yahoo
+2026-04-22 07:55:03,002 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:55:03,004 - Created test run 2084
+2026-04-22 07:55:03,005 - Saved system metrics for test run 2084
+2026-04-22 07:55:03,005 - Saved energy calculation for test run 2084
+2026-04-22 07:55:03,005 - Saved energy calculation for test run 2084
+2026-04-22 07:55:03,006 - Saved AI detection for test run 2084
+2026-04-22 07:55:03,006 - Updated test run 2084
+2026-04-22 07:55:03,091 - Closed edge browser
+2026-04-22 07:55:03,096 - System monitoring started
+2026-04-22 07:55:03,096 - Launching Microsoft Edge
+2026-04-22 07:55:03,592 - Successfully launched Microsoft Edge
+2026-04-22 07:55:03,592 - Navigating to https://search.yahoo.com
+2026-04-22 07:55:17,037 - Search completed: 'What are the ethical implications of gene editing in humans?' on Yahoo
+2026-04-22 07:55:19,037 - Detecting AI features for yahoo
+2026-04-22 07:55:51,476 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:55:51,478 - Created test run 2085
+2026-04-22 07:55:51,479 - Saved system metrics for test run 2085
+2026-04-22 07:55:51,479 - Saved energy calculation for test run 2085
+2026-04-22 07:55:51,480 - Saved energy calculation for test run 2085
+2026-04-22 07:55:51,480 - Saved AI detection for test run 2085
+2026-04-22 07:55:51,480 - Updated test run 2085
+2026-04-22 07:55:51,567 - Closed edge browser
+2026-04-22 07:55:51,568 - System monitoring started
+2026-04-22 07:55:51,568 - Launching Microsoft Edge
+2026-04-22 07:55:52,017 - Successfully launched Microsoft Edge
+2026-04-22 07:55:52,017 - Navigating to https://search.yahoo.com
+2026-04-22 07:56:05,528 - Search completed: 'How does social media influence mental health in teenagers?' on Yahoo
+2026-04-22 07:56:07,535 - Detecting AI features for yahoo
+2026-04-22 07:56:39,944 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:56:39,946 - Created test run 2086
+2026-04-22 07:56:39,946 - Saved system metrics for test run 2086
+2026-04-22 07:56:39,947 - Saved energy calculation for test run 2086
+2026-04-22 07:56:39,947 - Saved energy calculation for test run 2086
+2026-04-22 07:56:39,947 - Saved AI detection for test run 2086
+2026-04-22 07:56:39,948 - Updated test run 2086
+2026-04-22 07:56:40,028 - Closed edge browser
+2026-04-22 07:56:40,031 - System monitoring started
+2026-04-22 07:56:40,031 - Launching Microsoft Edge
+2026-04-22 07:56:40,523 - Successfully launched Microsoft Edge
+2026-04-22 07:56:40,523 - Navigating to https://search.yahoo.com
+2026-04-22 07:56:53,999 - Search completed: 'What are the economic effects of universal basic income?' on Yahoo
+2026-04-22 07:56:56,004 - Detecting AI features for yahoo
+2026-04-22 07:57:28,384 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:57:28,387 - Created test run 2087
+2026-04-22 07:57:28,387 - Saved system metrics for test run 2087
+2026-04-22 07:57:28,388 - Saved energy calculation for test run 2087
+2026-04-22 07:57:28,388 - Saved energy calculation for test run 2087
+2026-04-22 07:57:28,389 - Saved AI detection for test run 2087
+2026-04-22 07:57:28,389 - Updated test run 2087
+2026-04-22 07:57:28,476 - Closed edge browser
+2026-04-22 07:57:28,477 - System monitoring started
+2026-04-22 07:57:28,478 - Launching Microsoft Edge
+2026-04-22 07:57:28,908 - Successfully launched Microsoft Edge
+2026-04-22 07:57:28,908 - Navigating to https://search.yahoo.com
+2026-04-22 07:57:42,345 - Search completed: 'How does deforestation contribute to global biodiversity loss?' on Yahoo
+2026-04-22 07:57:44,355 - Detecting AI features for yahoo
+2026-04-22 07:58:16,878 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:58:16,880 - Created test run 2088
+2026-04-22 07:58:16,880 - Saved system metrics for test run 2088
+2026-04-22 07:58:16,881 - Saved energy calculation for test run 2088
+2026-04-22 07:58:16,881 - Saved energy calculation for test run 2088
+2026-04-22 07:58:16,882 - Saved AI detection for test run 2088
+2026-04-22 07:58:16,882 - Updated test run 2088
+2026-04-22 07:58:16,969 - Closed edge browser
+2026-04-22 07:58:16,970 - System monitoring started
+2026-04-22 07:58:16,970 - Launching Microsoft Edge
+2026-04-22 07:58:17,415 - Successfully launched Microsoft Edge
+2026-04-22 07:58:17,415 - Navigating to https://search.yahoo.com
+2026-04-22 07:58:30,827 - Search completed: 'What are the benefits and risks of nuclear energy?' on Yahoo
+2026-04-22 07:58:32,828 - Detecting AI features for yahoo
+2026-04-22 07:59:05,363 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:59:05,365 - Created test run 2089
+2026-04-22 07:59:05,366 - Saved system metrics for test run 2089
+2026-04-22 07:59:05,366 - Saved energy calculation for test run 2089
+2026-04-22 07:59:05,366 - Saved energy calculation for test run 2089
+2026-04-22 07:59:05,367 - Saved AI detection for test run 2089
+2026-04-22 07:59:05,367 - Updated test run 2089
+2026-04-22 07:59:05,455 - Closed edge browser
+2026-04-22 07:59:05,457 - System monitoring started
+2026-04-22 07:59:05,457 - Launching Microsoft Edge
+2026-04-22 07:59:05,941 - Successfully launched Microsoft Edge
+2026-04-22 07:59:05,941 - Navigating to https://search.yahoo.com
+2026-04-22 07:59:19,387 - Search completed: 'How does remote work affect productivity and work-life balance?' on Yahoo
+2026-04-22 07:59:21,394 - Detecting AI features for yahoo
+2026-04-22 07:59:53,850 - System monitoring stopped. Collected 48 data points
+2026-04-22 07:59:53,852 - Created test run 2090
+2026-04-22 07:59:53,852 - Saved system metrics for test run 2090
+2026-04-22 07:59:53,853 - Saved energy calculation for test run 2090
+2026-04-22 07:59:53,853 - Saved energy calculation for test run 2090
+2026-04-22 07:59:53,853 - Saved AI detection for test run 2090
+2026-04-22 07:59:53,854 - Updated test run 2090
+2026-04-22 07:59:53,939 - Closed edge browser
+2026-04-22 07:59:53,942 - System monitoring started
+2026-04-22 07:59:53,942 - Launching Microsoft Edge
+2026-04-22 07:59:54,427 - Successfully launched Microsoft Edge
+2026-04-22 07:59:54,428 - Navigating to https://search.yahoo.com
+2026-04-22 08:00:07,906 - Search completed: 'What are the psychological effects of virtual reality on human behavior?' on Yahoo
+2026-04-22 08:00:09,910 - Detecting AI features for yahoo
+2026-04-22 08:00:42,309 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:00:42,311 - Created test run 2091
+2026-04-22 08:00:42,312 - Saved system metrics for test run 2091
+2026-04-22 08:00:42,312 - Saved energy calculation for test run 2091
+2026-04-22 08:00:42,313 - Saved energy calculation for test run 2091
+2026-04-22 08:00:42,313 - Saved AI detection for test run 2091
+2026-04-22 08:00:42,314 - Updated test run 2091
+2026-04-22 08:00:42,405 - Closed edge browser
+2026-04-22 08:00:42,407 - System monitoring started
+2026-04-22 08:00:42,407 - Launching Microsoft Edge
+2026-04-22 08:00:42,941 - Successfully launched Microsoft Edge
+2026-04-22 08:00:42,941 - Navigating to https://search.yahoo.com
+2026-04-22 08:00:56,411 - Search completed: 'How does income inequality impact social mobility?' on Yahoo
+2026-04-22 08:00:58,416 - Detecting AI features for yahoo
+2026-04-22 08:01:30,828 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:01:30,831 - Created test run 2092
+2026-04-22 08:01:30,831 - Saved system metrics for test run 2092
+2026-04-22 08:01:30,832 - Saved energy calculation for test run 2092
+2026-04-22 08:01:30,832 - Saved energy calculation for test run 2092
+2026-04-22 08:01:30,833 - Saved AI detection for test run 2092
+2026-04-22 08:01:30,833 - Updated test run 2092
+2026-04-22 08:01:30,930 - Closed edge browser
+2026-04-22 08:01:30,934 - System monitoring started
+2026-04-22 08:01:30,934 - Launching Microsoft Edge
+2026-04-22 08:01:31,445 - Successfully launched Microsoft Edge
+2026-04-22 08:01:31,445 - Navigating to https://search.yahoo.com
+2026-04-22 08:01:44,894 - Search completed: 'What are the environmental consequences of fast fashion industry?' on Yahoo
+2026-04-22 08:01:46,905 - Detecting AI features for yahoo
+2026-04-22 08:02:19,328 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:02:19,330 - Created test run 2093
+2026-04-22 08:02:19,331 - Saved system metrics for test run 2093
+2026-04-22 08:02:19,331 - Saved energy calculation for test run 2093
+2026-04-22 08:02:19,331 - Saved energy calculation for test run 2093
+2026-04-22 08:02:19,332 - Saved AI detection for test run 2093
+2026-04-22 08:02:19,332 - Updated test run 2093
+2026-04-22 08:02:19,410 - Closed edge browser
+2026-04-22 08:02:19,412 - System monitoring started
+2026-04-22 08:02:19,412 - Launching Microsoft Edge
+2026-04-22 08:02:19,849 - Successfully launched Microsoft Edge
+2026-04-22 08:02:19,849 - Navigating to https://search.yahoo.com
+2026-04-22 08:02:33,308 - Search completed: 'How does artificial intelligence bias affect decision-making systems?' on Yahoo
+2026-04-22 08:02:35,314 - Detecting AI features for yahoo
+2026-04-22 08:03:07,746 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:03:07,747 - Created test run 2094
+2026-04-22 08:03:07,748 - Saved system metrics for test run 2094
+2026-04-22 08:03:07,749 - Saved energy calculation for test run 2094
+2026-04-22 08:03:07,749 - Saved energy calculation for test run 2094
+2026-04-22 08:03:07,750 - Saved AI detection for test run 2094
+2026-04-22 08:03:07,750 - Updated test run 2094
+2026-04-22 08:03:07,836 - Closed edge browser
+2026-04-22 08:03:07,838 - System monitoring started
+2026-04-22 08:03:07,838 - Launching Microsoft Edge
+2026-04-22 08:03:08,289 - Successfully launched Microsoft Edge
+2026-04-22 08:03:08,289 - Navigating to https://search.yahoo.com
+2026-04-22 08:03:21,751 - Search completed: 'What are the health impacts of microplastics in food and water?' on Yahoo
+2026-04-22 08:03:23,758 - Detecting AI features for yahoo
+2026-04-22 08:03:56,218 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:03:56,220 - Created test run 2095
+2026-04-22 08:03:56,220 - Saved system metrics for test run 2095
+2026-04-22 08:03:56,221 - Saved energy calculation for test run 2095
+2026-04-22 08:03:56,221 - Saved energy calculation for test run 2095
+2026-04-22 08:03:56,223 - Saved AI detection for test run 2095
+2026-04-22 08:03:56,224 - Updated test run 2095
+2026-04-22 08:03:56,322 - Closed edge browser
+2026-04-22 08:03:56,324 - System monitoring started
+2026-04-22 08:03:56,324 - Launching Microsoft Edge
+2026-04-22 08:03:56,891 - Successfully launched Microsoft Edge
+2026-04-22 08:03:56,891 - Navigating to https://search.yahoo.com
+2026-04-22 08:04:10,435 - Search completed: 'How does urbanization affect wildlife habitats and migration patterns?' on Yahoo
+2026-04-22 08:04:12,444 - Detecting AI features for yahoo
+2026-04-22 08:04:44,723 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:04:44,726 - Created test run 2096
+2026-04-22 08:04:44,726 - Saved system metrics for test run 2096
+2026-04-22 08:04:44,727 - Saved energy calculation for test run 2096
+2026-04-22 08:04:44,728 - Saved energy calculation for test run 2096
+2026-04-22 08:04:44,728 - Saved AI detection for test run 2096
+2026-04-22 08:04:44,729 - Updated test run 2096
+2026-04-22 08:04:44,812 - Closed edge browser
+2026-04-22 08:04:44,814 - System monitoring started
+2026-04-22 08:04:44,815 - Launching Microsoft Edge
+2026-04-22 08:04:45,297 - Successfully launched Microsoft Edge
+2026-04-22 08:04:45,298 - Navigating to https://search.yahoo.com
+2026-04-22 08:04:58,741 - Search completed: 'What are the cognitive benefits of bilingualism in children?' on Yahoo
+2026-04-22 08:05:00,752 - Detecting AI features for yahoo
+2026-04-22 08:05:33,201 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:05:33,203 - Created test run 2097
+2026-04-22 08:05:33,204 - Saved system metrics for test run 2097
+2026-04-22 08:05:33,204 - Saved energy calculation for test run 2097
+2026-04-22 08:05:33,205 - Saved energy calculation for test run 2097
+2026-04-22 08:05:33,205 - Saved AI detection for test run 2097
+2026-04-22 08:05:33,205 - Updated test run 2097
+2026-04-22 08:05:33,297 - Closed edge browser
+2026-04-22 08:05:33,299 - System monitoring started
+2026-04-22 08:05:33,299 - Launching Microsoft Edge
+2026-04-22 08:05:33,796 - Successfully launched Microsoft Edge
+2026-04-22 08:05:33,796 - Navigating to https://search.yahoo.com
+2026-04-22 08:05:47,243 - Search completed: 'How does cryptocurrency mining impact energy consumption?' on Yahoo
+2026-04-22 08:05:49,252 - Detecting AI features for yahoo
+2026-04-22 08:06:21,679 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:06:21,681 - Created test run 2098
+2026-04-22 08:06:21,682 - Saved system metrics for test run 2098
+2026-04-22 08:06:21,682 - Saved energy calculation for test run 2098
+2026-04-22 08:06:21,683 - Saved energy calculation for test run 2098
+2026-04-22 08:06:21,683 - Saved AI detection for test run 2098
+2026-04-22 08:06:21,684 - Updated test run 2098
+2026-04-22 08:06:21,770 - Closed edge browser
+2026-04-22 08:06:21,771 - System monitoring started
+2026-04-22 08:06:21,771 - Launching Microsoft Edge
+2026-04-22 08:06:22,258 - Successfully launched Microsoft Edge
+2026-04-22 08:06:22,258 - Navigating to https://search.yahoo.com
+2026-04-22 08:06:35,723 - Search completed: 'What are the long-term effects of screen time on child development?' on Yahoo
+2026-04-22 08:06:37,732 - Detecting AI features for yahoo
+2026-04-22 08:07:10,143 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:07:10,145 - Created test run 2099
+2026-04-22 08:07:10,146 - Saved system metrics for test run 2099
+2026-04-22 08:07:10,146 - Saved energy calculation for test run 2099
+2026-04-22 08:07:10,146 - Saved energy calculation for test run 2099
+2026-04-22 08:07:10,147 - Saved AI detection for test run 2099
+2026-04-22 08:07:10,147 - Updated test run 2099
+2026-04-22 08:07:10,235 - Closed edge browser
+2026-04-22 08:07:10,237 - System monitoring started
+2026-04-22 08:07:10,237 - Launching Microsoft Edge
+2026-04-22 08:07:10,688 - Successfully launched Microsoft Edge
+2026-04-22 08:07:10,688 - Navigating to https://search.yahoo.com
+2026-04-22 08:07:24,123 - Search completed: 'How does ocean acidification affect marine food chains?' on Yahoo
+2026-04-22 08:07:26,126 - Detecting AI features for yahoo
+2026-04-22 08:07:58,646 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:07:58,648 - Created test run 2100
+2026-04-22 08:07:58,649 - Saved system metrics for test run 2100
+2026-04-22 08:07:58,649 - Saved energy calculation for test run 2100
+2026-04-22 08:07:58,649 - Saved energy calculation for test run 2100
+2026-04-22 08:07:58,650 - Saved AI detection for test run 2100
+2026-04-22 08:07:58,650 - Updated test run 2100
+2026-04-22 08:07:58,742 - Closed edge browser
+2026-04-22 08:07:58,744 - System monitoring started
+2026-04-22 08:07:58,744 - Launching Microsoft Edge
+2026-04-22 08:07:59,228 - Successfully launched Microsoft Edge
+2026-04-22 08:07:59,228 - Navigating to https://search.yahoo.com
+2026-04-22 08:08:12,657 - Search completed: 'What are the societal impacts of autonomous vehicles?' on Yahoo
+2026-04-22 08:08:14,668 - Detecting AI features for yahoo
+2026-04-22 08:08:47,138 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:08:47,140 - Created test run 2101
+2026-04-22 08:08:47,141 - Saved system metrics for test run 2101
+2026-04-22 08:08:47,142 - Saved energy calculation for test run 2101
+2026-04-22 08:08:47,142 - Saved energy calculation for test run 2101
+2026-04-22 08:08:47,143 - Saved AI detection for test run 2101
+2026-04-22 08:08:47,144 - Updated test run 2101
+2026-04-22 08:08:47,224 - Closed edge browser
+2026-04-22 08:08:47,226 - System monitoring started
+2026-04-22 08:08:47,226 - Launching Microsoft Edge
+2026-04-22 08:08:47,723 - Successfully launched Microsoft Edge
+2026-04-22 08:08:47,723 - Navigating to https://search.yahoo.com
+2026-04-22 08:09:01,179 - Search completed: 'How does air pollution affect respiratory health in urban areas?' on Yahoo
+2026-04-22 08:09:03,188 - Detecting AI features for yahoo
+2026-04-22 08:09:35,620 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:09:35,622 - Created test run 2102
+2026-04-22 08:09:35,622 - Saved system metrics for test run 2102
+2026-04-22 08:09:35,623 - Saved energy calculation for test run 2102
+2026-04-22 08:09:35,623 - Saved energy calculation for test run 2102
+2026-04-22 08:09:35,624 - Saved AI detection for test run 2102
+2026-04-22 08:09:35,624 - Updated test run 2102
+2026-04-22 08:09:35,706 - Closed edge browser
+2026-04-22 08:09:35,707 - System monitoring started
+2026-04-22 08:09:35,707 - Launching Microsoft Edge
+2026-04-22 08:09:36,192 - Successfully launched Microsoft Edge
+2026-04-22 08:09:36,192 - Navigating to https://search.yahoo.com
+2026-04-22 08:09:49,685 - Search completed: 'What are the economic benefits of investing in space exploration?' on Yahoo
+2026-04-22 08:09:51,695 - Detecting AI features for yahoo
+2026-04-22 08:10:24,097 - System monitoring stopped. Collected 48 data points
+2026-04-22 08:10:24,099 - Created test run 2103
+2026-04-22 08:10:24,099 - Saved system metrics for test run 2103
+2026-04-22 08:10:24,100 - Saved energy calculation for test run 2103
+2026-04-22 08:10:24,100 - Saved energy calculation for test run 2103
+2026-04-22 08:10:24,101 - Saved AI detection for test run 2103
+2026-04-22 08:10:24,101 - Updated test run 2103
+2026-04-22 08:10:24,185 - Closed edge browser
+2026-04-22 08:10:24,186 - System monitoring started
+2026-04-22 08:10:24,186 - Launching Microsoft Edge
+2026-04-22 08:10:24,680 - Successfully launched Microsoft Edge
+2026-04-22 08:10:24,680 - Navigating to https://search.yahoo.com
+2026-04-22 08:10:38,087 - Search completed: 'weather today' on Yahoo
+2026-04-22 08:10:40,324 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:10:40,326 - Created test run 2104
+2026-04-22 08:10:40,327 - Saved system metrics for test run 2104
+2026-04-22 08:10:40,327 - Saved energy calculation for test run 2104
+2026-04-22 08:10:40,328 - Saved energy calculation for test run 2104
+2026-04-22 08:10:40,328 - Updated test run 2104
+2026-04-22 08:10:40,409 - Closed edge browser
+2026-04-22 08:10:40,412 - System monitoring started
+2026-04-22 08:10:40,412 - Launching Microsoft Edge
+2026-04-22 08:10:40,945 - Successfully launched Microsoft Edge
+2026-04-22 08:10:40,945 - Navigating to https://search.yahoo.com
+2026-04-22 08:10:54,408 - Search completed: 'news headlines' on Yahoo
+2026-04-22 08:10:56,538 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:10:56,540 - Created test run 2105
+2026-04-22 08:10:56,541 - Saved system metrics for test run 2105
+2026-04-22 08:10:56,542 - Saved energy calculation for test run 2105
+2026-04-22 08:10:56,542 - Saved energy calculation for test run 2105
+2026-04-22 08:10:56,542 - Updated test run 2105
+2026-04-22 08:10:56,630 - Closed edge browser
+2026-04-22 08:10:56,632 - System monitoring started
+2026-04-22 08:10:56,632 - Launching Microsoft Edge
+2026-04-22 08:10:57,149 - Successfully launched Microsoft Edge
+2026-04-22 08:10:57,150 - Navigating to https://search.yahoo.com
+2026-04-22 08:11:10,651 - Search completed: 'stock market today' on Yahoo
+2026-04-22 08:11:12,752 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:11:12,754 - Created test run 2106
+2026-04-22 08:11:12,754 - Saved system metrics for test run 2106
+2026-04-22 08:11:12,754 - Saved energy calculation for test run 2106
+2026-04-22 08:11:12,755 - Saved energy calculation for test run 2106
+2026-04-22 08:11:12,755 - Updated test run 2106
+2026-04-22 08:11:12,843 - Closed edge browser
+2026-04-22 08:11:12,846 - System monitoring started
+2026-04-22 08:11:12,846 - Launching Microsoft Edge
+2026-04-22 08:11:13,344 - Successfully launched Microsoft Edge
+2026-04-22 08:11:13,344 - Navigating to https://search.yahoo.com
+2026-04-22 08:11:26,758 - Search completed: 'sports scores' on Yahoo
+2026-04-22 08:11:28,975 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:11:28,978 - Created test run 2107
+2026-04-22 08:11:28,979 - Saved system metrics for test run 2107
+2026-04-22 08:11:28,979 - Saved energy calculation for test run 2107
+2026-04-22 08:11:28,980 - Saved energy calculation for test run 2107
+2026-04-22 08:11:28,980 - Updated test run 2107
+2026-04-22 08:11:29,066 - Closed edge browser
+2026-04-22 08:11:29,069 - System monitoring started
+2026-04-22 08:11:29,069 - Launching Microsoft Edge
+2026-04-22 08:11:29,561 - Successfully launched Microsoft Edge
+2026-04-22 08:11:29,561 - Navigating to https://search.yahoo.com
+2026-04-22 08:11:43,032 - Search completed: 'movie times near me' on Yahoo
+2026-04-22 08:11:45,197 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:11:45,199 - Created test run 2108
+2026-04-22 08:11:45,200 - Saved system metrics for test run 2108
+2026-04-22 08:11:45,201 - Saved energy calculation for test run 2108
+2026-04-22 08:11:45,201 - Saved energy calculation for test run 2108
+2026-04-22 08:11:45,201 - Updated test run 2108
+2026-04-22 08:11:45,289 - Closed edge browser
+2026-04-22 08:11:45,292 - System monitoring started
+2026-04-22 08:11:45,292 - Launching Microsoft Edge
+2026-04-22 08:11:45,790 - Successfully launched Microsoft Edge
+2026-04-22 08:11:45,790 - Navigating to https://search.yahoo.com
+2026-04-22 08:11:59,255 - Search completed: 'pizza delivery' on Yahoo
+2026-04-22 08:12:01,418 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:12:01,421 - Created test run 2109
+2026-04-22 08:12:01,422 - Saved system metrics for test run 2109
+2026-04-22 08:12:01,422 - Saved energy calculation for test run 2109
+2026-04-22 08:12:01,422 - Saved energy calculation for test run 2109
+2026-04-22 08:12:01,423 - Updated test run 2109
+2026-04-22 08:12:01,510 - Closed edge browser
+2026-04-22 08:12:01,513 - System monitoring started
+2026-04-22 08:12:01,514 - Launching Microsoft Edge
+2026-04-22 08:12:02,065 - Successfully launched Microsoft Edge
+2026-04-22 08:12:02,065 - Navigating to https://search.yahoo.com
+2026-04-22 08:12:16,130 - Search completed: 'gas prices' on Yahoo
+2026-04-22 08:12:18,658 - System monitoring stopped. Collected 17 data points
+2026-04-22 08:12:18,660 - Created test run 2110
+2026-04-22 08:12:18,661 - Saved system metrics for test run 2110
+2026-04-22 08:12:18,663 - Saved energy calculation for test run 2110
+2026-04-22 08:12:18,663 - Saved energy calculation for test run 2110
+2026-04-22 08:12:18,664 - Updated test run 2110
+2026-04-22 08:12:18,763 - Closed edge browser
+2026-04-22 08:12:18,764 - System monitoring started
+2026-04-22 08:12:18,765 - Launching Microsoft Edge
+2026-04-22 08:12:19,267 - Successfully launched Microsoft Edge
+2026-04-22 08:12:19,267 - Navigating to https://search.yahoo.com
+2026-04-22 08:12:32,721 - Search completed: 'time in New York' on Yahoo
+2026-04-22 08:12:34,893 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:12:34,895 - Created test run 2111
+2026-04-22 08:12:34,896 - Saved system metrics for test run 2111
+2026-04-22 08:12:34,896 - Saved energy calculation for test run 2111
+2026-04-22 08:12:34,896 - Saved energy calculation for test run 2111
+2026-04-22 08:12:34,897 - Updated test run 2111
+2026-04-22 08:12:34,978 - Closed edge browser
+2026-04-22 08:12:34,979 - System monitoring started
+2026-04-22 08:12:34,979 - Launching Microsoft Edge
+2026-04-22 08:12:35,456 - Successfully launched Microsoft Edge
+2026-04-22 08:12:35,456 - Navigating to https://search.yahoo.com
+2026-04-22 08:12:48,949 - Search completed: 'currency converter' on Yahoo
+2026-04-22 08:12:51,116 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:12:51,119 - Created test run 2112
+2026-04-22 08:12:51,119 - Saved system metrics for test run 2112
+2026-04-22 08:12:51,120 - Saved energy calculation for test run 2112
+2026-04-22 08:12:51,120 - Saved energy calculation for test run 2112
+2026-04-22 08:12:51,121 - Updated test run 2112
+2026-04-22 08:12:51,213 - Closed edge browser
+2026-04-22 08:12:51,216 - System monitoring started
+2026-04-22 08:12:51,216 - Launching Microsoft Edge
+2026-04-22 08:12:51,724 - Successfully launched Microsoft Edge
+2026-04-22 08:12:51,724 - Navigating to https://search.yahoo.com
+2026-04-22 08:13:05,186 - Search completed: 'flight status' on Yahoo
+2026-04-22 08:13:07,335 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:13:07,338 - Created test run 2113
+2026-04-22 08:13:07,339 - Saved system metrics for test run 2113
+2026-04-22 08:13:07,339 - Saved energy calculation for test run 2113
+2026-04-22 08:13:07,340 - Saved energy calculation for test run 2113
+2026-04-22 08:13:07,340 - Updated test run 2113
+2026-04-22 08:13:07,431 - Closed edge browser
+2026-04-22 08:13:07,434 - System monitoring started
+2026-04-22 08:13:07,434 - Launching Microsoft Edge
+2026-04-22 08:13:07,929 - Successfully launched Microsoft Edge
+2026-04-22 08:13:07,929 - Navigating to https://search.yahoo.com
+2026-04-22 08:13:21,389 - Search completed: 'restaurant reservations' on Yahoo
+2026-04-22 08:13:23,574 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:13:23,577 - Created test run 2114
+2026-04-22 08:13:23,578 - Saved system metrics for test run 2114
+2026-04-22 08:13:23,578 - Saved energy calculation for test run 2114
+2026-04-22 08:13:23,579 - Saved energy calculation for test run 2114
+2026-04-22 08:13:23,579 - Updated test run 2114
+2026-04-22 08:13:23,673 - Closed edge browser
+2026-04-22 08:13:23,678 - System monitoring started
+2026-04-22 08:13:23,678 - Launching Microsoft Edge
+2026-04-22 08:13:24,191 - Successfully launched Microsoft Edge
+2026-04-22 08:13:24,192 - Navigating to https://search.yahoo.com
+2026-04-22 08:13:37,629 - Search completed: 'hotel booking' on Yahoo
+2026-04-22 08:13:39,828 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:13:39,831 - Created test run 2115
+2026-04-22 08:13:39,831 - Saved system metrics for test run 2115
+2026-04-22 08:13:39,832 - Saved energy calculation for test run 2115
+2026-04-22 08:13:39,832 - Saved energy calculation for test run 2115
+2026-04-22 08:13:39,833 - Updated test run 2115
+2026-04-22 08:13:39,930 - Closed edge browser
+2026-04-22 08:13:39,933 - System monitoring started
+2026-04-22 08:13:39,933 - Launching Microsoft Edge
+2026-04-22 08:13:40,467 - Successfully launched Microsoft Edge
+2026-04-22 08:13:40,467 - Navigating to https://search.yahoo.com
+2026-04-22 08:13:53,905 - Search completed: 'traffic update' on Yahoo
+2026-04-22 08:13:56,057 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:13:56,059 - Created test run 2116
+2026-04-22 08:13:56,060 - Saved system metrics for test run 2116
+2026-04-22 08:13:56,060 - Saved energy calculation for test run 2116
+2026-04-22 08:13:56,060 - Saved energy calculation for test run 2116
+2026-04-22 08:13:56,061 - Updated test run 2116
+2026-04-22 08:13:56,147 - Closed edge browser
+2026-04-22 08:13:56,151 - System monitoring started
+2026-04-22 08:13:56,151 - Launching Microsoft Edge
+2026-04-22 08:13:56,630 - Successfully launched Microsoft Edge
+2026-04-22 08:13:56,630 - Navigating to https://search.yahoo.com
+2026-04-22 08:14:10,140 - Search completed: 'lottery numbers' on Yahoo
+2026-04-22 08:14:12,288 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:14:12,290 - Created test run 2117
+2026-04-22 08:14:12,291 - Saved system metrics for test run 2117
+2026-04-22 08:14:12,291 - Saved energy calculation for test run 2117
+2026-04-22 08:14:12,292 - Saved energy calculation for test run 2117
+2026-04-22 08:14:12,292 - Updated test run 2117
+2026-04-22 08:14:12,381 - Closed edge browser
+2026-04-22 08:14:12,383 - System monitoring started
+2026-04-22 08:14:12,383 - Launching Microsoft Edge
+2026-04-22 08:14:12,874 - Successfully launched Microsoft Edge
+2026-04-22 08:14:12,874 - Navigating to https://search.yahoo.com
+2026-04-22 08:14:26,393 - Search completed: 'sunrise time' on Yahoo
+2026-04-22 08:14:28,516 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:14:28,519 - Created test run 2118
+2026-04-22 08:14:28,520 - Saved system metrics for test run 2118
+2026-04-22 08:14:28,520 - Saved energy calculation for test run 2118
+2026-04-22 08:14:28,521 - Saved energy calculation for test run 2118
+2026-04-22 08:14:28,521 - Updated test run 2118
+2026-04-22 08:14:28,604 - Closed edge browser
+2026-04-22 08:14:28,607 - System monitoring started
+2026-04-22 08:14:28,607 - Launching Microsoft Edge
+2026-04-22 08:14:29,096 - Successfully launched Microsoft Edge
+2026-04-22 08:14:29,096 - Navigating to https://search.yahoo.com
+2026-04-22 08:14:42,514 - Search completed: 'tide schedule' on Yahoo
+2026-04-22 08:14:44,720 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:14:44,722 - Created test run 2119
+2026-04-22 08:14:44,722 - Saved system metrics for test run 2119
+2026-04-22 08:14:44,723 - Saved energy calculation for test run 2119
+2026-04-22 08:14:44,723 - Saved energy calculation for test run 2119
+2026-04-22 08:14:44,723 - Updated test run 2119
+2026-04-22 08:14:44,812 - Closed edge browser
+2026-04-22 08:14:44,813 - System monitoring started
+2026-04-22 08:14:44,814 - Launching Microsoft Edge
+2026-04-22 08:14:45,343 - Successfully launched Microsoft Edge
+2026-04-22 08:14:45,343 - Navigating to https://search.yahoo.com
+2026-04-22 08:14:58,761 - Search completed: 'pollen count' on Yahoo
+2026-04-22 08:15:00,945 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:15:00,947 - Created test run 2120
+2026-04-22 08:15:00,948 - Saved system metrics for test run 2120
+2026-04-22 08:15:00,948 - Saved energy calculation for test run 2120
+2026-04-22 08:15:00,949 - Saved energy calculation for test run 2120
+2026-04-22 08:15:00,949 - Updated test run 2120
+2026-04-22 08:15:01,034 - Closed edge browser
+2026-04-22 08:15:01,036 - System monitoring started
+2026-04-22 08:15:01,036 - Launching Microsoft Edge
+2026-04-22 08:15:01,506 - Successfully launched Microsoft Edge
+2026-04-22 08:15:01,506 - Navigating to https://search.yahoo.com
+2026-04-22 08:15:14,986 - Search completed: 'earthquake today' on Yahoo
+2026-04-22 08:15:17,147 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:15:17,150 - Created test run 2121
+2026-04-22 08:15:17,151 - Saved system metrics for test run 2121
+2026-04-22 08:15:17,151 - Saved energy calculation for test run 2121
+2026-04-22 08:15:17,152 - Saved energy calculation for test run 2121
+2026-04-22 08:15:17,152 - Updated test run 2121
+2026-04-22 08:15:17,241 - Closed edge browser
+2026-04-22 08:15:17,243 - System monitoring started
+2026-04-22 08:15:17,243 - Launching Microsoft Edge
+2026-04-22 08:15:17,725 - Successfully launched Microsoft Edge
+2026-04-22 08:15:17,725 - Navigating to https://search.yahoo.com
+2026-04-22 08:15:31,166 - Search completed: 'power outage map' on Yahoo
+2026-04-22 08:15:33,370 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:15:33,372 - Created test run 2122
+2026-04-22 08:15:33,373 - Saved system metrics for test run 2122
+2026-04-22 08:15:33,373 - Saved energy calculation for test run 2122
+2026-04-22 08:15:33,374 - Saved energy calculation for test run 2122
+2026-04-22 08:15:33,374 - Updated test run 2122
+2026-04-22 08:15:33,462 - Closed edge browser
+2026-04-22 08:15:33,464 - System monitoring started
+2026-04-22 08:15:33,464 - Launching Microsoft Edge
+2026-04-22 08:15:33,928 - Successfully launched Microsoft Edge
+2026-04-22 08:15:33,929 - Navigating to https://search.yahoo.com
+2026-04-22 08:15:47,319 - Search completed: 'school closings' on Yahoo
+2026-04-22 08:15:49,604 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:15:49,606 - Created test run 2123
+2026-04-22 08:15:49,606 - Saved system metrics for test run 2123
+2026-04-22 08:15:49,607 - Saved energy calculation for test run 2123
+2026-04-22 08:15:49,607 - Saved energy calculation for test run 2123
+2026-04-22 08:15:49,608 - Updated test run 2123
+2026-04-22 08:15:49,692 - Closed edge browser
+2026-04-22 08:15:49,694 - System monitoring started
+2026-04-22 08:15:49,694 - Launching Microsoft Edge
+2026-04-22 08:15:50,181 - Successfully launched Microsoft Edge
+2026-04-22 08:15:50,181 - Navigating to https://search.yahoo.com
+2026-04-22 08:16:03,783 - Search completed: 'library hours' on Yahoo
+2026-04-22 08:16:05,831 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:16:05,834 - Created test run 2124
+2026-04-22 08:16:05,834 - Saved system metrics for test run 2124
+2026-04-22 08:16:05,835 - Saved energy calculation for test run 2124
+2026-04-22 08:16:05,836 - Saved energy calculation for test run 2124
+2026-04-22 08:16:05,836 - Updated test run 2124
+2026-04-22 08:16:05,923 - Closed edge browser
+2026-04-22 08:16:05,925 - System monitoring started
+2026-04-22 08:16:05,925 - Launching Microsoft Edge
+2026-04-22 08:16:06,430 - Successfully launched Microsoft Edge
+2026-04-22 08:16:06,430 - Navigating to https://search.yahoo.com
+2026-04-22 08:16:19,904 - Search completed: 'post office hours' on Yahoo
+2026-04-22 08:16:22,048 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:16:22,050 - Created test run 2125
+2026-04-22 08:16:22,051 - Saved system metrics for test run 2125
+2026-04-22 08:16:22,051 - Saved energy calculation for test run 2125
+2026-04-22 08:16:22,052 - Saved energy calculation for test run 2125
+2026-04-22 08:16:22,052 - Updated test run 2125
+2026-04-22 08:16:22,143 - Closed edge browser
+2026-04-22 08:16:22,145 - System monitoring started
+2026-04-22 08:16:22,145 - Launching Microsoft Edge
+2026-04-22 08:16:22,646 - Successfully launched Microsoft Edge
+2026-04-22 08:16:22,646 - Navigating to https://search.yahoo.com
+2026-04-22 08:16:36,172 - Search completed: 'pharmacy near me' on Yahoo
+2026-04-22 08:16:38,273 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:16:38,275 - Created test run 2126
+2026-04-22 08:16:38,276 - Saved system metrics for test run 2126
+2026-04-22 08:16:38,278 - Saved energy calculation for test run 2126
+2026-04-22 08:16:38,279 - Saved energy calculation for test run 2126
+2026-04-22 08:16:38,279 - Updated test run 2126
+2026-04-22 08:16:38,369 - Closed edge browser
+2026-04-22 08:16:38,372 - System monitoring started
+2026-04-22 08:16:38,372 - Launching Microsoft Edge
+2026-04-22 08:16:38,888 - Successfully launched Microsoft Edge
+2026-04-22 08:16:38,889 - Navigating to https://search.yahoo.com
+2026-04-22 08:16:52,368 - Search completed: 'ATM locations' on Yahoo
+2026-04-22 08:16:54,504 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:16:54,509 - Created test run 2127
+2026-04-22 08:16:54,510 - Saved system metrics for test run 2127
+2026-04-22 08:16:54,511 - Saved energy calculation for test run 2127
+2026-04-22 08:16:54,512 - Saved energy calculation for test run 2127
+2026-04-22 08:16:54,512 - Updated test run 2127
+2026-04-22 08:16:54,595 - Closed edge browser
+2026-04-22 08:16:54,596 - System monitoring started
+2026-04-22 08:16:54,596 - Launching Microsoft Edge
+2026-04-22 08:16:55,078 - Successfully launched Microsoft Edge
+2026-04-22 08:16:55,078 - Navigating to https://search.yahoo.com
+2026-04-22 08:17:08,451 - Search completed: 'bus schedule' on Yahoo
+2026-04-22 08:17:10,730 - System monitoring stopped. Collected 16 data points
+2026-04-22 08:17:10,733 - Created test run 2128
+2026-04-22 08:17:10,734 - Saved system metrics for test run 2128
+2026-04-22 08:17:10,734 - Saved energy calculation for test run 2128
+2026-04-22 08:17:10,735 - Saved energy calculation for test run 2128
+2026-04-22 08:17:10,735 - Updated test run 2128
+2026-04-22 08:17:10,823 - Closed edge browser
+
+================================================================================
+EDGE BROWSER TESTING - 50 DISTINCT QUERIES
+================================================================================
+Browser: EDGE
+Search Engines: google, bing, duckduckgo, yahoo
+AI Queries: 25 distinct
+Non-AI Queries: 25 distinct
+Total Tests: 200 tests
+================================================================================
+
+
+================================================================================
+Testing: EDGE + GOOGLE + AI
+================================================================================
+  ✅ Trial 1/25: 479.2Wh local | Query: What are the environmental impacts of climate chan...
+  ✅ Trial 2/25: 517.9Wh local | Query: How does artificial intelligence affect job market...
+  ✅ Trial 3/25: 512.1Wh local | Query: What are the health benefits of renewable energy c...
+  ✅ Trial 4/25: 503.4Wh local | Query: Explain quantum computing applications in healthca...
+  ✅ Trial 5/25: 465.3Wh local | Query: What are sustainable transportation solutions for ...
+  ✅ Trial 6/25: 478.9Wh local | Query: How does blockchain technology impact financial se...
+  ✅ Trial 7/25: 546.9Wh local | Query: What are the ethical implications of gene editing ...
+  ✅ Trial 8/25: 520.1Wh local | Query: How does social media influence mental health in t...
+  ✅ Trial 9/25: 443.1Wh local | Query: What are the economic effects of universal basic i...
+  ✅ Trial 10/25: 454.8Wh local | Query: How does deforestation contribute to global biodiv...
+
+  Progress: 10 tests | ✅ 10 | ❌ 0 | 12.2 min
+
+  ✅ Trial 11/25: 463.5Wh local | Query: What are the benefits and risks of nuclear energy?...
+  ✅ Trial 12/25: 428.6Wh local | Query: How does remote work affect productivity and work-...
+  ✅ Trial 13/25: 443.8Wh local | Query: What are the psychological effects of virtual real...
+  ✅ Trial 14/25: 472.5Wh local | Query: How does income inequality impact social mobility?...
+  ✅ Trial 15/25: 447.0Wh local | Query: What are the environmental consequences of fast fa...
+  ✅ Trial 16/25: 444.7Wh local | Query: How does artificial intelligence bias affect decis...
+  ✅ Trial 17/25: 452.5Wh local | Query: What are the health impacts of microplastics in fo...
+  ✅ Trial 18/25: 464.4Wh local | Query: How does urbanization affect wildlife habitats and...
+  ✅ Trial 19/25: 438.4Wh local | Query: What are the cognitive benefits of bilingualism in...
+  ✅ Trial 20/25: 438.8Wh local | Query: How does cryptocurrency mining impact energy consu...
+
+  Progress: 20 tests | ✅ 20 | ❌ 0 | 24.1 min
+
+  ✅ Trial 21/25: 425.7Wh local | Query: What are the long-term effects of screen time on c...
+  ✅ Trial 22/25: 438.3Wh local | Query: How does ocean acidification affect marine food ch...
+  ✅ Trial 23/25: 449.3Wh local | Query: What are the societal impacts of autonomous vehicl...
+  ✅ Trial 24/25: 451.7Wh local | Query: How does air pollution affect respiratory health i...
+  ✅ Trial 25/25: 438.8Wh local | Query: What are the economic benefits of investing in spa...
+
+================================================================================
+Testing: EDGE + GOOGLE + Non-AI
+================================================================================
+  ✅ Trial 1/25: 58.4Wh local | Query: weather today...
+  ✅ Trial 2/25: 59.0Wh local | Query: news headlines...
+  ✅ Trial 3/25: 61.4Wh local | Query: stock market today...
+  ✅ Trial 4/25: 56.0Wh local | Query: sports scores...
+  ✅ Trial 5/25: 58.7Wh local | Query: movie times near me...
+
+  Progress: 30 tests | ✅ 30 | ❌ 0 | 30.8 min
+
+  ✅ Trial 6/25: 62.5Wh local | Query: pizza delivery...
+  ✅ Trial 7/25: 61.9Wh local | Query: gas prices...
+  ✅ Trial 8/25: 53.1Wh local | Query: time in New York...
+  ✅ Trial 9/25: 58.1Wh local | Query: currency converter...
+  ✅ Trial 10/25: 62.4Wh local | Query: flight status...
+  ✅ Trial 11/25: 53.2Wh local | Query: restaurant reservations...
+  ✅ Trial 12/25: 59.4Wh local | Query: hotel booking...
+  ✅ Trial 13/25: 58.4Wh local | Query: traffic update...
+  ✅ Trial 14/25: 58.1Wh local | Query: lottery numbers...
+  ✅ Trial 15/25: 58.5Wh local | Query: sunrise time...
+
+  Progress: 40 tests | ✅ 40 | ❌ 0 | 32.3 min
+
+  ✅ Trial 16/25: 55.7Wh local | Query: tide schedule...
+  ✅ Trial 17/25: 55.9Wh local | Query: pollen count...
+  ✅ Trial 18/25: 56.4Wh local | Query: earthquake today...
+  ✅ Trial 19/25: 51.4Wh local | Query: power outage map...
+  ✅ Trial 20/25: 50.8Wh local | Query: school closings...
+  ✅ Trial 21/25: 54.3Wh local | Query: library hours...
+  ✅ Trial 22/25: 60.5Wh local | Query: post office hours...
+  ✅ Trial 23/25: 60.3Wh local | Query: pharmacy near me...
+  ✅ Trial 24/25: 56.5Wh local | Query: ATM locations...
+  ✅ Trial 25/25: 50.5Wh local | Query: bus schedule...
+
+  Progress: 50 tests | ✅ 50 | ❌ 0 | 33.8 min
+
+
+================================================================================
+Testing: EDGE + BING + AI
+================================================================================
+  ✅ Trial 1/25: 827.6Wh local | Query: What are the environmental impacts of climate chan...
+  ✅ Trial 2/25: 828.2Wh local | Query: How does artificial intelligence affect job market...
+  ✅ Trial 3/25: 697.7Wh local | Query: What are the health benefits of renewable energy c...
+  ✅ Trial 4/25: 838.7Wh local | Query: Explain quantum computing applications in healthca...
+  ✅ Trial 5/25: 725.2Wh local | Query: What are sustainable transportation solutions for ...
+  ✅ Trial 6/25: 727.4Wh local | Query: How does blockchain technology impact financial se...
+  ✅ Trial 7/25: 827.6Wh local | Query: What are the ethical implications of gene editing ...
+  ✅ Trial 8/25: 745.7Wh local | Query: How does social media influence mental health in t...
+  ✅ Trial 9/25: 713.1Wh local | Query: What are the economic effects of universal basic i...
+  ✅ Trial 10/25: 715.6Wh local | Query: How does deforestation contribute to global biodiv...
+
+  Progress: 60 tests | ✅ 60 | ❌ 0 | 54.0 min
+
+  ✅ Trial 11/25: 725.8Wh local | Query: What are the benefits and risks of nuclear energy?...
+  ✅ Trial 12/25: 745.8Wh local | Query: How does remote work affect productivity and work-...
+  ✅ Trial 13/25: 823.3Wh local | Query: What are the psychological effects of virtual real...
+  ✅ Trial 14/25: 733.0Wh local | Query: How does income inequality impact social mobility?...
+  ✅ Trial 15/25: 827.7Wh local | Query: What are the environmental consequences of fast fa...
+  ✅ Trial 16/25: 684.4Wh local | Query: How does artificial intelligence bias affect decis...
+  ✅ Trial 17/25: 841.1Wh local | Query: What are the health impacts of microplastics in fo...
+  ✅ Trial 18/25: 795.8Wh local | Query: How does urbanization affect wildlife habitats and...
+  ✅ Trial 19/25: 849.4Wh local | Query: What are the cognitive benefits of bilingualism in...
+  ✅ Trial 20/25: 710.1Wh local | Query: How does cryptocurrency mining impact energy consu...
+
+  Progress: 70 tests | ✅ 70 | ❌ 0 | 74.5 min
+
+  ✅ Trial 21/25: 831.2Wh local | Query: What are the long-term effects of screen time on c...
+  ✅ Trial 22/25: 719.4Wh local | Query: How does ocean acidification affect marine food ch...
+  ✅ Trial 23/25: 718.2Wh local | Query: What are the societal impacts of autonomous vehicl...
+  ✅ Trial 24/25: 762.7Wh local | Query: How does air pollution affect respiratory health i...
+  ✅ Trial 25/25: 742.3Wh local | Query: What are the economic benefits of investing in spa...
+
+================================================================================
+Testing: EDGE + BING + Non-AI
+================================================================================
+  ✅ Trial 1/25: 472.5Wh local | Query: weather today...
+  ✅ Trial 2/25: 437.2Wh local | Query: news headlines...
+  ✅ Trial 3/25: 458.5Wh local | Query: stock market today...
+  ✅ Trial 4/25: 437.6Wh local | Query: sports scores...
+  ✅ Trial 5/25: 448.5Wh local | Query: movie times near me...
+
+  Progress: 80 tests | ✅ 80 | ❌ 0 | 90.1 min
+
+  ✅ Trial 6/25: 485.6Wh local | Query: pizza delivery...
+  ✅ Trial 7/25: 444.4Wh local | Query: gas prices...
+  ✅ Trial 8/25: 466.4Wh local | Query: time in New York...
+  ✅ Trial 9/25: 441.7Wh local | Query: currency converter...
+  ✅ Trial 10/25: 447.7Wh local | Query: flight status...
+  ✅ Trial 11/25: 417.7Wh local | Query: restaurant reservations...
+  ✅ Trial 12/25: 423.4Wh local | Query: hotel booking...
+  ✅ Trial 13/25: 453.7Wh local | Query: traffic update...
+  ✅ Trial 14/25: 455.5Wh local | Query: lottery numbers...
+  ✅ Trial 15/25: 456.4Wh local | Query: sunrise time...
+
+  Progress: 90 tests | ✅ 90 | ❌ 0 | 101.9 min
+
+  ✅ Trial 16/25: 419.6Wh local | Query: tide schedule...
+  ✅ Trial 17/25: 462.5Wh local | Query: pollen count...
+  ✅ Trial 18/25: 458.2Wh local | Query: earthquake today...
+  ✅ Trial 19/25: 453.0Wh local | Query: power outage map...
+  ✅ Trial 20/25: 437.6Wh local | Query: school closings...
+  ✅ Trial 21/25: 452.4Wh local | Query: library hours...
+  ✅ Trial 22/25: 460.4Wh local | Query: post office hours...
+  ✅ Trial 23/25: 431.8Wh local | Query: pharmacy near me...
+  ✅ Trial 24/25: 446.4Wh local | Query: ATM locations...
+  ✅ Trial 25/25: 435.5Wh local | Query: bus schedule...
+
+  Progress: 100 tests | ✅ 100 | ❌ 0 | 113.7 min
+
+
+================================================================================
+Testing: EDGE + DUCKDUCKGO + AI
+================================================================================
+  ✅ Trial 1/25: 337.8Wh local | Query: What are the environmental impacts of climate chan...
+  ✅ Trial 2/25: 319.2Wh local | Query: How does artificial intelligence affect job market...
+  ✅ Trial 3/25: 340.9Wh local | Query: What are the health benefits of renewable energy c...
+  ✅ Trial 4/25: 320.8Wh local | Query: Explain quantum computing applications in healthca...
+  ✅ Trial 5/25: 313.3Wh local | Query: What are sustainable transportation solutions for ...
+  ✅ Trial 6/25: 310.0Wh local | Query: How does blockchain technology impact financial se...
+  ✅ Trial 7/25: 311.7Wh local | Query: What are the ethical implications of gene editing ...
+  ✅ Trial 8/25: 311.2Wh local | Query: How does social media influence mental health in t...
+  ✅ Trial 9/25: 331.8Wh local | Query: What are the economic effects of universal basic i...
+  ✅ Trial 10/25: 363.9Wh local | Query: How does deforestation contribute to global biodiv...
+
+  Progress: 110 tests | ✅ 110 | ❌ 0 | 122.2 min
+
+  ✅ Trial 11/25: 360.5Wh local | Query: What are the benefits and risks of nuclear energy?...
+  ✅ Trial 12/25: 355.0Wh local | Query: How does remote work affect productivity and work-...
+  ✅ Trial 13/25: 351.4Wh local | Query: What are the psychological effects of virtual real...
+  ✅ Trial 14/25: 338.8Wh local | Query: How does income inequality impact social mobility?...
+  ✅ Trial 15/25: 374.7Wh local | Query: What are the environmental consequences of fast fa...
+  ✅ Trial 16/25: 327.6Wh local | Query: How does artificial intelligence bias affect decis...
+  ✅ Trial 17/25: 345.0Wh local | Query: What are the health impacts of microplastics in fo...
+  ✅ Trial 18/25: 326.7Wh local | Query: How does urbanization affect wildlife habitats and...
+  ✅ Trial 19/25: 357.5Wh local | Query: What are the cognitive benefits of bilingualism in...
+  ✅ Trial 20/25: 367.8Wh local | Query: How does cryptocurrency mining impact energy consu...
+
+  Progress: 120 tests | ✅ 120 | ❌ 0 | 130.7 min
+
+  ✅ Trial 21/25: 346.3Wh local | Query: What are the long-term effects of screen time on c...
+  ✅ Trial 22/25: 351.4Wh local | Query: How does ocean acidification affect marine food ch...
+  ✅ Trial 23/25: 370.4Wh local | Query: What are the societal impacts of autonomous vehicl...
+  ✅ Trial 24/25: 370.1Wh local | Query: How does air pollution affect respiratory health i...
+  ✅ Trial 25/25: 337.0Wh local | Query: What are the economic benefits of investing in spa...
+
+================================================================================
+Testing: EDGE + DUCKDUCKGO + Non-AI
+================================================================================
+  ✅ Trial 1/25: 64.8Wh local | Query: weather today...
+  ✅ Trial 2/25: 53.9Wh local | Query: news headlines...
+  ✅ Trial 3/25: 63.2Wh local | Query: stock market today...
+  ✅ Trial 4/25: 56.6Wh local | Query: sports scores...
+  ✅ Trial 5/25: 67.8Wh local | Query: movie times near me...
+
+  Progress: 130 tests | ✅ 130 | ❌ 0 | 135.7 min
+
+  ✅ Trial 6/25: 62.4Wh local | Query: pizza delivery...
+  ✅ Trial 7/25: 58.8Wh local | Query: gas prices...
+  ✅ Trial 8/25: 59.2Wh local | Query: time in New York...
+  ✅ Trial 9/25: 56.4Wh local | Query: currency converter...
+  ✅ Trial 10/25: 61.0Wh local | Query: flight status...
+  ✅ Trial 11/25: 56.8Wh local | Query: restaurant reservations...
+  ✅ Trial 12/25: 59.7Wh local | Query: hotel booking...
+  ✅ Trial 13/25: 55.6Wh local | Query: traffic update...
+  ✅ Trial 14/25: 67.2Wh local | Query: lottery numbers...
+  ✅ Trial 15/25: 58.1Wh local | Query: sunrise time...
+
+  Progress: 140 tests | ✅ 140 | ❌ 0 | 137.3 min
+
+  ✅ Trial 16/25: 67.9Wh local | Query: tide schedule...
+  ✅ Trial 17/25: 58.9Wh local | Query: pollen count...
+  ✅ Trial 18/25: 62.9Wh local | Query: earthquake today...
+  ✅ Trial 19/25: 58.0Wh local | Query: power outage map...
+  ✅ Trial 20/25: 56.3Wh local | Query: school closings...
+  ✅ Trial 21/25: 55.0Wh local | Query: library hours...
+  ✅ Trial 22/25: 57.8Wh local | Query: post office hours...
+  ✅ Trial 23/25: 58.6Wh local | Query: pharmacy near me...
+  ✅ Trial 24/25: 57.2Wh local | Query: ATM locations...
+  ✅ Trial 25/25: 66.9Wh local | Query: bus schedule...
+
+  Progress: 150 tests | ✅ 150 | ❌ 0 | 138.8 min
+
+
+================================================================================
+Testing: EDGE + YAHOO + AI
+================================================================================
+  ✅ Trial 1/25: 312.7Wh local | Query: What are the environmental impacts of climate chan...
+  ✅ Trial 2/25: 314.7Wh local | Query: How does artificial intelligence affect job market...
+  ✅ Trial 3/25: 326.0Wh local | Query: What are the health benefits of renewable energy c...
+  ✅ Trial 4/25: 311.9Wh local | Query: Explain quantum computing applications in healthca...
+  ✅ Trial 5/25: 325.7Wh local | Query: What are sustainable transportation solutions for ...
+  ✅ Trial 6/25: 301.7Wh local | Query: How does blockchain technology impact financial se...
+  ✅ Trial 7/25: 306.7Wh local | Query: What are the ethical implications of gene editing ...
+  ✅ Trial 8/25: 290.3Wh local | Query: How does social media influence mental health in t...
+  ✅ Trial 9/25: 319.8Wh local | Query: What are the economic effects of universal basic i...
+  ✅ Trial 10/25: 293.8Wh local | Query: How does deforestation contribute to global biodiv...
+
+  Progress: 160 tests | ✅ 160 | ❌ 0 | 146.9 min
+
+  ✅ Trial 11/25: 315.7Wh local | Query: What are the benefits and risks of nuclear energy?...
+  ✅ Trial 12/25: 311.3Wh local | Query: How does remote work affect productivity and work-...
+  ✅ Trial 13/25: 302.2Wh local | Query: What are the psychological effects of virtual real...
+  ✅ Trial 14/25: 309.9Wh local | Query: How does income inequality impact social mobility?...
+  ✅ Trial 15/25: 310.9Wh local | Query: What are the environmental consequences of fast fa...
+  ✅ Trial 16/25: 296.4Wh local | Query: How does artificial intelligence bias affect decis...
+  ✅ Trial 17/25: 316.2Wh local | Query: What are the health impacts of microplastics in fo...
+  ✅ Trial 18/25: 303.1Wh local | Query: How does urbanization affect wildlife habitats and...
+  ✅ Trial 19/25: 306.9Wh local | Query: What are the cognitive benefits of bilingualism in...
+  ✅ Trial 20/25: 291.6Wh local | Query: How does cryptocurrency mining impact energy consu...
+
+  Progress: 170 tests | ✅ 170 | ❌ 0 | 155.0 min
+
+  ✅ Trial 21/25: 315.5Wh local | Query: What are the long-term effects of screen time on c...
+  ✅ Trial 22/25: 317.0Wh local | Query: How does ocean acidification affect marine food ch...
+  ✅ Trial 23/25: 312.2Wh local | Query: What are the societal impacts of autonomous vehicl...
+  ✅ Trial 24/25: 321.9Wh local | Query: How does air pollution affect respiratory health i...
+  ✅ Trial 25/25: 320.0Wh local | Query: What are the economic benefits of investing in spa...
+
+================================================================================
+Testing: EDGE + YAHOO + Non-AI
+================================================================================
+  ✅ Trial 1/25: 116.1Wh local | Query: weather today...
+  ✅ Trial 2/25: 129.4Wh local | Query: news headlines...
+  ✅ Trial 3/25: 123.5Wh local | Query: stock market today...
+  ✅ Trial 4/25: 116.0Wh local | Query: sports scores...
+  ✅ Trial 5/25: 105.1Wh local | Query: movie times near me...
+
+  Progress: 180 tests | ✅ 180 | ❌ 0 | 160.4 min
+
+  ✅ Trial 6/25: 111.3Wh local | Query: pizza delivery...
+  ✅ Trial 7/25: 120.2Wh local | Query: gas prices...
+  ✅ Trial 8/25: 114.4Wh local | Query: time in New York...
+  ✅ Trial 9/25: 120.0Wh local | Query: currency converter...
+  ✅ Trial 10/25: 121.7Wh local | Query: flight status...
+  ✅ Trial 11/25: 109.5Wh local | Query: restaurant reservations...
+  ✅ Trial 12/25: 102.0Wh local | Query: hotel booking...
+  ✅ Trial 13/25: 120.4Wh local | Query: traffic update...
+  ✅ Trial 14/25: 116.0Wh local | Query: lottery numbers...
+  ✅ Trial 15/25: 105.5Wh local | Query: sunrise time...
+
+  Progress: 190 tests | ✅ 190 | ❌ 0 | 163.1 min
+
+  ✅ Trial 16/25: 103.3Wh local | Query: tide schedule...
+  ✅ Trial 17/25: 110.0Wh local | Query: pollen count...
+  ✅ Trial 18/25: 99.3Wh local | Query: earthquake today...
+  ✅ Trial 19/25: 105.7Wh local | Query: power outage map...
+  ✅ Trial 20/25: 105.0Wh local | Query: school closings...
+  ✅ Trial 21/25: 116.4Wh local | Query: library hours...
+  ✅ Trial 22/25: 107.7Wh local | Query: post office hours...
+  ✅ Trial 23/25: 108.7Wh local | Query: pharmacy near me...
+  ✅ Trial 24/25: 107.6Wh local | Query: ATM locations...
+  ✅ Trial 25/25: 106.0Wh local | Query: bus schedule...
+
+  Progress: 200 tests | ✅ 200 | ❌ 0 | 165.8 min
+
+
+================================================================================
+EDGE TESTING COMPLETE
+================================================================================
+Completed: 200
+Failed: 0
+Success Rate: 100.0%
+Time: 165.8 minutes
+================================================================================
+

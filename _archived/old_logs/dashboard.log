@@ -1,0 +1,259 @@
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Serving Flask app 'dashboard_app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.0.0.67:8080
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+127.0.0.1 - - [18/Apr/2026 13:30:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:30:35] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:30:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [18/Apr/2026 13:30:35] "GET /api/energy HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:05] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:05] "GET /api/energy HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:36] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:36] "GET /api/energy HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:38] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:38] "GET /api/energy HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:39] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 13:31:39] "GET /api/energy HTTP/1.1" 200 -
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/monitoring/system_monitor.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/config.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/test_day1_to_4.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/config.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+127.0.0.1 - - [18/Apr/2026 14:17:34] "GET /api/stats HTTP/1.1" 200 -
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/browser_automation/browser_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+127.0.0.1 - - [18/Apr/2026 14:26:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 14:26:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [18/Apr/2026 14:26:03] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [18/Apr/2026 14:26:03] "GET /api/energy HTTP/1.1" 200 -
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/streamlit_dashboard.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+ * Detected change in '/Users/lavanya/Desktop/safe_web_project/src/database/db_manager.py', reloading
+🚀 Starting SAFE-Web Dashboard...
+📊 Dashboard available at: http://localhost:8080
+🔄 Auto-refresh every 30 seconds
+⏹️  Press Ctrl+C to stop
+--------------------------------------------------
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 138-358-837
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-u67vpeyr'}
+  warnings.warn(

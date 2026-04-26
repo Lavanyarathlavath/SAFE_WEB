@@ -1,0 +1,18 @@
+2026-04-18 15:11:07,487 - INFO - Database initialized successfully
+2026-04-18 15:11:16,925 - INFO - Database initialized successfully
+2026-04-18 15:11:16,925 - INFO - Testing chrome + google (AI: True) - Query: artificial intelligence future
+2026-04-18 15:11:16,927 - INFO - Created test run 38
+2026-04-18 15:11:16,928 - INFO - System monitoring started
+2026-04-18 15:11:16,928 - INFO - Launching Google Chrome
+2026-04-18 15:11:16,929 - INFO - ====== WebDriver manager ======
+2026-04-18 15:11:17,008 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-18 15:11:17,117 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-18 15:11:17,208 - INFO - Driver [/Users/lavanya/.wdm/drivers/chromedriver/mac64/147.0.7727.57/chromedriver-mac-arm64/chromedriver] found in cache
+2026-04-18 15:11:17,849 - INFO - Successfully launched Google Chrome
+2026-04-18 15:11:17,849 - INFO - Navigating to https://www.google.com
+2026-04-18 15:11:18,367 - INFO - Navigating to https://www.google.com
+2026-04-18 15:11:21,830 - INFO - Search completed: 'artificial intelligence future' on Google
+2026-04-18 15:11:34,870 - INFO - Detecting AI features for google
+2026-04-18 15:12:37,337 - INFO - System monitoring stopped. Collected 80 data points
+2026-04-18 15:12:37,338 - ERROR - ❌ Test failed: DatabaseManager.update_test_run() takes 2 positional arguments but 4 were given
+2026-04-18 15:12:37,435 - INFO - Closed chrome browser

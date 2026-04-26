@@ -1,0 +1,559 @@
+
+================================================================================
+COMPREHENSIVE SMOKE TEST
+================================================================================
+Browsers: 7 (Chrome, Firefox, Safari, Edge, Opera, Brave, Tor)
+Search Engines: 2 (Bing, DuckDuckGo)
+Modes: 2 (AI, Non-AI)
+Total Tests: 28 = 28 tests
+Estimated Time: 30-40 minutes
+================================================================================
+
+
+======================================================================
+Testing: CHROME + BING + AI
+======================================================================
+  → Launching chrome...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 71.0s
+     CPU: 27.2%
+     Memory: 60.0%
+     Local Energy: 406.21 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 406.93 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: CHROME + BING + Non-AI
+======================================================================
+  → Launching chrome...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.3s
+     CPU: 36.1%
+     Memory: 60.0%
+     Local Energy: 54.99 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 55.27 Wh
+
+  Progress: 2/28 tests | ✅ 2 | ❌ 0
+
+======================================================================
+Testing: CHROME + DUCKDUCKGO + AI
+======================================================================
+  → Launching chrome...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 51.9s
+     CPU: 24.5%
+     Memory: 58.2%
+     Local Energy: 278.14 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 278.59 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: CHROME + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching chrome...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.6s
+     CPU: 28.1%
+     Memory: 58.1%
+     Local Energy: 49.20 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 49.38 Wh
+
+  Progress: 4/28 tests | ✅ 4 | ❌ 0
+
+======================================================================
+Testing: FIREFOX + BING + AI
+======================================================================
+  → Launching firefox...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 70.7s
+     CPU: 30.3%
+     Memory: 60.7%
+     Local Energy: 428.80 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 429.52 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: FIREFOX + BING + Non-AI
+======================================================================
+  → Launching firefox...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.6s
+     CPU: 35.4%
+     Memory: 59.7%
+     Local Energy: 55.86 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 56.15 Wh
+
+  Progress: 6/28 tests | ✅ 6 | ❌ 0
+
+======================================================================
+Testing: FIREFOX + DUCKDUCKGO + AI
+======================================================================
+  → Launching firefox...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 50.9s
+     CPU: 32.9%
+     Memory: 59.3%
+     Local Energy: 318.04 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 318.49 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: FIREFOX + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching firefox...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 9.8s
+     CPU: 44.7%
+     Memory: 58.7%
+     Local Energy: 72.74 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 72.92 Wh
+
+  Progress: 8/28 tests | ✅ 8 | ❌ 0
+
+======================================================================
+Testing: SAFARI + BING + AI
+======================================================================
+  → Launching safari...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 73.5s
+     CPU: 32.4%
+     Memory: 59.1%
+     Local Energy: 455.49 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 456.21 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: SAFARI + BING + Non-AI
+======================================================================
+  → Launching safari...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.5s
+     CPU: 35.3%
+     Memory: 61.0%
+     Local Energy: 55.73 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 56.02 Wh
+
+  Progress: 10/28 tests | ✅ 10 | ❌ 0
+
+======================================================================
+Testing: SAFARI + DUCKDUCKGO + AI
+======================================================================
+  → Launching safari...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 52.3s
+     CPU: 38.0%
+     Memory: 60.5%
+     Local Energy: 356.61 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 357.06 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: SAFARI + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching safari...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.7s
+     CPU: 46.3%
+     Memory: 61.6%
+     Local Energy: 67.02 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 67.20 Wh
+
+  Progress: 12/28 tests | ✅ 12 | ❌ 0
+
+======================================================================
+Testing: EDGE + BING + AI
+======================================================================
+  → Launching edge...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 70.9s
+     CPU: 32.9%
+     Memory: 60.8%
+     Local Energy: 449.12 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 449.84 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: EDGE + BING + Non-AI
+======================================================================
+  → Launching edge...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 7.8s
+     CPU: 37.9%
+     Memory: 61.0%
+     Local Energy: 53.56 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 53.85 Wh
+
+  Progress: 14/28 tests | ✅ 14 | ❌ 0
+
+======================================================================
+Testing: EDGE + DUCKDUCKGO + AI
+======================================================================
+  → Launching edge...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 51.2s
+     CPU: 35.4%
+     Memory: 60.6%
+     Local Energy: 336.07 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 336.52 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: EDGE + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching edge...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.1s
+     CPU: 34.1%
+     Memory: 60.6%
+     Local Energy: 52.48 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 52.66 Wh
+
+  Progress: 16/28 tests | ✅ 16 | ❌ 0
+
+======================================================================
+Testing: OPERA + BING + AI
+======================================================================
+  → Launching opera...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 71.6s
+     CPU: 28.9%
+     Memory: 61.4%
+     Local Energy: 427.11 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 427.83 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: OPERA + BING + Non-AI
+======================================================================
+  → Launching opera...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.6s
+     CPU: 41.7%
+     Memory: 62.2%
+     Local Energy: 62.51 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 62.80 Wh
+
+  Progress: 18/28 tests | ✅ 18 | ❌ 0
+
+======================================================================
+Testing: OPERA + DUCKDUCKGO + AI
+======================================================================
+  → Launching opera...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 51.7s
+     CPU: 32.3%
+     Memory: 61.9%
+     Local Energy: 326.90 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 327.35 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: OPERA + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching opera...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.5s
+     CPU: 33.7%
+     Memory: 62.4%
+     Local Energy: 54.96 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 55.14 Wh
+
+  Progress: 20/28 tests | ✅ 20 | ❌ 0
+
+======================================================================
+Testing: BRAVE + BING + AI
+======================================================================
+  → Launching brave...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 71.3s
+     CPU: 37.9%
+     Memory: 60.1%
+     Local Energy: 484.49 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 485.21 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: BRAVE + BING + Non-AI
+======================================================================
+  → Launching brave...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.4s
+     CPU: 51.8%
+     Memory: 61.3%
+     Local Energy: 68.93 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 69.22 Wh
+
+  Progress: 22/28 tests | ✅ 22 | ❌ 0
+
+======================================================================
+Testing: BRAVE + DUCKDUCKGO + AI
+======================================================================
+  → Launching brave...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 50.7s
+     CPU: 43.5%
+     Memory: 62.3%
+     Local Energy: 378.20 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 378.65 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: BRAVE + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching brave...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 8.6s
+     CPU: 41.3%
+     Memory: 62.2%
+     Local Energy: 62.11 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 62.29 Wh
+
+  Progress: 24/28 tests | ✅ 24 | ❌ 0
+
+======================================================================
+Testing: TOR + BING + AI
+======================================================================
+  → Launching tor...
+  → Searching on bing...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 78.4s
+     CPU: 39.1%
+     Memory: 62.0%
+     Local Energy: 549.36 Wh
+     Remote Energy: 0.72 Wh
+     Total Energy: 550.08 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: TOR + BING + Non-AI
+======================================================================
+  → Launching tor...
+  → Searching on bing...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 24.7s
+     CPU: 35.6%
+     Memory: 60.8%
+     Local Energy: 162.72 Wh
+     Remote Energy: 0.29 Wh
+     Total Energy: 163.01 Wh
+
+  Progress: 26/28 tests | ✅ 26 | ❌ 0
+
+======================================================================
+Testing: TOR + DUCKDUCKGO + AI
+======================================================================
+  → Launching tor...
+  → Searching on duckduckgo...
+  → Detecting AI features...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 60.1s
+     CPU: 35.5%
+     Memory: 61.5%
+     Local Energy: 397.96 Wh
+     Remote Energy: 0.45 Wh
+     Total Energy: 398.41 Wh
+     AI Detected: Yes
+
+======================================================================
+Testing: TOR + DUCKDUCKGO + Non-AI
+======================================================================
+  → Launching tor...
+  → Searching on duckduckgo...
+  → Collecting metrics...
+  → Saving to database...
+  ✅ SUCCESS
+     Duration: 17.6s
+     CPU: 40.6%
+     Memory: 61.0%
+     Local Energy: 124.92 Wh
+     Remote Energy: 0.18 Wh
+     Total Energy: 125.10 Wh
+
+  Progress: 28/28 tests | ✅ 28 | ❌ 0
+
+================================================================================
+SMOKE TEST COMPLETE
+================================================================================
+Completed: 28/28
+Failed: 0/28
+================================================================================
+
+
+================================================================================
+COMPREHENSIVE SMOKE TEST RESULTS
+================================================================================
+Total Tests: 28
+================================================================================
+
+ID     Browser    Engine       Mode     Duration   CPU%     Mem%     Energy (Wh)  Status    
+--------------------------------------------------------------------------------
+1298   edge       bing         Non-AI   8.0        37.9     61.0     53.85        completed 
+1299   edge       google       AI       70.0       33.0     60.5     444.91       completed 
+1300   edge       duckduckgo   AI       51.0       35.4     60.6     336.52       completed 
+1301   edge       duckduckgo   Non-AI   9.0        34.1     60.6     52.66        completed 
+1302   edge       google       AI       70.0       34.0     61.0     453.59       completed 
+1303   opera      bing         AI       72.0       28.9     61.4     427.83       completed 
+1304   opera      bing         Non-AI   9.0        41.7     62.2     62.80        completed 
+1305   edge       google       AI       70.0       32.1     61.7     443.62       completed 
+1306   opera      duckduckgo   AI       52.0       32.3     61.9     327.35       completed 
+1307   opera      duckduckgo   Non-AI   9.0        33.7     62.4     55.14        completed 
+1308   edge       google       AI       80.0       32.2     61.1     504.33       completed 
+1309   edge       google       Non-AI   9.0        37.6     60.2     55.25        completed 
+1310   edge       google       Non-AI   9.0        37.6     60.2     54.78        completed 
+1311   edge       google       Non-AI   9.0        43.7     60.4     60.38        completed 
+1312   brave      bing         AI       71.0       37.9     60.1     485.21       completed 
+1313   edge       google       Non-AI   9.0        50.4     61.0     66.39        completed 
+1314   brave      bing         Non-AI   9.0        51.8     61.3     69.22        completed 
+1315   edge       google       Non-AI   9.0        56.0     61.7     71.95        completed 
+1316   brave      duckduckgo   AI       51.0       43.5     62.3     378.65       completed 
+1317   brave      duckduckgo   Non-AI   9.0        41.3     62.2     62.29        completed 
+1318   opera      google       AI       71.0       42.0     62.3     519.04       completed 
+1319   tor        bing         AI       78.0       39.1     62.0     550.08       completed 
+1320   opera      google       AI       71.0       37.0     61.7     481.64       completed 
+1321   tor        bing         Non-AI   25.0       35.6     60.8     163.01       completed 
+1322   opera      google       AI       31.0       39.2     61.4     217.86       completed 
+1323   opera      google       AI       13.0       37.0     62.8     84.73        completed 
+1324   tor        duckduckgo   AI       60.0       35.5     61.5     398.41       completed 
+1325   tor        duckduckgo   Non-AI   18.0       40.6     61.0     125.10       completed 
+
+================================================================================
+STATISTICS BY BROWSER
+================================================================================
+
+Browser    Tests    Avg CPU%     Avg Mem%     Avg Duration   
+------------------------------------------------------------
+brave      4        43.6         61.5         35.0           
+edge       12       38.7         60.8         33.6           
+opera      8        36.5         62.0         41.0           
+tor        4        37.7         61.3         45.2           
+
+================================================================================
+AI vs NON-AI COMPARISON
+================================================================================
+
+Mode       Tests    Avg CPU%     Avg Mem%     Avg Duration    Avg Energy (Wh)
+--------------------------------------------------------------------------------
+Non-AI     13       41.7         61.2         10.8            73.29          
+AI         15       35.9         61.5         60.7            403.59         
+
+AI Energy Multiplier: 5.51x
+
+================================================================================
+✅ ALL DATA CAPTURED AND VALIDATED
+================================================================================
+

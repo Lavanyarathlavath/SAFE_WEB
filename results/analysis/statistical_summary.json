@@ -1,0 +1,73 @@
+{
+  "overall": {
+    "total_tests": 1259,
+    "avg_duration_seconds": 56.426528991262906,
+    "avg_cpu_percent": 42.691167593328075,
+    "avg_memory_percent": 36.59247815726768
+  },
+  "by_browser": {
+    "chrome": {
+      "tests": 200,
+      "total_local_energy": 33.438309000000025,
+      "total_remote_energy": 0.09000000000000026,
+      "total_energy": 33.528307999999996,
+      "avg_local_energy_wh": 0.16719154500000014,
+      "avg_remote_energy_wh": 0.0004500000000000013,
+      "avg_total_energy_wh": 0.16764153999999998
+    },
+    "firefox": {
+      "tests": 153,
+      "total_local_energy": 73.68877,
+      "total_remote_energy": 0.06859999999999998,
+      "total_energy": 73.75736800000001,
+      "avg_local_energy_wh": 0.48162594771241835,
+      "avg_remote_energy_wh": 0.0004483660130718953,
+      "avg_total_energy_wh": 0.48207430065359486
+    },
+    "safari": {
+      "tests": 200,
+      "total_local_energy": 77.33215099999998,
+      "total_remote_energy": 0.09000000000000026,
+      "total_energy": 77.42215200000001,
+      "avg_local_energy_wh": 0.3866607549999999,
+      "avg_remote_energy_wh": 0.0004500000000000013,
+      "avg_total_energy_wh": 0.38711076000000005
+    },
+    "edge": {
+      "tests": 199,
+      "total_local_energy": 35.202149999999996,
+      "total_remote_energy": 0.08980000000000025,
+      "total_energy": 35.29194499999999,
+      "avg_local_energy_wh": 0.17689522613065325,
+      "avg_remote_energy_wh": 0.00045125628140703643,
+      "avg_total_energy_wh": 0.1773464572864321
+    },
+    "opera": {
+      "tests": 200,
+      "total_local_energy": 35.838464000000016,
+      "total_remote_energy": 0.09000000000000026,
+      "total_energy": 35.92846399999999,
+      "avg_local_energy_wh": 0.17919232000000007,
+      "avg_remote_energy_wh": 0.0004500000000000013,
+      "avg_total_energy_wh": 0.17964231999999997
+    },
+    "brave": {
+      "tests": 200,
+      "total_local_energy": 36.35702299999999,
+      "total_remote_energy": 0.09000000000000026,
+      "total_energy": 36.44702199999998,
+      "avg_local_energy_wh": 0.18178511499999994,
+      "avg_remote_energy_wh": 0.0004500000000000013,
+      "avg_total_energy_wh": 0.18223510999999992
+    },
+    "tor": {
+      "tests": 107,
+      "total_local_energy": 54.836757000000006,
+      "total_remote_energy": 0.04789999999999993,
+      "total_energy": 54.88465699999999,
+      "avg_local_energy_wh": 0.5124930560747664,
+      "avg_remote_energy_wh": 0.0004476635514018685,
+      "avg_total_energy_wh": 0.5129407196261682
+    }
+  }
+}

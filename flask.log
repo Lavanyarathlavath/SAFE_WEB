@@ -1,0 +1,20 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4500
+ * Running on http://10.0.0.248:4500
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 111-982-101
+127.0.0.1 - - [24/Apr/2026 12:39:08] "GET /api/browsers HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:39:08] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:39:08] "GET /api/comparison HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:39:09] "GET /api/raw-data HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:40:08] "GET /api/browsers HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:40:08] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:40:08] "GET /api/comparison HTTP/1.1" 200 -
+127.0.0.1 - - [24/Apr/2026 12:40:09] "GET /api/raw-data HTTP/1.1" 200 -
+/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:277: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-2x3dh42s'}
+  warnings.warn(
